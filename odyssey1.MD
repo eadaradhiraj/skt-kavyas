@@ -430,28 +430,20 @@ OD.1.214 तस्मात्तेऽतिथये सत्यं ब्र
 
 OD.1.215 माता वदति मां तस्य सुतं परमहं स्वयम् (तेलेमखः - मम माता अहम् ओदुसेयस्य पुत्रः इति वदति । अहम् तु स्वयम् न जानामि ।)
 
-OD.1.216   ouk oid': ou gar pô tis heon gonon autos anegnô.
-OD.1.216   for no one ever knows for sure his parentage.
+OD.1.216 न जानामि यतः कोऽपि स्वोद्भवं नाध्यगात् स्वयम् (तेलेमाखः - अहम् न जानामि। यतः केन अपि पुरुषेण स्वयम् स्वस्य जन्म न ज्ञातम्।)
 
-OD.1.217   hôs dê egôg' ophelon makaros nu teu emmenai huios
-OD.1.217   Would that I were the blessed son of some man
+OD.1.217 धन्यस्य कस्यचित् पुत्रो भवेयमिति कामये (तेलेमाखः - अहम् कस्यचित् धन्यस्य पुरुषस्य पुत्रः भवेयम् इति मम इच्छा।)
 
-OD.1.218   aneros, hon kteatessin heois epi gêras etetme.
-OD.1.218   whom old age came upon among his possessions.
+OD.1.218 स्वधनेष्वेव तिष्ठन्तं जरा यं समुपैष्यत (तेलेमाखः - यः पुरुषः स्वस्य धनेषु स्थितः सन् वार्धक्येन प्राप्तः।)
 
-OD.1.219   nun d' hos apotmotatos geneto thnêtôn anthrôpôn,
-OD.1.219   But, he who's been the unluckiest of all men,
+OD.1.219 अधुना मर्त्यलोके यो ह्यतिदुर्भगतां गतः (तेलेमाखः - इदानीम् यः मर्त्येषु मनुष्येषु अतीव भाग्यहीनः जातः।)
 
-OD.1.220   tou m' ek phasi genesthai, epei su me tout' ereeineis.
-OD.1.220   his they say I am, since you ask me about this."
+OD.1.220 तस्य जातं वदन्त्येवं यतस्त्वं पृच्छसीह माम् (तेलेमाखः - तस्य पुरुषस्य पुत्रः अहम् जातः इति जनैः उक्तम्। यतः त्वया एतत् पृष्टम्।)
 
 
+OD.1.221 तमुवाच पुनर्देवी पिङ्गाक्षी तत्र साथिना (ततः पिङ्गाक्ष्या अथिनया तेलेमाखाय उक्तम्।)
 
-OD.1.221   ton d' aute proseeipe thea glaukôpis Athênê:
-OD.1.221   Bright-eyed goddess Athena said back to him:
-
-OD.1.222   ou men toi geneên ge theoi nônumnon opissô
-OD.1.222   "The gods did not establish your line to be nameless
+OD.1.222 न हि देवाः कुलं तेऽस्मिन्नकीर्ति व्यदधुः परम् (अथिना - देवैः आगामिनि काले तव कुलम् अयशस्करम् न कृतम्।)
 
 OD.1.223   thêkan, epei se ge toion egeinato Pênelopeia.
 OD.1.223   hereafter, since Penelope gave birth to such as you.
