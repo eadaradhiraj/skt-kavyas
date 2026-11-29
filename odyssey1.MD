@@ -445,26 +445,19 @@ OD.1.221 तमुवाच पुनर्देवी पिङ्गाक्
 
 OD.1.222 न हि देवाः कुलं तेऽस्मिन्नकीर्ति व्यदधुः परम् (अथिना - देवैः आगामिनि काले तव कुलम् अयशस्करम् न कृतम्।)
 
-OD.1.223   thêkan, epei se ge toion egeinato Pênelopeia.
-OD.1.223   hereafter, since Penelope gave birth to such as you.
+OD.1.223 चक्रुस्तथेदृशं यस्मात्तन्त्वाक्षी त्वामजीजनत् (अथिना - देवैः तथा न कृतम् यतः पेनेलोपियया ईदृशः त्वम् जनितः।)
 
-OD.1.224   all' age moi tode eipe kai atrekeôs katalexon:
-OD.1.224   But come, tell me this, and recount it exactly.
+OD.1.224 किन्त्विदं वद मे तथ्यं समाचक्ष्व यथातथम् (अथिना - आगच्छ मह्यम् एतत् वद यथातथम् कथय।)
 
-OD.1.225   tis dais, tis de homilos hod' epleto; tipte de se chreô;
-OD.1.225   What meal, what gathering is this? What has it to do with you?
+OD.1.225 को भोजः को जनौघोऽयमभूत् किं ते प्रयोजनम् (अथिना - अयम् कः उत्सवः अस्ति। अत्र कः जनसमूहः उपस्थितः। किमर्थम् एतत् तव आवश्यकम् अस्ति।)
 
-OD.1.226   eilapinê êe gamos; epei ouk eranos tade g' estin:
-OD.1.226   A banquet or a wedding, since this is not a meal hosted by many?
+OD.1.226 उत्सवो वा विवाहो वा नैतत् साधारणाशनम् (अथिना - किम् एषः उत्सवभोजः अस्ति अथवा विवाहः अस्ति। यतः एतत् तु सामान्यम् सहभोजनम् न अस्ति।)
 
-OD.1.227   hôs te moi hubrizontes huperphialôs dokeousi
-OD.1.227   They seem to me to dine haughtily, like wantons,
+OD.1.227 दृश्यन्ते हि मयात्यर्थमुद्धता इव मानिनः (अथिना - मम दृष्ट्या एते जनाः अतीव उद्धताः मदान्धाः इव दृश्यन्ते।)
 
-OD.1.228   dainusthai kata dôma. nemessêsaito ken anêr
-OD.1.228   throughout the house. Any sensible man who came to visit
+OD.1.228 भोक्तुं गृहेषु सर्वत्र नरो विगर्हयेद् ध्रुवम् (अथिना - एते गृहे सर्वत्र भोजनम् कर्तुम् प्रवृत्ताः। कः चित् अपि पुरुषः अवश्यम् क्रुध्येत्।)
 
-OD.1.229   aischea poll' horoôn, hos tis pinutos ge metelthoi.
-OD.1.229   would be outraged seeing these many shameful deeds!"
+OD.1.229 पश्यन् कर्माणि गर्ह्याणि यो धीमानेति सन्निधिम् (अथिना - यः कः चित् अपि विवेकी पुरुषः एतेषाम् मध्ये आगच्छेत् तेन बहूनि लज्जाकराणि कर्माणि दृष्टानि स्युः।)
 
 
 
