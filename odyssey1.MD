@@ -526,40 +526,30 @@ OD.1.263 न ददौ वरणस्तस्मै शाश्वतेभ�
 
 OD.1.264 विषं ददौ पिता मेऽस्मै रोषणे हि रतो भृशम् (अथिना - किन्तु मम पित्रा ओदुसेयाय विषम् दत्तम् । मम पिता हि ओदुसेये भृशम् अनुरक्तः ।)
 
+OD.1.265 रोषणः सन् समेयात्तान् ईदृशश्चेद्वरान् प्रति (अथिना - यदि ईदृशः ओदुसेयः वरान् प्रति आगच्छेत् ।)
+
+OD.1.266 आशु सर्वे वराः स्युस्ते मृताः कटुविवाहिनः (अथिना - सर्वे ते वराः शीघ्रम् अल्पायुषः कटुकविवाहाः भवेयुः ।)
+
+OD.1.267 एतत्सर्वं तथाप्यत्र देवाधीनं प्रतिष्ठितम् (अथिना - परन्तु एतत् सर्वम् देवाधीनम् अस्ति ।)
+
+OD.1.268 स्वगेहं पुनरागत्य प्रतिकुर्यान्न वेति तत् (अथिना - ओदुसेयः स्वगृहम् प्रत्यागत्य प्रतीकारम् करिष्यति अथवा न करिष्यति ।)
+
+OD.1.269 स्वगृहस्थप्रतीकारे त्वामादिशामि बुद्धये (अथिना - ओदुसेयः स्वगृहेषु प्रतीकारम् करिष्यति । परन्तु अहम् त्वाम् उपायचिन्तनाय आदिशामि ।)
+
+OD.1.270 कथं प्रासादनिष्कासं वराणां त्वं समाचरेः (अथिना - कथम् त्वम् वरान् प्रासादात् बहिः निस्सारयिष्यसि ।)
+
+OD.1.271 एहि निशम्य मद्वाक्यमधुना परिपालय (अथिना - आगच्छ इदानीम् मम वचनानि श्रुत्वा पालय ।)
+
+OD.1.272 आह्वय श्वः सभायां तान् सर्वानखेयपुङ्गवान् (अथिना - श्वः त्वम् सभायाम् अखेयान् वीरान् आह्वय ।)
+
+OD.1.273 प्रब्रूहि निजवाक्यं तत्सर्वान् वै देवसाक्षिकम् (अथिना - त्वम् सर्वेभ्यः निजवचनम् कथय । देवाः साक्षिणः भवन्तु ।)
+
+OD.1.274 स्वगेहगमनार्थाय वरान् विसृज सर्वशः (अथिना - त्वम् वरान् स्वगृहगमनाय आदिश ।)
 
 
-OD.1.265   toios eôn mnêstêrsin homilêseien Odusseus:
-OD.1.265   Should such an Odysseus engage the suitors,
 
-OD.1.266   pantes k' ôkumoroi te genoiato pikrogamoi te.
-OD.1.266   all would be bitterly betrothed and swiftly doomed.
 
-OD.1.267   all' êtoi men tauta theôn en gounasi keitai,
-OD.1.267   But indeed, these things lie on gods' knees,
-
-OD.1.268   ê ken nostêsas apotisetai, êe kai ouki,
-OD.1.268   whether he'll return, and make them pay in his palace,
-
-OD.1.269   hoisin eni megaroisi: se de phrazesthai anôga,
-OD.1.269   or he won't. I urge you to consider
-
-OD.1.270   hoppôs ken mnêstêras apôseai ek megaroio.
-OD.1.270   how to drive the suitors out of the palace.
-
-OD.1.271   ei d' age nun xuniei kai emôn empazeo muthôn:
-OD.1.271   Come now, hear and heed my words.
-
-OD.1.272   aurion eis agorên kalesas hêrôas Achaious
-OD.1.272   Tomorrow, call the Achaean heroes to assembly,
-
-OD.1.273   muthon pephrade pasi, theoi d' epi marturoi estôn.
-OD.1.273   declare your will to all, and the gods will be witnesses to it.
-
-OD.1.274   mnêstêras men epi sphetera skidnasthai anôchthi,
-OD.1.274   Order the suitors to disperse to their own places,
-
-OD.1.275   mêtera d', ei hoi thumos ephormatai gameesthai,
-OD.1.275   and order your mother, if her heart moves her to marry,
+OD.1.275 तव माता स्वचित्तेन परिणेतुमना यदि (अथिना - यदि तव माता परिणेतुमनाः ।)
 
 OD.1.276   aps itô es megaron patros mega dunamenoio:
 OD.1.276   to go immediately to her powerful father's great palace.
