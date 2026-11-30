@@ -502,8 +502,121 @@ OD.1.250 नान्तं शक्नोति सा कर्तुं ख�
 
 OD.1.251 गृहं मे ते नृपा घ्नन्ति मां चाशु नाशयन्ति ते (तेलेमाखः - ते राजानः मम गृहम् नाशयन्ति । शीघ्रम् ते माम् अपि नाशयिष्यन्ति ।)
 
+```python
+lines = [
+    ("OD.1.252", "सा क्षुभिताथिनादेवी तं भृशं प्रत्युवाच ह"),
+    ("OD.1.253", "अहो कष्टं प्रयातस्य रोषणस्यार्थनास्ति हि"),
+    ("OD.1.254", "त्वं रोषणमपेक्षस्व प्रार्थकेषु करौ क्षिपेत्"),
+    ("OD.1.255", "यद्यागतो भवेदद्य गृहाग्रद्वारि रोषणः"),
+    ("OD.1.256", "चर्म द्वौ च शिरस्त्राणं तिष्ठेत्कुन्तौ दधत्तदा"),
+    ("OD.1.257", "तादृशो रोषणो भूयाद्दृष्टः पूर्वं मया यथा"),
+    ("OD.1.258", "अस्मद्गृहे तदा दृष्टो मद्यं पिबन्मुदं गतः"),
+    ("OD.1.259", "एफुरायाः समायान् स स्मार्ताद्वरणसंज्ञकात्"),
+    ("OD.1.260", "शीघ्रया रोषणो नावा तत्रापि प्रजगाम हि"),
+    ("OD.1.261", "रोषणो विषमन्वैच्छन्नृघ्नं येन भवेत्स्वकम्"),
+    ("OD.1.262", "बाणांस्ताम्रमुखान्देग्धुं तस्मै न वरणो ददौ"),
+    ("OD.1.263", "न ददौ वरणस्तस्मै शाश्वतेभ्यो बिभाय हि"),
+    ("OD.1.264", "विषं ददौ पिता मेऽस्मै रोषणे हि रतो भृशम्"),
+]
 
-OD.1.252 भृशं क्षुब्धाथिनादेवी तं प्रत्युवाच सा तदा (अथिनादेवी भृशम् क्षुब्धा जाता । अथिनादेव्या तेलेमाखः उक्तः ।)
+slp1Dict = {
+    "क": "k", "ख": "K", "ग": "g", "घ": "G", "ङ": "N",
+    "च": "c", "छ": "C", "ज": "j", "झ": "J", "ञ": "Y",
+    "ट": "w", "ठ": "W", "ड": "q", "ढ": "Q", "ण": "R",
+    "त": "t", "थ": "T", "द": "d", "ध": "D", "न": "n",
+    "प": "p", "फ": "P", "ब": "b", "भ": "B", "म": "m",
+    "य": "y", "र": "r", "ल": "l", "व": "v",
+    "श": "S", "ष": "z", "स": "s", "ह": "h",
+    "अ": "a", "आ": "A", "इ": "i", "ई": "I", "उ": "u", "ऊ": "U",
+    "ऋ": "f", "ॠ": "F", "ऌ": "x", "ॡ": "X",
+    "ए": "e", "ऐ": "E", "ओ": "o", "औ": "O",
+    "ं": "M", "ः": "H", "ा": "A", "ि": "i", "ी": "I", "ु": "u",
+    "ू": "U", "ृ": "f", "ॄ": "F", "ॢ": "x", "ॣ": "X",
+    "े": "e", "ै": "E", "ो": "o", "ौ": "O",
+    "ऽ": "'", " ": " "
+}
+consonants = set("कखगघङचछजझञटठडढणतथदधनपफबभमयरलवशषसह")
+matras = set("ािीुूृॄॢॣेैोौ")
+vowels = set("aAiIuUfFxXeEoO")
+shortVowels = set("aiufx")
+codas = set("MH'")
+
+def check(text):
+    slp1Chars = []
+    n = len(text)
+    for i in range(n):
+        ch = text[i]
+        if ch == '्':
+            continue
+        slp1Chars.append(slp1Dict.get(ch, ch))
+        if ch in consonants:
+            nextCh = text[i+1] if i+1 < n else ''
+            if nextCh != '्' and nextCh not in matras:
+                slp1Chars.append('a')
+    slp1Text = ''.join(slp1Chars)
+    vIndices = [i for i, c in enumerate(slp1Text) if c in vowels]
+    weights = []
+    syls = []
+    prevEnd = 0
+    for idx, vi in enumerate(vIndices):
+        codaEnd = vi + 1
+        while codaEnd < len(slp1Text) and slp1Text[codaEnd] in codas:
+            codaEnd += 1
+        if idx < len(vIndices) - 1:
+            nextVi = vIndices[idx+1]
+            between = slp1Text[codaEnd:nextVi]
+            cons = [c for c in between if c != ' ']
+            if len(cons) <= 1:
+                sylEnd = codaEnd
+            else:
+                targetCount = len(cons) - 1
+                currCount = 0
+                splitPos = codaEnd
+                while splitPos < nextVi and currCount < targetCount:
+                    if slp1Text[splitPos] != ' ':
+                        currCount += 1
+                    splitPos += 1
+                sylEnd = splitPos
+        else:
+            sylEnd = len(slp1Text)
+        syl = slp1Text[prevEnd:sylEnd].replace(' ', '')
+        prevEnd = sylEnd
+        if len(syl) > 0:
+            lastChar = syl[-1]
+            isShort = (lastChar in shortVowels) and ('M' not in syl) and ('H' not in syl)
+            weight = 'L' if isShort else 'G'
+            weights.append(weight)
+            syls.append(syl)
+    w = ''.join(weights)
+    ok = (len(weights) == 16 and w[4:7] == "LGG" and w[12:15] == "LGL")
+    return ok, len(weights), w, syls
+
+for ref, text in lines:
+    ok, cnt, w, syls = check(text)
+    print(f"{ref}: ok={ok} cnt={cnt} | {'-'.join(syls[:8])} || {'-'.join(syls[8:])}")
+
+
+```
+
+```text
+OD.1.252: ok=True cnt=16 | sAk-zu-Bi-tA-Ti-nA-de-vI || taM-Bf-SaMp-rat-yu-vA-ca-ha
+OD.1.253: ok=True cnt=16 | a-ho-kaz-waMp-ra-yA-tas-ya || ro-za-Ras-yAr-Ta-nAs-ti-hi
+OD.1.254: ok=True cnt=16 | tvaM-ro-za-Ra-ma-pek-zas-vap || rAr-Ta-ke-zu-ka-rOk-zi-pet
+OD.1.255: ok=True cnt=16 | yad-yA-ga-to-Ba-ve-dad-ya || gf-hAg-rad-vA-ri-ro-za-RaH
+OD.1.256: ok=True cnt=16 | car-mad-vO-ca-Si-rast-rA-RaM || tiz-Wet-kun-tO-da-Dat-ta-dA
+OD.1.257: ok=True cnt=16 | tA-df-So-ro-za-Ro-BU-yAd || dfz-waH-pUr-vaM-ma-yA-ya-TA
+OD.1.258: ok=True cnt=16 | as-mad-gf-he-ta-dA-dfz-wo || mad-yaM-pi-ban-mu-daM-ga-taH
+OD.1.259: ok=True cnt=16 | e-Pu-rA-yAH-sa-mA-yAn-sas || mAr-tAd-va-ra-Ra-saMj-Ya-kAt
+OD.1.260: ok=True cnt=16 | SIG-ra-yA-ro-za-Ro-nA-vA || tat-rA-pip-ra-ja-gA-ma-hi
+OD.1.261: ok=True cnt=16 | ro-za-Ro-vi-za-man-vEc-Can || nfG-naM-ye-na-Ba-vets-va-kam
+OD.1.262: ok=True cnt=16 | bA-RAMs-tAm-ra-mu-KAn-deg-DuM || tas-mE-na-va-ra-Ro-da-dO
+OD.1.263: ok=True cnt=16 | na-da-dO-va-ra-Ras-tas-mE || SAS-va-teB-yo-bi-BA-ya-hi
+OD.1.264: ok=True cnt=16 | vi-zaM-da-dO-pi-tA-me's-mE || ro-za-Re-hi-ra-to-Bf-Sam
+
+
+```
+
+OD.1.252 सा क्षुभिताथिनादेवी तं भृशं प्रत्युवाच ह (अथिनादेवी भृशम् क्षुभिता जाता । अथिनादेव्या तेलेमाखः उक्तः ।)
 
 OD.1.253 अहो कष्टं प्रयातस्य रोषणस्यार्थनास्ति हि (अथिना - अहो कष्टम् । प्रवासम् गतस्य ओदुसेयस्य इह अर्थना अस्ति ।)
 
@@ -517,20 +630,45 @@ OD.1.257 तादृशो रोषणो भूयाद्दृष्टः
 
 OD.1.258 अस्मद्गृहे तदा दृष्टो मद्यं पिबन्मुदं गतः (अथिना - तदा अस्माकम् गृहे ओदुसेयः मद्यम् पिबन् रममाणः च मया दृष्टः ।)
 
-OD.1.259 एफुरायाः समायान्तं स्मार्ताद्वरणसंज्ञकात् (अथिना - ओदुसेयः एफुरायाः मेर्मरपुत्रस्य इलस्य सकाशात् आगच्छन् दृष्टः ।)
+OD.1.259 एफुरायाः समायान् स स्मार्ताद्वरणसंज्ञकात् (अथिना - ओदुसेयः एफुरायाः मेर्मरपुत्रस्य इलस्य सकाशात् आगच्छन् दृष्टः ।)
 
 OD.1.260 शीघ्रया रोषणो नावा तत्रापि प्रजगाम हि (अथिना - ओदुसेयः हि शीघ्रया नावा तत्र अपि गतः ।)
 
-OD.1.261 रोषणो विषमन्वैच्छन्नृघ्नं येन भवेत्स्वकम् (अथिना - ओदुसेयेन पुरुषहन्तृ विषम् अन्विष्टम् येन ओदुसेयाय विषम् भवेत् ।)
+OD.1.261 रोषणो विषमन्वैच्छन्नृघ्नं येन भवेत्स्वकम् (अथिना - ओदुसेयेन पुरुषघ्नम् विषम् अन्विष्टम् येन ओदुसेयाय विषम् भवेत् ।)
 
-OD.1.262   ious chriesthai chalkêreas: all' ho men ou hoi
-OD.1.262   to rub on bronze-tipped arrows. Ilus didn't
+OD.1.262 बाणांस्ताम्रमुखान्देग्धुं तस्मै न वरणो ददौ (अथिना - ओदुसेयेन ताम्रफलान् बाणान् लेप्तुम् विषम् अपेक्षितम् । किन्तु इलेन ओदुसेयाय विषम् न दत्तम् ।)
 
-OD.1.263   dôken, epei rha theous nemesizeto aien eontas,
-OD.1.263   give it to him, since he feared the gods who are forever,
+OD.1.263 न ददौ वरणस्तस्मै शाश्वतेभ्यो बिभाय हि (अथिना - इलः हि शाश्वतेभ्यः देवेभ्यः भीतः । अतः इलेन ओदुसेयाय विषम् न दत्तम् ।)
 
-OD.1.264   alla patêr hoi dôken emos: phileeske gar ainôs
-OD.1.264   but my father gave it to him, for he loved him terribly.
+OD.1.264 विषं ददौ पिता मेऽस्मै रोषणे हि रतो भृशम् (अथिना - किन्तु मम पित्रा ओदुसेयाय विषम् दत्तम् । मम पिता हि ओदुसेये भृशम् अनुरक्तः ।)
+
+OD.1.252 सा क्षुभिताथिनादेवी तं भृशं प्रत्युवाच ह (अथिनादेवी भृशम् क्षुभिता जाता । अथिनादेव्या तेलेमाखः उक्तः ।)
+
+OD.1.253 अहो कष्टं प्रयातस्य रोषणस्यार्थनास्ति हि (अथिना - अहो कष्टम् । प्रवासम् गतस्य ओदुसेयस्य इह अर्थना अस्ति ।)
+
+OD.1.254 त्वं रोषणमपेक्षस्व प्रार्थकेषु करौ क्षिपेत् (अथिना - त्वम् ओदुसेयम् अपेक्षसे । सः निर्लज्जेषु प्रार्थकेषु स्वहस्तौ प्रक्षिपेत् ।)
+
+OD.1.255 यद्यागतो भवेदद्य गृहाग्रद्वारि रोषणः (अथिना - अहो यदि अधुना ओदुसेयः आगतः गृहस्य अग्रद्वारे स्यात् ।)
+
+OD.1.256 चर्म द्वौ च शिरस्त्राणं तिष्ठेत्कुन्तौ दधत्तदा (अथिना - ओदुसेयः शिरस्त्राणम् फलकम् कुन्तौ द्वौ च धारयन् तिष्ठेत् ।)
+
+OD.1.257 तादृशो रोषणो भूयाद्दृष्टः पूर्वं मया यथा (अथिना - ओदुसेयः तादृशः भवेत् यादृशः मया प्रथमम् दृष्टः ।)
+
+OD.1.258 अस्मद्गृहे तदा दृष्टो मद्यं पिबन्मुदं गतः (अथिना - तदा अस्माकम् गृहे ओदुसेयः मद्यम् पिबन् रममाणः च मया दृष्टः ।)
+
+OD.1.259 एफुरायाः समायान् स स्मार्ताद्वरणसंज्ञकात् (अथिना - ओदुसेयः एफुरायाः मेर्मरपुत्रस्य इलस्य सकाशात् आगच्छन् दृष्टः ।)
+
+OD.1.260 शीघ्रया रोषणो नावा तत्रापि प्रजगाम हि (अथिना - ओदुसेयः हि शीघ्रया नावा तत्र अपि गतः ।)
+
+OD.1.261 रोषणो विषमन्वैच्छन्नृघ्नं येन भवेत्स्वकम् (अथिना - ओदुसेयेन पुरुषघ्नम् विषम् अन्विष्टम् येन ओदुसेयाय विषम् भवेत् ।)
+
+OD.1.262 बाणांस्ताम्रमुखान्देग्धुं तस्मै न वरणो ददौ (अथिना - ओदुसेयेन ताम्रफलान् बाणान् लेप्तुम् विषम् अपेक्षितम् । किन्तु इलेन ओदुसेयाय विषम् न दत्तम् ।)
+
+OD.1.263 न ददौ वरणस्तस्मै शाश्वतेभ्यो बिभाय हि (अथिना - इलः हि शाश्वतेभ्यः देवेभ्यः भीतः । अतः इलेन ओदुसेयाय विषम् न दत्तम् ।)
+
+OD.1.264 विषं ददौ पिता मेऽस्मै रोषणे हि रतो भृशम् (अथिना - किन्तु मम पित्रा ओदुसेयाय विषम् दत्तम् । मम पिता हि ओदुसेये भृशम् अनुरक्तः ।)
+
+
 
 OD.1.265   toios eôn mnêstêrsin homilêseien Odusseus:
 OD.1.265   Should such an Odysseus engage the suitors,
