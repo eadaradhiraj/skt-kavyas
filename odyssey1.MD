@@ -546,28 +546,21 @@ OD.1.273 प्रब्रूहि निजवाक्यं तत्सर
 
 OD.1.274 स्वगेहगमनार्थाय वरान् विसृज सर्वशः (अथिना - त्वम् वरान् स्वगृहगमनाय आदिश ।)
 
+OD.1.275 तव माता स्वचित्तेन परिणेतुमना यदि (अथिना - यदि तव माता परिणेतुमनाः तर्हि)
+
+OD.1.276 महाबलपितुर्गेहं विशालमाशु गच्छतु (अथिना - तव माता शीघ्रम् महाबलस्य पितुः विशालम् प्रासादम् प्रतिगच्छतु ।)
+
+OD.1.277 बान्धवास्ते विधास्यन्ति विवाहयौतकादिकम् (अथिना - तस्याः बान्धवाः विवाहम् रचयिष्यन्ति । यौतकद्रव्याणि सज्जीकरिष्यन्ति ।)
+
+OD.1.278 प्रियपुत्र्यनुगामीनि बहून्यपि ददत्यमी (अथिना - ते बान्धवाः अत्यधिकानि यौतकद्रव्याणि दास्यन्ति । प्रियपुत्र्याः अनुगमनयोग्यानि सर्वाणि द्रव्याणि दास्यन्ति ।)
+
+OD.1.279 मयि विश्वसते सम्यक् सूपदेशं ददामि ते (अथिना - यदि त्वम् मम वचने विश्वसिषि तदा अहम् तुभ्यम् निपुणम् उपदेशम् दास्यामि ।)
+
+OD.1.280 सज्जीकुरु परां नावं विंशत्यरित्रसंयुताम् (अथिना - त्वम् विंशत्या अरित्रैः युक्ताम् श्रेष्ठाम् नावम् सज्जीकुरु ।)
+
+OD.1.281 चिरप्रवासिनः स्वस्य वार्तां प्रष्टुं पितुर्व्रज (अथिना - त्वम् चिरम् गतस्य पितुः वृत्तान्तम् प्रष्टुम् गच्छ ।)
 
 
-
-OD.1.275 तव माता स्वचित्तेन परिणेतुमना यदि (अथिना - यदि तव माता परिणेतुमनाः ।)
-
-OD.1.276   aps itô es megaron patros mega dunamenoio:
-OD.1.276   to go immediately to her powerful father's great palace.
-
-OD.1.277   hoi de gamon teuxousi kai artuneousin eedna
-OD.1.277   They'll arrange the wedding and assemble many bride gifts,
-
-OD.1.278   polla mal', hossa eoike philês epi paidos hepesthai.
-OD.1.278   just as many as should follow a dear daughter.
-
-OD.1.279   soi d' autôi pukinôs hupothêsomai, ai ke pithêai:
-OD.1.279   I'll advise you shrewdly, if you'll trust me.
-
-OD.1.280   nê' arsas eretêisin eeikosin, hê tis aristê,
-OD.1.280   Rig a ship, the best you can, with twenty oars,
-
-OD.1.281   ercheo peusomenos patros dên oichomenoio,
-OD.1.281   and go inquire about your father, so long on his way.
 
 OD.1.282   ên tis toi eipêisi brotôn, ê ossan akousêis
 OD.1.282   Perhaps some mortal may tell you, or you may hear a rumor
