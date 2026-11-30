@@ -489,31 +489,22 @@ OD.1.243 तत्याज स न तं शोचन् केवलं न�
 
 OD.1.244 एकाकिनं हि मे देवा दुःखान्यन्यानि चक्रिरे (तेलेमाखः - एकाकिनम्। यतः इदानीम् देवैः मम अन्यानि अनिष्टानि दुःखानि कृतानि।)
 
-OD.1.245   hossoi gar nêsoisin epikrateousin aristoi,
-OD.1.245   for all the nobles who rule over the islands
+OD.1.245 ये हि द्वीपेषु सामन्ता इह सन्ति प्रशासकाः (तेलेमाखः - ये हि श्रेष्ठाः द्वीपेषु आधिपत्यम् कुर्वन्ति ते अत्र सन्ति ।)
 
-OD.1.246   Doulichiôi te Samêi te kai hulêenti Zakunthôi,
-OD.1.246   of Doulichion, Same, and wooded Zacynthus,
+OD.1.246 दीर्घद्वीपे च सामायाञ्जकुन्थे वनसंयुते (तेलेमाखः - श्रेष्ठाः दुलिखिये सामायाम् वनयुक्ते जकुन्थे च सन्ति ।)
 
-OD.1.247   êd' hossoi kranaên Ithakên kata koiraneousi,
-OD.1.247   and all who hold sway throughout rugged Ithaca,
+OD.1.247 ये च शैलीमिथाकां ते प्रशासति समन्ततः (तेलेमाखः - ये च कठिनायाम् इथाकायाम् सर्वत्र शासनम् कुर्वन्ति ते अत्र सन्ति ।)
 
-OD.1.248   tossoi mêter' emên mnôntai, truchousi de oikon.
-OD.1.248   all these woo my mother and consume my house.
+OD.1.248 तावन्तो मातरं मेऽर्थयन्ते घ्नन्ति च मे गृहम् (तेलेमाखः - तावन्तः मम मातरम् परिणयाय याचन्ते गृहम् च नाशयन्ति ।)
 
-OD.1.249   hê d' out' arneitai stugeron gamon oute teleutên
-OD.1.249   She neither refuses hateful marriage nor can make
+OD.1.249 प्रत्याख्याति न सा घोरं विवाहं नान्तमृच्छति (तेलेमाखः - मम माता घृणितम् विवाहम् न अस्वीकरोति न च अन्तम् करोति ।)
 
-OD.1.250   poiêsai dunatai: toi de phthinuthousin edontes
-OD.1.250   an end of it. They, by their eating, are wasting away
+OD.1.250 नान्तं शक्नोति सा कर्तुं खादन्तो घ्नन्ति ते गृहम् (तेलेमाखः - मम माता विवाहस्य अन्तम् कर्तुम् न शक्नोति । ते राजानः मम गृहम् खादन्तः नाशयन्ति ।)
 
-OD.1.251   oikon emon: tacha dê me diarraisousi kai auton.
-OD.1.251   my house. Quite soon they'll smash me to pieces, too."
+OD.1.251 गृहं मे ते नृपा घ्नन्ति मां चाशु नाशयन्ति ते (तेलेमाखः - ते राजानः मम गृहम् नाशयन्ति । शीघ्रम् ते माम् अपि नाशयिष्यन्ति ।)
 
 
-
-OD.1.252   ton d' epalastêsasa prosêuda Pallas Athênê:
-OD.1.252   Finding this intolerable, Pallas Athena said to him:
+OD.1.252 भृशं क्षुब्धाथिनादेवी तं प्रत्युवाच सा तदा (अथिनादेवी भृशम् क्षुब्धा जाता । अथिनादेव्या तेलेमाखः उक्तः ।)
 
 OD.1.253   ô popoi, ê dê pollon apoichomenou Odusêos
 OD.1.253   "Humph! You fall far short of absent Odysseus,
