@@ -422,8 +422,6 @@ OD.1.211 अर्जुनस्य वरा जग्मुः सुषि�
 
 OD.1.212 तत ऊर्ध्वं तु साक्षाच्च नापश्याव परस्परम् (अथिना - ततः प्रभृति मया ओदुसेयः न दृष्टः । ओदुसेयेन अपि अहम् न दृष्टः ।)
 
-Here is the corrected text incorporating all grammatical, lexical, and metrical fixes (keeping `तेलेमखः` standardized across the parenthesised dialogue, fixing `समुपैष्यत` -> `समुपैष्यत्` with metrical padding, fixing `दूरमघः` -> `दूरमखः`, and preserving the present tense / conditional mood where required):
-
 OD.1.213 प्रत्युवाच ततो धीमान् दूरमखोऽथ तं वचः (ततः परम् बुद्धिमता तेलेमखेन अतिथिम् प्रति उक्तम् ।)
 
 OD.1.214 तस्मात्तेऽतिथये सत्यं ब्रवीम्यत्र सुनिश्चितम् (तेलेमखः - हे अतिथे अहम् त्वाम् सुनिश्चितम् सत्यम् वदिष्यामि ।)
