@@ -573,29 +573,21 @@ OD.1.286 कांस्यवर्मभृतां मध्ये सर्
 
 OD.1.287 पितृजीवागमौ यस्मात् शृणुया यदि पुत्रक (अथिना - यदि त्वम् पितुः जीवनम् प्रत्यागमनम् च शृणुयाः ।)
 
-OD.1.288   ê t' an truchomenos per eti tlaiês eniauton:
-OD.1.288   though you'd be impoverished, you should still hold out a year,
+OD.1.288 पीडितोऽपि भवान् वर्षमेकं धीरः सहेत तत् (अथिना - पीडितः अपि त्वम् एकम् वर्षम् यावत् सहेथाः ।)
 
-OD.1.289   ei de ke tethnêôtos akousêis mêd' et' eontos,
-OD.1.289   but if you hear he's dead and no longer alive,
+OD.1.289 मृतं तु तमजीवन्तं यदि त्वं शृणुयाः पुनः (अथिना - यदि तु त्वम् मृतम् अजीवन्तम् पितरम् शृणुयाः तर्हि तथा कुरु ।)
 
-OD.1.290   nostêsas dê epeita philên es patrida gaian
-OD.1.290   you should then return to your beloved fatherland,
+OD.1.290 ततः प्रतिनिवृत्त्य त्वं प्रियां याहि पितुर्भुवम् (अथिना - ततः परम् त्वम् प्रियम् पितृदेशम् प्रतिनिवर्तस्व ।)
 
-OD.1.291   sêma te hoi cheuai kai epi kterea ktereïxai
-OD.1.291   pile up a barrow for him on which to pay his last rights,
+OD.1.291 पित्रे कृत्वा समाधिं त्वं कुरु तत्रान्त्यसत्क्रियाः (अथिना - ओदुसेयाय समाधिम् निर्माय तत्र अन्त्येष्टिकर्म कुरु ।)
 
-OD.1.292   polla mal', hossa eoike, kai aneri mêtera dounai.
-OD.1.292   as many, very many, as are fitting, and give your mother to a husband.
+OD.1.292 यथायोग्यं बहु द्रव्यं दत्त्वा भर्त्रेऽर्पयाम्बिकाम् (अथिना - यत् योग्यम् भवति तत् बहु द्रव्यम् अर्पय । मातरम् भर्त्रे देहि ।)
 
-OD.1.293   autar epên dê tauta teleutêsêis te kai erxêis,
-OD.1.293   But once you've carried these things out and done them,
+OD.1.293 एतानि त्वं समाप्याथ कृत्वा सर्वाणि सुव्रत (अथिना - यदा तु त्वम् एतानि कार्याणि समापयिष्यसि तदा अग्रे चिन्तय ।)
 
-OD.1.294   phrazesthai dê epeita kata phrena kai kata thumon
-OD.1.294   consider then in your mind and heart
+OD.1.294 ततः प्रचिन्तयेथास्त्वं मनसा हृदयेन च (अथिना - ततः परम् त्वम् मनसि हृदये च विचारय ।)
 
-OD.1.295   hoppôs ke mnêstêras eni megaroisi teoisi
-OD.1.295   how to slay the suitors in your palace
+OD.1.295 कथं त्वं स्वगृहेष्वेतान् वरान् हन्याः स्वतेजसा (अथिना - कथम् त्वम् स्वगृहेषु वरान् हन्याः ।)
 
 OD.1.296   kteinêis êe dolôi ê amphadon: oude ti se chrê
 OD.1.296   by guile or openly. You must not in any way indulge
