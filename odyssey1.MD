@@ -649,242 +649,169 @@ OD.1.325 प्रसिद्धो गायकोऽगायत्ते त
 
 OD.1.326 अखेयानां निवृत्तिं स शृण्वत्सु समगायत (सर्वे वराः शृण्वन्तः उपविष्टाः । गायकेन अखेयानाम् प्रत्यागमनम् गीतम् ।)
 
-OD.1.327   lugron, hon ek Troiês epeteilato Pallas Athênê.
-OD.1.327   sad return from Troy, that Pallas Athena imposed.
+OD.1.327 यद्वरणपुराद्घोरमथिनोपादिशत्तदा (गायकेन दुःखदम् प्रत्यागमनम् गीतम् । तत् दुःखदम् प्रत्यागमनम् इलियात् अथिनादेव्या आदिष्टम् ।)
 
-OD.1.328   tou d' huperôiothen phresi suntheto thespin aoidên
-OD.1.328   From an upper chamber, Icarius' daughter, prudent Penelope,
+OD.1.328 उपरिष्ठाद्गृहात्तस्य दिव्यं गानमबुध्यत (उपरीतनगृहात् तस्य दिव्यम् गानम् मनसा अवगतम् ।)
 
-OD.1.329   kourê Ikarioio, periphrôn Pênelopeia:
-OD.1.329   heard in her heart his wondrous song.
+OD.1.329 इकारियसुता धीरा तन्त्वाक्षी तदुपाशृणोत् (इकारियस्य सुतया बुद्धिमत्या पेनेलोपया तत् गानम् श्रुतम् ।)
 
-OD.1.330   klimaka d' hupsêlên katebêsato hoio domoio,
-OD.1.330   She descended her home's high staircase,
+OD.1.330 स्वगृहस्योच्चसोपानात्सावतार ततः शनैः (पेनेलोपा स्वगृहस्य उच्चात् सोपानात् अवतीर्णा ।)
 
-OD.1.331   ouk oiê, hama têi ge kai amphipoloi du' heponto.
-OD.1.331   not alone, but two handmaids followed with her.
+OD.1.331 नैकाकिनी विनिर्याता द्वे दास्यावनुजग्मतुः (पेनेलोपा न एकाकिनी गता । पेनेलोपया सह द्वे परिचारिके अनुगते ।)
 
-OD.1.332   hê d' hote dê mnêstêras aphiketo dia gunaikôn,
-OD.1.332   When the woman divine reached the suitors,
+OD.1.332 तदा स्त्रीषु वरा देवी वराणां सन्निधिं गता (तदा स्त्रीषु श्रेष्ठा पेनेलोपा वरान् प्राप्ता ।)
 
-OD.1.333   stê rha para stathmon tegeos puka poiêtoio,
-OD.1.333   she stood beside a column of the densely-built roof,
+OD.1.333 सुनिर्मितगृहस्तम्भपार्श्वे सा समतिष्ठत (पेनेलोपा सुदृढस्य गृहस्य स्तम्भस्य समीपे स्थिता ।)
 
-OD.1.334   anta pareiaôn schomenê lipara krêdemna:
-OD.1.334   holding a shiny veil against her cheeks,
+OD.1.334 कपोलयोः पुरो धृत्वा शुचि वस्त्रं सुशोभनम् (पेनेलोपया स्वकपोलयोः पुरतः शुभ्रम् अवगुण्ठनम् धृतम् ।)
 
-OD.1.335   amphipolos d' ara hoi kednê hekaterthe parestê.
-OD.1.335   and a devoted handmaid stood on either side.
+OD.1.335 तस्याः पार्श्वद्वये साध्व्यौ दास्यौ समुपतस्थतुः (तस्याः उभयतः विश्वस्ते परिचारिके स्थिते ।)
 
-OD.1.336   dakrusasa d' epeita prosêuda theion aoidon:
-OD.1.336   Then, in tears, she said to the godlike singer:
+OD.1.336 रुदती सा ततो देवी दिव्यं गायकमाब्रवीत् (ततः रुदती पेनेलोपा दिव्यम् गायकम् उक्तवती ।)
 
 
 
-OD.1.337   Phêmie, polla gar alla brotôn thelktêria oidas,
-OD.1.337   "Phemius, since you know many other things that enchant mortals,
+OD.1.337 अन्यानि वेत्थ भूरीणि नृमोहनानि शंसक (पेनेलोपेया - हे फेमिय त्वम् मर्त्यानाम् बहूनि अन्यानि मोहनानि जानासि ।)
 
-OD.1.338   erg' andrôn te theôn te, ta te kleiousin aoidoi:
-OD.1.338   the deeds of men and gods that singers celebrate,
+OD.1.338 कर्माणि देवमर्त्यानां यानि शंसन्ति गायकाः (पेनेलोपेया - तानि नराणाम् देवानाम् कर्माणि गायकाः कीर्तयन्ति ।)
 
-OD.1.339   tôn hen ge sphin aeide parêmenos, hoi de siôpêi
-OD.1.339   sing one of those, as you sit beside them, and let them drink
+OD.1.339 तेषामेकमुपासीनो गाय तूष्णीं स्थितास्त्विमे (पेनेलोपेया - वरयितॄणाम् समीपे उपविश्य एकम् गीतम् गाय । वरयितारः तूष्णीम् शृण्वन्तु ।)
 
-OD.1.340   oinon pinontôn: tautês d' apopaue' aoidês
-OD.1.340   their wine in silence. Cease this sad song
+OD.1.340 पिबन्तु मद्यमेतेऽस्माद्गीतात्त्वं विरमाधुना (पेनेलोपेया - वरयितारः मद्यम् पिबन्तु । त्वम् अस्मात् गीतात् विरम ।)
 
-OD.1.341   lugrês, hê te moi aiei eni stêthessi philon kêr
-OD.1.341   that ever distresses the dear heart in my chest,
+OD.1.341 करुणं यत्सदा गीतं बाधते हृदयं मम (पेनेलोपेया - इदम् करुणम् गीतम् सदा मम वक्षसि हृदयम् पीडयति ।)
 
-OD.1.342   teirei, epei me malista kathiketo penthos alaston.
-OD.1.342   since sorrow not to be forgotten comes especially upon me,
+OD.1.342 यतोऽतीत्य परान्सर्वांश्चिरशोक उपागमत् (पेनेलोपेया - यतः सर्वान् अतीत्य माम् अविस्मरणीयम् दुःखम् आगतम् ।)
 
-OD.1.343   toiên gar kephalên potheô memnêmenê aiei,
-OD.1.343   for I always long for such a head, when reminded of my husband,
+OD.1.343 तादृशं हि प्रियं नित्यं स्मरन्ती कामयाम्यहम् (पेनेलोपेया - अहम् सर्वदा ईदृशम् प्रियम् ओदुसेयम् स्मरन्ती अभिलषामि ।)
 
-OD.1.344   andros, tou kleos euru kath' Hellada kai meson Argos.
-OD.1.344   whose fame is wide from Hellas to the middle of Argos."
+OD.1.344 पत्युर्यशो हि विस्तीर्णं यवनेऽर्जुनमध्यमे (पेनेलोपेया - मम पत्युः यशः यवनदेशे अर्गदेशस्य मध्ये च विस्तीर्णम् अस्ति ।)
 
 
 
-OD.1.345   tên d' au Têlemachos pepnumenos antion êuda:
-OD.1.345   Astute Telemachus said back to her in turn:
+OD.1.345 ततस्तां प्रत्युवाचाथ धीमान्दूरमघो वचः (ततः बुद्धिमता तेलेमखेन पेनेलोपेया प्रत्युक्ता ।)
 
-OD.1.346   mêter emê, ti t' ara phthoneeis eriêron aoidon
-OD.1.346   "My mother, why do you begrudge the trusty singer
+OD.1.346 मातर्मम सुभद्राय गीतिने किमसूयसि (तेलेमखः - हे मम मातः त्वम् विश्वस्ताय गायकाय किमर्थम् असूयसि ।)
 
-OD.1.347   terpein hoppêi hoi noos ornutai; ou nu t' aoidoi
-OD.1.347   entertaining whatever way his mind is spurred? Singers
+OD.1.347 प्रीणात्येष यथाचित्तं न दोषिणो हि गायकाः (तेलेमखः - फेमियस्य मनः यथा प्रेरयति तथा फेमियः श्रोतॄन् प्रीणयति । गायकाः न अपराधिनः सन्ति ।)
 
-OD.1.348   aitioi, alla pothi Zeus aitios, hos te didôsin
-OD.1.348   are not at fault, but Zeus is probably to blame, who gives
+OD.1.348 किन्तु देवेश एवात्र कारणं सुखदुःखयोः (तेलेमखः - किन्तु द्यौष्पितृः एव अपराधी अस्ति । द्यौष्पितृः नरेभ्यः सुखदुःखानि ददाति ।)
 
-OD.1.349   andrasin alphêstêisin, hopôs ethelêisin, hekastôi.
-OD.1.349   to men who work for bread, to each one, however he wishes.
+OD.1.349 ददात्यन्नाशिने पुंसे प्रत्येकं स यथेच्छति (तेलेमखः - द्यौष्पितृः अन्नाशिभ्यः प्रत्येकस्मै नराय यथेच्छम् भागम् ददाति ।)
 
-OD.1.350   toutôi d' ou nemesis Danaôn kakon oiton aeidein:
-OD.1.350   This one's singing Danaans' evil doom is no cause
+OD.1.350 दानवानां विपद्गानं न गर्हणाय तस्य तत् (तेलेमखः - दनानानाम् दुर्भाग्यम् गातुम् अस्मै गायकाय न दोषः अस्ति ।)
 
-OD.1.351   tên gar aoidên mallon epikleious' anthrôpoi,
-OD.1.351   for reproach, for people more applaud the song
+OD.1.351 तद्गीतं हि जनाः सर्वे प्रशंसन्ति विशेषतः (तेलेमखः - यतः मनुष्याः तत् गीतम् अधिकम् स्तुवन्ति ।)
 
-OD.1.352   hê tis akouontessi neôtatê amphipelêtai.
-OD.1.352   that's newest to float about the hearers.
+OD.1.352 यदेति नवमं नित्यं श्रोतॄणामभितः श्रुतिम् (तेलेमखः - यत् गीतम् श्रोतॄन् प्रति नवतमम् भवति ।)
 
-OD.1.353   soi d' epitolmatô kradiê kai thumos akouein:
-OD.1.353   Let your heart and soul endure the hearing of it.
+OD.1.353 सहेतां हृदयं चित्तं तव श्रोतुमचञ्चलम् (तेलेमखः - तव हृदयम् मनः च श्रोतुम् सहेताम् ।)
 
-OD.1.354   ou gar Odusseus oios apôlese nostimon êmar
-OD.1.354   For Odysseus was not the only one to lose his day of homecoming
+OD.1.354 नाजहाद्रोषणस्त्वेकः प्रत्यागमनवासरम् (तेलेमखः - न केवलम् ओदुसेयस्य प्रत्यागमनदिनम् नष्टम् ।)
 
-OD.1.355   en Troiêi, polloi de kai alloi phôtes olonto.
-OD.1.355   in Troy, but many other men also perished.
+OD.1.355 ते वरणपुरे नष्टा बहवोऽन्येऽपि मानवाः (तेलेमखः - इलिये बहवः अन्ये वीराः अपि नष्टाः ।)
 
-OD.1.356   all' eis oikon iousa ta s' autês erga komize,
-OD.1.356   So go into the house and tend to your own work,
+OD.1.356 गृहं गत्वा तु स्वकीयं कर्म सम्यक् समाचर (तेलेमखः - किन्तु गृहम् गत्वा स्वकीयानि कर्माणि कुरु ।)
 
-OD.1.357   histon t' êlakatên te, kai amphipoloisi keleue
-OD.1.357   the loom and distaff, and bid your handmaids
+OD.1.357 वेम तर्कुं तथा दासीराज्ञापय यथाविधि (तेलेमखः - वयनयन्त्रे तर्कौ च अवधानम् देहि । दासीः च आज्ञापय ।)
 
-OD.1.358   ergon epoichesthai: muthos d' andressi melêsei
-OD.1.358   go about their work. Speaking is of concern to men,
+OD.1.358 तदनुष्ठीयतां कार्यं वाक्पुंसां भविता धुरि (तेलेमखः - स्वकार्यम् कर्तुम् । वचनम् तु पुरुषाणाम् चिन्ता भविष्यति ।)
 
-OD.1.359   pasi, malista d' emoi: tou gar kratos est' eni oikôi.
-OD.1.359   to all, especially to me, for the power in this house is mine."
+OD.1.359 सर्वेषां च विशेषान्मे मम हि प्रभुता गृहे (तेलेमखः - सर्वेषाम् विशेषतः तु मम । यतः गृहे मम एव अधिकारः अस्ति ।)
 
 
 
-OD.1.360   hê men thambêsasa palin oikonde bebêkei:
-OD.1.360   Astonished, she went back to the house,
+OD.1.360 सा तु विस्मयमापन्ना पुनर्गृहमुपागमत् (ततः विस्मिता पेनेलोपेया पुनः गृहम् गता ।)
 
-OD.1.361   paidos gar muthon pepnumenon entheto thumôi.
-OD.1.361   for she put in her heart the astute words of her son.
+OD.1.361 पुत्रस्य हि वचो धीमदधारयत्स्वचेतसि (यतः तया पुत्रस्य बुद्धिमत् वचनम् मनसि स्थापितम् ।)
 
-OD.1.362   es d' huperôi' anabasa sun amphipoloisi gunaixi
-OD.1.362   When she'd gone up to the upper floor with her handmaid women,
+OD.1.362 हर्म्यमारुह्य सा तुङ्गं दासीस्त्रीजनसंयुता (ततः सा दासीभिः स्त्रीभिः सह उपरितनकक्षम् आरुह्य ।)
 
-OD.1.363   klaien epeit' Odusêa philon posin, ophra hoi hupnon
-OD.1.363   she then wept for Odysseus, her beloved husband,
+OD.1.363 रोषणं सा पतिं कान्तं निद्रां यावद्रुरोद सा (ततः तया प्रियः पतिः ओदुसेयः रुदितः यावत् तस्यै निद्रा ।)
 
-OD.1.364   hêdun epi blepharoisi bale glaukôpis Athênê.
-OD.1.364   until bright-eyed Athena cast sweet sleep upon her eyelids.
+OD.1.364 पक्ष्मसु मधुरां निद्रां प्राक्षिपन्नीललोचना (नीलनयनया अथेनया तस्याः पक्ष्मसु मधुरा निद्रा क्षिप्ता ।)
 
 
 
-OD.1.365   mnêstêres d' homadêsan ana megara skioenta,
-OD.1.365   The suitors raised an uproar throughout the shadowy palace,
+OD.1.365 सच्छायेषु गृहेष्वन्तः प्रार्थिनो बहु चुक्रुशुः (ततः प्रार्थिभिः छायावत्सु भवनेषु कोलाहलः कृतः ।)
 
-OD.1.366   pantes d' êrêsanto parai lecheessi klithênai.
-OD.1.366   and all prayed to lie in bed beside her.
+OD.1.366 सर्वे च प्रार्थयामासुस्तल्पे शयितुमन्तिके (ततः सर्वैः तस्याः शयने पार्श्वे शयितुम् प्रार्थितम् ।)
 
-OD.1.367   toisi de Têlemachos pepnumenos êrcheto muthôn:
-OD.1.367   Then astute Telemachus was first to speak among them:
+OD.1.367 तेषु दूरमघो धीमान्वचो वक्तुं प्रचक्रमे (तेषु तु बुद्धिमता तेलेमखेन वचनम् आरब्धम् ।)
 
 
 
-OD.1.368   mêtros emês mnêstêres huperbion hubrin echontes,
-OD.1.368   "Suitors of my mother, with your arrogant wantonness,
+OD.1.368 मन्मातुः प्रार्थिनो दुष्टा दर्पमुग्रं समाश्रिताः (तेलेमखः - हे मम मातुः प्रार्थिनः अतिशयम् दर्पम् धारयन्तः ।)
 
-OD.1.369   nun men dainumenoi terpômetha, mêde boêtus
-OD.1.369   let's now enjoy our feasting, and let there be no uproar,
+OD.1.369 भुञ्जानास्तु प्रहृष्याम मा भूत्कोलाहलस्त्विह (तेलेमखः - अधुना तावत् भुञ्जानाः वयम् रमामहै । मा च कोलाहलः भवतु ।)
 
-OD.1.370   estô, epei to ge kalon akouemen estin aoidou
-OD.1.370   since it is a fine thing, listening to a singer
+OD.1.370 अस्त्वेवं हि सदा भद्रं शंसकं श्रोतुमादरात् (तेलेमखः - अस्तु यतः गायकम् श्रोतुम् इदम् खलु शोभनम् अस्ति ।)
 
-OD.1.371   toioud' hoios hod' esti, theois enalinkios audên.
-OD.1.371   such as this one is, in voice just like the gods.
+OD.1.371 ईदृशं योऽयमाभाति देवैस्तुल्यं स्वरेण च (तेलेमखः - एतादृशम् यथा अयम् अस्ति देवैः सदृशम् स्वरेण ।)
 
-OD.1.372   êôthen d' agorênde kathezômestha kiontes
-OD.1.372   But at dawn let's go and sit down in assembly,
+OD.1.372 प्रातर्गत्वा सभां सर्वे तत्राशूपविशाम वै (तेलेमखः - प्रातः तु सभाम् गत्वा वयम् उपविशाम ।)
 
-OD.1.373   pantes, hin' humin muthon apêlegeôs apoeipô,
-OD.1.373   all of us, so I may declare outright my will to you,
+OD.1.373 सर्वेभ्यश्च वचः स्पष्टं युष्मभ्यं प्रब्रवाण्यहम् (तेलेमखः - सर्वेभ्यः अहम् युष्मभ्यम् स्पष्टम् वचनम् वदानि ।)
 
-OD.1.374   exienai megarôn: allas d' alegunete daitas,
-OD.1.374   that you leave my palace. Find other meals,
+OD.1.374 निर्गच्छत गृहेभ्यो मे अन्यान्भोजान्विधत्त च (तेलेमखः - मम भवनेभ्यः बहिः गच्छत । अन्यानि च भोजनानि आयोजयत ।)
 
-OD.1.375   huma ktêmat' edontes, ameibomenoi kata oikous.
-OD.1.375   and eat your own possessions, and take turns at your houses.
+OD.1.375 खादत स्वानि द्रव्याणि पर्यायेण गृहं गृहम् (तेलेमखः - स्वकीयानि धनानि खादत पर्यायेण गृहम् प्रति गच्छन्तः ।)
 
-OD.1.376   ei d' humin dokeei tode lôiteron kai ameinon
-OD.1.376   But if this seems more desirable and better to you,
+OD.1.376 यदि वो रोचते त्वेवं लाभदं श्रेय एव च (तेलेमखः - यदि तु युष्माकम् इदम् लाभकरम् च श्रेयः च भाति ।)
 
-OD.1.377   emmenai, andros henos bioton nêpoinon olesthai,
-OD.1.377   to destroy one man's substance without compensation,
+OD.1.377 पुंस एकस्य जीवस्य विना दण्डं तु नाशनम् (तेलेमखः - एकस्य नरस्य जीविकायाः निष्प्रतीकारम् नाशनम् ।)
 
-OD.1.378   keiret': egô de theous epibôsomai aien eontas,
-OD.1.378   then consume it. I'll cry out to the everlasting gods,
+OD.1.378 तर्हि नाशयताहं त्वत्राह्वास्ये शाश्वतान्सुरान् (तेलेमखः - तर्हि नाश्यत । अहम् तु सदा भवतः देवान् आह्वास्यामि ।)
 
-OD.1.379   ai ke pothi Zeus dôisi palintita erga genesthai:
-OD.1.379   in hope that somehow Zeus grant that there be deeds of requital.
+OD.1.379 यदि दद्यात्कदाचिद्द्यौः प्रतिकर्म यथा भवेत् (तेलेमखः - यदि कदाचित् ज्यूसः दद्यात् यत् प्रतीकारकर्माणि भवेयुः ।)
 
-OD.1.380   nêpoinoi ken epeita domôn entosthen oloisthe.
-OD.1.380   Then, without compensation, inside this house you'll perish!"
+OD.1.380 ततो गृहे विनश्येत यूयं निष्क्रयवर्जिताः (तेलेमखः - तदा यूयम् विना निष्क्रयम् गृहस्य अन्तः नश्येत ।)
 
 
 
-OD.1.381   hôs ephath', hoi d' ara pantes odax en cheilesi phuntes
-OD.1.381   So said he, and all bit their lips and marveled
+OD.1.381 दूरमघे वदत्येवं दन्तैरोष्ठान्हि तेऽदशन् (तेलेमखेन एवम् उक्तम् । सर्वैः वरैः ओष्ठाः दन्तैः दष्टाः ।)
 
-OD.1.382   Têlemachon thaumazon, ho tharsaleôs agoreue.
-OD.1.382   at Telemachus, because he spoke undaunted.
+OD.1.382 धीरं ब्रुवति ते जग्मुर्दूरमघेऽथ विस्मयम् (वराः तेलेमखम् प्रति विस्मिताः । तेलेमखेन धैर्येण उक्तम् ।)
 
 
 
-OD.1.383   ton d' aut' Antinoos prosephê, Eupeitheos huios:
-OD.1.383   Eupeithes' son Antinous said back to him:
+OD.1.383 तमुवाच सुबोधस्य पुत्रः प्रतिमतिस्तदा (एवुपेयिथस्य पुत्रेण अन्तिनोवेन तेलेमखः उक्तः ।)
 
-OD.1.384   Têlemach', ê mala dê se didaskousin theoi autoi
-OD.1.384   "Telemachus, it must be that the gods themselves teach you
+OD.1.384 भो दूरमघ नूनं त्वां शिक्षयन्ति सुराः स्वयम् (अन्तिनोवः - हे तेलेमख सत्यम् देवाः एव त्वाम् शिक्षयन्ति ।)
 
-OD.1.385   hupsagorên t' emenai kai tharsaleôs agoreuein:
-OD.1.385   to be a bold talker and to speak undaunted.
+OD.1.385 उद्धतोऽसि प्रवक्ता च तथा धीरं प्रभाषसे (अन्तिनोवः - देवाः त्वाम् उद्धतम् वक्तारम् भवितुम् धैर्येण वदितुम् शिक्षयन्ति ।)
 
-OD.1.386   mê se g' en amphialôi Ithakêi basilêa Kroniôn
-OD.1.386   Let Cronion not make you king in sea-girt Ithaca,
+OD.1.386 समुद्रवलये द्वीपे नृपं त्वां मा करोत्सुरः (अन्तिनोवः - द्यौष्पिता त्वाम् समुद्रपरिवृतायाम् इथाकायाम् नृपम् मा करोतु ।)
 
-OD.1.387   poiêseien, ho toi geneêi patrôion estin.
-OD.1.387   which is hereditary to your family!"
+OD.1.387 यत्तु ते जन्मना राज्यं पैतृकं वर्तते खलु (अन्तिनोवः - यत् राज्यम् तव जन्मना पैतृकम् अस्ति तत् देवेशः तुभ्यम् मा ददातु ।)
 
 
 
-OD.1.388   ton d' au Têlemachos pepnumenos antion êuda:
-OD.1.388   Astute Telemachus said back to him in turn:
+OD.1.388 दूरमघः सुमेधा अब्रवीत्प्रतिमतिं तदा (धीमता तेलेमखेन अन्तिनोवम् प्रति उक्तम् ।)
 
-OD.1.389   Antino', ei per moi nemesêseai hotti ken eipô;
-OD.1.389   "Antinous, even if you'll be offended by what I say,
+OD.1.389 प्रतिमते वदाम्यद्य कुप्येः किमु तदा हि मे (तेलेमखः - हे अन्तिनोव यत् अहम् वदामि तेन किम् त्वम् मह्यम् क्रुध्यसि ।)
 
-OD.1.390   kai ken tout' etheloimi Dios ge didontos aresthai.
-OD.1.390   I'd be willing to take this for myself, if Zeus should give it.
+OD.1.390 देवेशो यदि दद्यात्तत् प्राप्तुमिच्छामि तद्ध्रुवम् (तेलेमखः - यदि द्यौष्पिता ददाति तर्हि अहम् एतत् स्वीकरोमि ।)
 
-OD.1.391   ê phêis touto kakiston en anthrôpoisi tetuchthai;
-OD.1.391   Do you think this the worst thing in the world that can happen?
+OD.1.391 किमेतद्भाषसे नूनं पापिष्ठं वर्तते नृषु (तेलेमखः - किम् त्वम् वदसि यत् एतत् मनुष्येषु अतीव निकृष्टम् अस्ति ।)
 
-OD.1.392   ou men gar ti kakon basileuemen: aipsa te hoi dô
-OD.1.392   For there's nothing bad in being king. Suddenly, one's house
+OD.1.392 नृपत्वं न हि दोषाय शीघ्रं तद्गृहमृध्यति (तेलेमखः - नृपत्वम् न खलु किञ्चित् अशुभम् अस्ति । शीघ्रम् नृपस्य गृहम् समृद्धम् भवति ।)
 
-OD.1.393   aphneion peletai kai timêesteros autos.
-OD.1.393   becomes wealthy and oneself more esteemed.
+OD.1.393 गृहं तस्य समृद्धं स्यात् स च पूज्यतरो भवेत् (तेलेमखः - नृपस्य गृहम् धनसम्पन्नम् भवति । नृपः स्वयम् अधिकम् सम्माननीयः भवति ।)
 
-OD.1.394   all' êtoi basilêes Achaiôn eisi kai alloi
-OD.1.394   But, there are indeed Achaean kings, and also many
+OD.1.394 सन्ति नूनमखेयानामपरेऽपि महीभुजः (तेलेमखः - किन्तु अखेयानाम् अन्ये अपि राजानः सन्ति ।)
 
-OD.1.395   polloi en amphialôi Ithakêi, neoi êde palaioi,
-OD.1.395   others in sea-girt Ithaca, young and old,
+OD.1.395 द्वीपेऽस्मिन्बहवो वृद्धा युवानश्च महीभुजः (तेलेमखः - समुद्रपरिवृतायाम् इथाकायाम् बहवः युवानः वृद्धाः राजानः सन्ति ।)
 
-OD.1.396   tôn ken tis tod' echêisin, epei thane dios Odusseus:
-OD.1.396   any of whom may have this, once divine Odysseus has died.
+OD.1.396 तेषामन्यतमो राज्यं लभतां रोषणे मृते (तेलेमखः - तेषु अन्यतमः एतत् राज्यम् प्राप्नोतु यतः दिव्यः ओदुसेयः मृतः ।)
 
-OD.1.397   autar egôn oikoio anax esom' hêmeteroio
-OD.1.397   But I'll be lord of our house and of the slaves
+OD.1.397 अस्माकं तु गृहस्येशो भविष्याम्यहमेव हि (तेलेमखः - किन्तु अहम् अस्माकम् गृहस्य स्वामी भविष्यामि ।)
 
-OD.1.398   kai dmôôn, hous moi lêissato dios Odusseus.
-OD.1.398   whom divine Odysseus took by pillage for me!"
+OD.1.398 दासानां च तथा ये हि रोषणेन जिता मम (तेलेमखः - अहम् तेषाम् दासानाम् स्वामी भविष्यामि ये दिव्येन ओदुसेयेन मह्यम् युद्धेन अर्जिताः ।)
 
 
 
-OD.1.399   ton d' aut' Eurumachos Polubou païs antion êuda:
-OD.1.399   Polybus' son Eurymachus said back to him in turn:
+OD.1.399 तं बहुगोः सुतः प्राहोरूमघस्तदनन्तरम् (पोलुबस्य पुत्रेण एवुरुमखेन तेलेमखः प्रति उक्तः ।)
 
 OD.1.400   Têlemach', êtoi tauta theôn en gounasi keitai,
 OD.1.400   "Telemachus, indeed, these things lie on gods' knees,
