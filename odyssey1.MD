@@ -852,60 +852,41 @@ OD.1.424 ततः स्वकं गृहं जग्मुः प्रत�
 
 OD.1.425 दूरमघो जगामाथ रम्याङ्गणे गृहं स्वकम् (तेलेमखः अतिसुन्दरस्य प्राङ्गणस्य मध्ये स्थितम् स्वकीयम् शयनगृहम् प्रति गतः ।)
 
-OD.1.426   hupsêlos dedmêto periskeptôi eni chôrôi,
-OD.1.426   in an open place high above the gorgeous courtyard,
+OD.1.426 दूरमघोच्चवेश्म स्वं दृश्यस्थले व्यधीयत (तेलेमखस्य उच्चः शयनप्रकोष्ठः सर्वतोदृश्ये स्थाने निर्मितः ।)
 
-OD.1.427   enth' ebê eis eunên polla phresi mermêrizôn.
-OD.1.427   went to bed, and in his mind he pondered many things.
+OD.1.427 दूरमघो गतः शय्यां बहु मनसि चिन्तयन् (तेलेमखः तत्र शयनम् गतः । तेलेमखेन मनसि अनेकम् चिन्तितम् ।)
 
-OD.1.428   tôi d' ar' ham' aithomenas daïdas phere kedn' eiduia
-OD.1.428   Devoted Eurycleia, daughter of Ops Peisenorides,
+OD.1.428 दूरमघेन साध्वी सा दीप्तोल्काः समधारयत् (तेलेमखेन सह साध्व्या परिचारिकया प्रज्वलिताः उल्काः नीताः ।)
 
-OD.1.429   Euruklei', Ôpos thugatêr Peisênoridao,
-OD.1.429   carried burning torches by his side.
+OD.1.429 नृबोधजाक्षपुत्री सा ह्युरुश्रवा इति श्रुता (तेलेमखस्य परिचारिका पेसेनोरस्य पुत्रस्य ओपस्य दुहिता एवुरुक्लेया नाम स्थिता ।)
 
-OD.1.430   tên pote Laertês priato kteatessin heoisi
-OD.1.430   Laertes had bought her with his own possessions once upon a time,
+OD.1.430 तां लोकेरः पुराक्रीणात् स्वकीयैरेव वित्तकैः (पुरा लायेर्तेन स्वकीयैः धनैः एवुरुक्लेया क्रीता ।)
 
-OD.1.431   prôthêbên et' eousan, eeikosaboia d' edôken,
-OD.1.431   when she was still in the bloom of youth. He'd given twenty oxen,
+OD.1.431 नवयौवनयुक्तायै विंशतिगोधनं ददौ (नवयौवना एवुरुक्लेया स्थिता । लायेर्तेन एवुरुक्लेयायाः कृते विंशतेः गवाम् मूल्यम् दत्तम् ।)
 
-OD.1.432   isa de min kednêi alochôi tien en megaroisin,
-OD.1.432   and in his palace valued her as equal to his devoted wife,
+OD.1.432 साध्व्या पत्न्या समं गेहे तां लोकेरोऽभ्यपूजयत् (लायेर्तेन गृहे साध्व्या भार्यया तुल्यम् एवुरुक्लेया मानिता ।)
 
-OD.1.433   eunêi d' ou pot' emikto, cholon d' aleeine gunaikos:
-OD.1.433   but he avoided his wife's anger and never took her to bed.
+OD.1.433 तस्याः शय्यां न लोकेरो भेजे पत्नीरुषो भयात् (लायेर्तेन कदापि एवुरुक्लेयया सह शयने सङ्गः न कृतः । लायेर्तेन स्वकीयायाः भार्यायाः क्रोधः परिहृतः ।)
 
-OD.1.434   hê hoi ham' aithomenas daïdas phere, kai he malista
-OD.1.434   She carried burning torches by his side. Of the bondswomen,
+OD.1.434 दीप्तोल्का बिभ्रती तेन तस्मिन् प्रीता ह्युरुश्रवाः (एवुरुक्लेयया तेलेमखेन सह प्रज्वलिताः उल्काः नीताः । सर्वासु दासीषु एवुरुक्लेया तेलेमखे सर्वाधिकम् स्निग्धा ।)
 
-OD.1.435   dmôiaôn phileeske, kai etrephe tutthon eonta.
-OD.1.435   she had loved him the most and nursed him when he was little.
+OD.1.435 सा तं पुपोष दासीषु बालं सती ह्यतिप्रिया (सर्वासु परिचारिकासु एवुरुक्लेया तेलेमखस्य अतिप्रिया स्थिता । बालः तेलेमखः एवुरुक्लेयया पोषितः ।)
 
-OD.1.436   ôixen de thuras thalamou puka poiêtoio,
-OD.1.436   He opened the door of the carefully made room,
+OD.1.436 सुक्लृप्तस्य प्रकोष्ठस्य द्वाराण्यपावृणोच्च सा (एवुरुक्लेयया सुदृढस्य शयनप्रकोष्ठस्य द्वाराणि उद्घाटितानि ।)
 
-OD.1.437   hezeto d' en lektrôi, malakon d' ekdune chitôna:
-OD.1.437   sat down on the bed, took off his soft tunic,
+OD.1.437 निषसादाथ पर्यङ्के व्यमुञ्चन्मृदुकञ्चुकम् (तेलेमखः शयने उपविष्टः । तेलेमखेन मृदुः कञ्चुकः अवतारितः ।)
 
-OD.1.438   kai ton men graiês pukimêdeos embale chersin.
-OD.1.438   and dropped it into the crafty old woman's hands.
+OD.1.438 स प्राज्ञायाश्च वृद्धायाः करयोः कञ्चुकं न्यधात् (तेलेमखेन कञ्चुकः प्राज्ञायाः वृद्धायाः एवुरुक्लेयायाः हस्तयोः निक्षिप्तः ।)
 
-OD.1.439   hê men ton ptuxasa kai askêsasa chitôna,
-OD.1.439   Smoothing and folding his tunic,
+OD.1.439 संपुट्य तं परिष्कृत्य कञ्चुकं सा व्यधारयत् (एवुरुक्लेयया कञ्चुकः पुटितः परिष्कृतः ।)
 
-OD.1.440   passalôi ankremasasa para trêtoisi lechessi
-OD.1.440   she hung it on a peg beside the perforated bedframe,
+OD.1.440 सुघटस्य च तल्पस्य पार्श्वे दन्ते व्यलम्बयत् (एवुरुक्लेयया कञ्चुकः सुघटितस्य शयनस्य समीपे नागदन्ते अवलम्बितः ।)
 
-OD.1.441   bê rh' imen ek thalamoio, thurên d' eperusse korônêi
-OD.1.441   made her way from the room, pulled the door closed
+OD.1.441 प्रकोष्ठान्निर्गता द्वारं वलयेनाचकर्ष सा (एवुरुक्लेया शयनप्रकोष्ठात् बहिः गता । एवुरुक्लेयया वलयेन द्वारम् आकृष्टम् ।)
 
-OD.1.442   argureêi, epi de klêid' etanussen himanti.
-OD.1.442   by its silver handle, and shot the bolt by its strap.
+OD.1.442 राजतेन समाकृष्य चर्मरज्ज्वार्गलं व्यधात् (एवुरुक्लेयया राजतेन वलयेन द्वारम् आकृष्टम् । एवुरुक्लेयया चर्मरज्ज्वा अर्गलः बद्धः ।)
 
-OD.1.443   enth' ho ge pannuchios, kekalummenos oios aôtôi,
-OD.1.443   There through the night, wrapped in sheep's wool,
+OD.1.443 तत्र मेषोर्णया छन्नः स निन्ये सकलां निशाम् (तेलेमखः तत्र शयने आविरात्रि मेषस्य ऊर्णया आच्छादितः सुप्तः ।)
 
-OD.1.444   bouleue phresin hêisin hodon tên pephrad' Athênê.
-OD.1.444   he considered in his mind the path Athena had shown him.
+OD.1.444 अथिनादिष्टमध्वानं मनसा स व्यचिन्तयत् (तेलेमखेन मनसि मार्गः चिन्तितः । अथिनया पूर्वम् मार्गः निर्दिष्टः ।)
 
