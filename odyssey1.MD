@@ -798,85 +798,59 @@ OD.1.398 दासानां च तथा ये हि रोषणेन �
 
 OD.1.399 तं बहुगोः सुतः प्राहोरूमघस्तदनन्तरम् (पोलुबस्य पुत्रेण एवुरुमखेन तेलेमखः प्रति उक्तः ।)
 
-OD.1.400   Têlemach', êtoi tauta theôn en gounasi keitai,
-OD.1.400   "Telemachus, indeed, these things lie on gods' knees,
+OD.1.400 दूरमघ सुराणां तज्जानुषु को नृपो भवेत् (एवुरुमखः - हे तेलेमख अखेयानाम् कः राजा भविष्यति इति एतत् सर्वम् देवानाम् जानुषु तिष्ठति ।)
 
-OD.1.401   hos tis en amphialôi Ithakêi basileusei Achaiôn:
-OD.1.401   whichever Achaean will be king in sea-girt Ithaca,
+OD.1.401 इथाकायां परीताब्धौ कोऽखेयेषु नृपो भवेत् (एवुरुमखः - सागरवृतायाम् इथाकायाम् अखेयानाम् कः राजा भविष्यति इति देवानाम् अधीनम् अस्ति ।)
 
-OD.1.402   ktêmata d' autos echois kai dômasin hoisin anassois.
-OD.1.402   but may you yourself have your property and rule over your house.
+OD.1.402 धनं स्वयं च भुञ्जीथा गृहं स्वकं च पालयेः (एवुरुमखः - त्वम् एव स्वकीयम् धनम् धारय । स्वकीये गृहे शासनम् कुरु ।)
 
-OD.1.403   mê gar ho g' elthoi anêr hos tis s' aekonta biêphi
-OD.1.403   For let the man not come, to take by force against your will
+OD.1.403 मा गात् स पुरुषो यो वै त्वामकामं बलाद्धरेत् (एवुरुमखः - अनिच्छन्तम् त्वाम् बलात् धनम् हर्तुम् तादृशः पुरुषः मा आगच्छतु ।)
 
-OD.1.404   ktêmat' aporraisei, Ithakês eti naietaôsês.
-OD.1.404   your property from you, while Ithaca is still a place to live in.
+OD.1.404 इथाकायां स्थितायां ते द्रविणं नापकर्षति (एवुरुमखः - यावत् इथाकायाम् जनाः वसन्ति तावत् कश्चित् तव धनम् न अपहरेत् ।)
 
-OD.1.405   all' ethelô se, pheriste, peri xeinoio eresthai,
-OD.1.405   But I want to ask you, most noble sir, about the stranger.
+OD.1.405 प्रष्टुं त्वामभिकाङ्क्षामि श्रेष्ठातिथेः कथां प्रति (एवुरुमखः - हे श्रेष्ठ अतिथेः विषये त्वाम् प्रष्टुम् इच्छामि ।)
 
-OD.1.406   hoppothen houtos anêr, poiês d' ex euchetai einai
-OD.1.406   This man, where is he from, from what country does he claim to be,
+OD.1.406 कुतो ह्यागत एषोऽयं कस्य देशस्य वक्ति सः (एवुरुमखः - एषः पुरुषः कुतः आगतः । एषः कस्य देशस्य अस्ति इति वदति ।)
 
-OD.1.407   gaiês, pou de nu hoi geneê kai patris aroura.
-OD.1.407   where is his father's farm and family,
+OD.1.407 कुत्र तस्य कुलं चास्ते पितृभूमिः क्व विद्यते (एवुरुमखः - तस्य पुरुषस्य वंशः कुत्र अस्ति । तस्य पितृभूमिः अपि कुत्र अस्ति ।)
 
-OD.1.408   êe tin' angeliên patros pherei erchomenoio,
-OD.1.408   and did he bring some news of your father's coming,
+OD.1.408 किं वा पितुः समायातो वार्तां काञ्चिदुपाहरेत् (एवुरुमखः - अथवा अतिथिः आगमिष्यतः तव पितुः काञ्चित् वार्ताम् आनयति ।)
 
-OD.1.409   ê heon autou chreios eeldomenos tod' hikanei;
-OD.1.409   or did he come here wanting to do business of his own?
+OD.1.409 अथवा स्वार्थमिच्छन्नत्र समायाति केवलम् (एवुरुमखः - अथवा अतिथिः स्वकीयम् प्रयोजनम् इच्छन् अत्र आगच्छति ।)
 
-OD.1.410   hoion anaïxas aphar oichetai, oud' hupemeine
-OD.1.410   How quickly he sprang up and left and didn't hang around
+OD.1.410 कथमुत्थाय यातोऽसौ न च तस्थौ प्रतीक्षितुम् (एवुरुमखः - अतिथिः कथम् सहसा उत्थितः गतः । अतिथिः अत्र न स्थितः ।)
 
-OD.1.411   gnômenai: ou men gar ti kakôi eis ôpa eôikei.
-OD.1.411   to be recognized, for he seemed nothing like a coward to my eye."
+OD.1.411 ज्ञातुं न हीनवद्वक्त्रे सोऽदृश्यत कदाचन (एवुरुमखः - अतिथिः ज्ञातुम् न स्थितः । अतिथिः दर्शनेन नीचः इव न लक्षितः ।)
 
 
 
-OD.1.412   ton d' au Têlemachos pepnumenos antion êuda:
-OD.1.412   Astute Telemachus said back to him in turn:
+OD.1.412 दूरमघो हि तं वाचा प्रत्युवाच सुबुद्धिमान् (ततः बुद्धिमता तेलेमखेन एवुरुमखः उक्तः ।)
 
-OD.1.413   Eurumach', êtoi nostos apôleto patros emoio:
-OD.1.413   "Eurymachus, my father's return home is surely done for.
+OD.1.413 उरूमघ पितुर्नूनं नष्टः प्रत्यागमो मम (तेलेमखः - हे एवुरुमख मम पितुः पुनरागमनम् नष्टम् ।)
 
-OD.1.414   out' oun angeliêi eti peithomai, ei pothen elthoi,
-OD.1.414   So, I neither believe news, if it comes from anywhere,
+OD.1.414 अतो न श्रद्धधे वार्तां कुतश्चिदपि चेदियात् (तेलेमखः - अतः कुतश्चित् आगतायाम् वार्तायाम् अहम् इदानीम् विश्वासम् न करोमि ।)
 
-OD.1.415   oute theopropiês empazomai, hên tina mêtêr
-OD.1.415   nor attend to prophecy, whatever my mother
+OD.1.415 न वा दैवं वचो मन्ये यन्माता परिपृच्छति (तेलेमखः - मम माता याम् भविष्यवाणीम् पृच्छति ताम् अपि अहम् न गणयामि ।)
 
-OD.1.416   es megaron kalesasa theopropon exereêtai.
-OD.1.416   may ask about when she calls a prophet to our hall.
+OD.1.416 गृहमाहूय दैवज्ञं प्रश्नान् माता हि पृच्छति (तेलेमखः - मम माता दैवज्ञम् गृहम् आहूय तस्मात् दैवज्ञात् प्रश्नान् पृच्छति ।)
 
-OD.1.417   xeinos d' houtos emos patrôios ek Taphou esti,
-OD.1.417   This stranger is of my father's family from Taphos
+OD.1.417 ताफद्वीपात् सुहृन्मेऽयं पैतृकोऽतिथिरेव च (तेलेमखः - एषः अतिथिः ताफद्वीपात् मम पैतृकः सुहृत् अस्ति ।)
 
-OD.1.418   Mentês Anchialoio daïphronos euchetai einai
-OD.1.418   and claims he's Mentes, son of wise Anchialus,
+OD.1.418 अंहुसलिलजो धीमान्मनस्वीति स भाषते (तेलेमखः - एषः अतिथिः बुद्धिमतः अङ्खियालस्य पुत्रः मेन्तेसः अस्ति इति वदति ।)
 
-OD.1.419   huios, atar Taphioisi philêretmoisin anassei.
-OD.1.419   and that he rules the oar-loving Taphians."
+OD.1.419 नौप्रियाणां च शास्तासौ ताफद्वीपीयभूपतिः (तेलेमखः - मेन्तेसः अङ्खियालस्य पुत्रः अस्ति । मेन्तेसः नौप्रियाणाम् ताफद्वीपीयानाम् राजा अस्ति ।)
 
-OD.1.420   hôs phato Têlemachos, phresi d' athanatên theon egnô.
-OD.1.420   So said Telemachus, but in his heart he recognized the immortal goddess.
+OD.1.420 दूरमघोऽब्रवीदेवं देवीं मत्यामरामवैत् (तेलेमखेन एवम् उक्तम् । तेलेमखेन मनसि अमरा देवी ज्ञाता ।)
 
-OD.1.421   hoi d' eis orchêstun te kai himeroessan aoidên
-OD.1.421   Turning to dancing and delightful song,
+OD.1.421 नृत्यं मनोहरं गीतं तेऽभजन्त मुदा तदा (प्रार्थकाः नृत्यम् मनोहरम् गीतम् च प्रति गताः ।)
 
-OD.1.422   trepsamenoi terponto, menon d' epi hesperon elthein.
-OD.1.422   they enjoyed themselves and waited for evening to come.
+OD.1.422 व्यावृत्याथ व्यमोदन्त प्रत्यैक्षन्त निशामुखम् (नृत्यम् गीतम् च प्रति परावृत्ताः प्रार्थकाः मोदिताः । प्रार्थकैः सन्ध्याकालः प्रतीक्षितः ।)
 
-OD.1.423   toisi de terpomenoisi melas epi hesperos êlthe:
-OD.1.423   Dark evening came upon them as they enjoyed themselves.
+OD.1.423 तेषु मोदत्सु सन्ध्याभूत् कृष्णा त्वरितमागता (मोदमानानाम् प्रार्थकानाम् उपरि कृष्णः सन्ध्याकालः आगतः ।)
 
-OD.1.424   dê tote kakkeiontes eban oikonde hekastos.
-OD.1.424   Then each went home to rest.
+OD.1.424 ततः स्वकं गृहं जग्मुः प्रत्येकं शयितुं नराः (ततः प्रत्येकम् प्रार्थकः शयितुम् स्वकीयम् गृहम् गतः ।)
 
-OD.1.425   Têlemachos d', hothi hoi thalamos perikalleos aulês
-OD.1.425   Telemachus, where a chamber had been built for him
+OD.1.425 दूरमघो जगामाथ रम्याङ्गणे गृहं स्वकम् (तेलेमखः अतिसुन्दरस्य प्राङ्गणस्य मध्ये स्थितम् स्वकीयम् शयनगृहम् प्रति गतः ।)
 
 OD.1.426   hupsêlos dedmêto periskeptôi eni chôrôi,
 OD.1.426   in an open place high above the gorgeous courtyard,
