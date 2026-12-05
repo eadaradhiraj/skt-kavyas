@@ -1,152 +1,100 @@
-OD.2.1   êmos d' êrigeneia phanê rhododaktulos Êôs,
-OD.2.1   When early-born rose-fingered Dawn appeared,
+OD.2.1 प्रभातेऽरुणहस्तोषाः प्रादुरासीत्सुशोभना (उषाः प्रभाते आगता ।)
 
-OD.2.2   ôrnut' ar' ex eunêphin Odussêos philos huios
-OD.2.2   Odysseus' beloved son arose from bed,
+OD.2.2 ततस्तल्पात्समुत्तस्थौ रोषणस्य प्रियः सुतः (तदा ओदुसेयस्य प्रियः पुत्रः तेलेमखः शय्यायाः उत्थितः ।)
 
-OD.2.3   heimata hessamenos, peri de xiphos oxu thet' ômôi,
-OD.2.3   put on his clothes, slung a sharp sword around his shoulder,
+OD.2.3 धृत्वा वस्त्राणि गात्रेषु स्कन्धे तीक्ष्णासिमादधे (तेलेमखेन वस्त्राणि धृतानि । तेलेमखेन स्कन्धे तीक्ष्णः खड्गः निहितः ।)
 
-OD.2.4   possi d' hupo liparoisin edêsato kala pedila,
-OD.2.4   tied fine sandals beneath sleek feet,
+OD.2.4 स्निग्धयोः पादयोश्चाधो बबन्ध पादुके शुभे (तेलेमखेन स्निग्धयोः पादयोः अधः शोभने पादुके बद्धे ।)
 
-OD.2.5   bê d' imen ek thalamoio theôi enalinkios antên.
-OD.2.5   and made his way from the bedroom looking like a god.
+OD.2.5 प्रकोष्ठाद्बहिरागच्छत्सुरो दूरमघो यथा (तेलेमखः देवः इव साक्षात् प्रकोष्ठात् बहिः गतः ।)
 
-OD.2.6   aipsa de kêrukessi liguphthongoisi keleuse
-OD.2.6   At once he bid his clear-voiced heralds
+OD.2.6 सद्यो दूरमघो दूतानुच्चस्वरानचोदयत् (तदा तेलेमखेन शीघ्रम् उच्चस्वराः दूताः आदिष्टाः ।)
 
-OD.2.7   kêrussein agorênde karê komoôntas Achaious.
-OD.2.7   to summon to assembly the hairy-headed Achaeans.
+OD.2.7 दीर्घकेशानखेयांस्ते समाह्वयन्सभास्थलम् (दूतैः दीर्घकेशाः अखेयाः सभास्थलम् आहूताः ।)
 
-OD.2.8   hoi men ekêrusson, toi d' êgeironto mal' ôka.
-OD.2.8   They summoned, and they assembled very quickly.
+OD.2.8 दूताः समाह्वयन्घोषैरखेयाः शीघ्रमाययुः (दूतैः घोषणा कृता । अखेयाः अतीव शीघ्रम् समवेताः ।)
 
-OD.2.9   autar epei rh' êgerthen homêgerees t' egenonto,
-OD.2.9   Then after they assembled and were together,
+OD.2.9 ततोऽखेयाः समागम्य तत्रैकत्र समासदन् (ततः सर्वे अखेयाः सभायाम् एकत्र समवेताः ।)
 
-OD.2.10   bê rh' imen eis agorên, palamêi d' eche chalkeon enchos,
-OD.2.10   he made his way to the assembly holding a bronze spear in his palm,
+OD.2.10 सभां दूरमघः प्रायात्ताम्रकुन्तं करे दधत् (तेलेमखः सभास्थलम् गतः । तेलेमखेन हस्ते ताम्रमयः कुन्तः धृतः ।)
 
-OD.2.11   ouk oios, hama tôi ge duô kunes argoi heponto.
-OD.2.11   not alone; flashing-footed dogs followed with him.
+OD.2.11 नासौ गतोऽसहायस्तु श्वानौ द्वौ सह जग्मतुः (तेलेमखः न एकाकी गतः । तेलेमखम् द्वौ शीघ्रगौ श्वानौ अनुगतौ ।)
 
-OD.2.12   thespesiên d' ara tôi ge charin katecheuen Athênê.
-OD.2.12   Athena poured abundant grace upon him,
+OD.2.12 अथिना दिव्यलावण्यं तस्मिन्न्यषिञ्चदुत्तमम् (अथिनादेव्या तेलेमखे अद्भुता कान्तिः सिक्ता ।)
 
-OD.2.13   ton d' ara pantes laoi eperchomenon thêeunto:
-OD.2.13   so all men gazed at him as he approached.
+OD.2.13 तं दूरमघमायान्तं ददृशुर्विस्मिता जनाः (आगच्छन्तम् तेलेमखम् दृष्ट्वा सर्वे जनाः विस्मिताः ।)
 
-OD.2.14   hezeto d' en patros thôkôi, eixan de gerontes.
-OD.2.14   He sat in his father's seat as the old men gave way.
+OD.2.14 पितुरासनमासीदद्वृद्धाश्चापासरंस्ततः (तेलेमखः पितुः आसने उपविष्टः । वृद्धाः अपसृताः ।)
 
-OD.2.15   toisi d' epeith' hêrôs Aiguptios êrch' agoreuein,
-OD.2.15   The hero Aegyptius, who was bent with old age
+OD.2.15 अखेयेषु ततो वीरो मिश्रीयः प्रागभाषत (तदा अखेयानां मध्ये वीरेण ऐगुप्तियेन प्रथमम् भाषणम् आरब्धम् ।)
 
-OD.2.16   hos dê gêraï kuphos eên kai muria êidê.
-OD.2.16   and had seen countless things, was the first of them to speak,
+OD.2.16 जराकुब्जः स मेधावी विद्वानासीदनेकवित् (ऐगुप्तियः वार्धकेन कुब्जः जातः । ऐगुप्तियेन अनन्ताः विषयाः ज्ञाताः ।)
 
-OD.2.17   kai gar tou philos huios ham' antitheôi Odusêi
-OD.2.17   for his beloved son had gone with godlike Odysseus
+OD.2.17 मिश्रीयस्य सुतोऽप्यागात्स रोषणेन संयुतः (ऐगुप्तियस्य प्रियः पुत्रः अपि देवतुल्येन ओदुसेयेन सह गतः ।)
 
-OD.2.18   Ilion eis eupôlon ebê koilêis eni nêusin,
-OD.2.18   in the hollow ships to fine-foaled Ilium,
+OD.2.18 स जगाम सुवाजं च गम्भीरैर्वरणं प्लवैः (ऐगुप्तियस्य पुत्रः गम्भीराभिः नौभिः शोभनाश्वम् इलियम् गतः ।)
 
-OD.2.19   Antiphos aichmêtês: ton d' agrios ektane Kuklôps
-OD.2.19   the spearman Antiphus, whom the savage Cyclops killed
+OD.2.19 कुन्तभृत्प्रतिभो वीरश्चक्राक्षेण हतो बलात् (कुन्तधारी वीरः आन्तिफः क्रूरेण कुक्लोपेन हतः ।)
 
-OD.2.20   en spêi glaphurôi, pumaton d' hôplissato dorpon.
-OD.2.20   in his hollow cave, the last he made a meal of.
+OD.2.20 गम्भीरायां गुहायां स चक्रे तमन्तिमं चरुम् (क्रूरेण कुक्लोपेन गम्भीरायाम् गुहायाम् आन्तिफः अन्तिमम् भोजनम् कृतः ।)
 
-OD.2.21   treis de hoi alloi esan, kai ho men mnêstêrsin homilei,
-OD.2.21   He had three others, and while one, Eurynomus, consorted
+OD.2.21 त्रयोऽभूवन्सुताश्चान्ये स चचारार्थिभिः सह (ऐगुप्तियस्य अन्ये त्रयः पुत्राः स्थिताः । तेषु पुत्रेषु एकः प्रार्थकैः सह मिलितः ।)
 
-OD.2.22   Eurunomos, duo d' aien echon patrôia erga.
-OD.2.22   with the suitors, the other two always kept their father's farm,
+OD.2.22 स चोरुभूरभूद्द्वौ तु पित्र्यं कर्म हि चक्रतुः (एकस्य नाम एवुरुनोमः स्थितम् । अन्यौ द्वौ पुत्रौ सर्वदा पित्र्ये कृषिकर्मणि रतौ जातौ ।)
 
-OD.2.23   all' oud' hôs tou lêthet' oduromenos kai acheuôn.
-OD.2.23   but even so, in grief and lamentation, he did not forget him.
+OD.2.23 न व्यस्मरत्तथाप्येनं रुदन्वै शोकविह्वलः (तथापि विलपता शोचता ऐगुप्तियेन मृतः पुत्रः आन्तिफः न विस्मृतः ।)
 
-OD.2.24   tou ho ge dakru cheôn agorêsato kai meteeipe:
-OD.2.24   Shedding tears for him, he spoke and said:
+OD.2.24 तदर्थमश्रु मुञ्चन्स मिश्रीयः समभाषत (पुत्राय आन्तिफाय अश्रूणि मुञ्चता ऐगुप्तियेन सभायाम् उक्तम् ।)
 
+OD.2.25 इथाकावासिनो नूनं **यद्वक्ष्यामि निबोधत** (ऐगुप्तियः - हे इथाकावासिनः अधुना मम वचनम् शृणुत । अहम् यत् वक्ष्यामि तत् अवगच्छत ।)
 
+OD.2.26 नाभूत्कदापि नो गोष्ठी न सभा च समागता (ऐगुप्तियः - अस्माकम् सभा गोष्ठी वा कदापि न जाता ।)
 
-OD.2.25   keklute dê nun meu, Ithakêsioi, hotti ken eipô:
-OD.2.25   "Hear me now, Ithacans, hear what I say!
+OD.2.27 यदा प्रभृति दिव्योऽगाद्गम्भीरै रोषणः प्लवैः (ऐगुप्तियः - यतः देवतुल्यः ओदुसेयः गम्भीराभिः नौभिः गतः ।)
 
-OD.2.26   oute poth' hêmeterê agorê genet' oute thoôkos
-OD.2.26   Neither an assembly or session of ours has ever occurred
+OD.2.28 अधुना केन चाहूताः कस्येदं कार्यमागतम् (ऐगुप्तियः - अधुना केन जनाः एवम् समाहूताः । कस्य ईदृशम् महत् कार्यम् उपस्थितम् ।)
 
-OD.2.27   ex hou Odusseus dios ebê koilêis eni nêusi.
-OD.2.27   from when divine Odysseus left in his hollow ship.
+OD.2.29 किं यूनां वाथवा तेषां ये वा वृद्धतरा नराः (ऐगुप्तियः - **यूनाम्** पुरुषाणाम् वा ये वृद्धतराः सन्ति तेषाम् वा ।)
 
-OD.2.28   nun de tis hôd' êgeire; tina chreiô toson hikei
-OD.2.28   Who's gathered us this way now? On whom has such a need come,
+OD.2.30 सैन्यस्यागच्छतो वार्तां किं काञ्चिदशृणोत्स वै (ऐगुप्तियः - किम् तेन आगच्छतः सैन्यस्य काचित् वार्ता श्रुता ।)
 
-OD.2.29   êe neôn andrôn ê hoi progenesteroi eisin;
-OD.2.29   either of the young men or of those who are older?
+OD.2.31 यां नो ब्रूयात्स्फुटं वार्तां पूर्वं बुद्ध्वा स यत्स्वयम् (ऐगुप्तियः - याम् वार्ताम् सः अस्मभ्यम् स्पष्टम् कथयेत् यतः तेन सा पूर्वम् ज्ञाता ।)
 
-OD.2.30   êe tin' angeliên stratou ekluen erchomenoio,
-OD.2.30   Or has he heard a message of the army on the way,
+OD.2.32 अथवान्यत्प्रजाकार्यं प्रकाशयति भाषते (ऐगुप्तियः - अथवा सः अन्यत् किञ्चित् सार्वजनिकम् कार्यम् प्रकाशयति वदति च ।)
 
-OD.2.31   hên ch' hêmin sapha eipoi, hote proteros ge puthoito;
-OD.2.31   which he might clearly tell us, that he'd heard before us?
+OD.2.33 स मे साधुर्मतो धन्यस्तस्मै भूयात्स्वयं तथा (ऐगुप्तियः - सः मह्यम् **उत्तमः पुरुषः धन्यः** प्रतिभाति । **तस्मै स्वयम् तथा भूयात् ।**)
 
-OD.2.32   êe ti dêmion allo piphausketai êd' agoreuei;
-OD.2.32   Or does he declare and speak about some other public matter?
+OD.2.34 द्यौस्तस्मै साधयेद्भद्रं यद्यन्मनसि वाञ्छति (ऐगुप्तियः - द्यौः तस्मै शुभम् सम्पादयतु यत् सः स्वमनसि इच्छति ।)
 
-OD.2.33   esthlos moi dokei einai, onêmenos. eithe hoi autôi
-OD.2.33   He seems a good one, a blessed one, to me. Would that Zeus
+OD.2.35 इत्युक्ते रौषणिस्तस्य वाचा दूरमघोऽतुषत् (एग्युप्तियेन एवम् उक्तम् । ओदुसेयस्य प्रियः पुत्रः तेलेमखः शुभवाचा मुदितः ।)
 
-OD.2.34   Zeus agathon teleseien, ho ti phresin hêisi menoinai.
-OD.2.34   accomplish good for him, whatever he has on his mind."
+OD.2.36 न दूरमघ आस्ते स्म वक्तुमैच्छच्च संसदि (तेलेमखः न अधिकम् कालम् उपविष्टः । तेलेमखेन वक्तुम् इच्छा कृता ।)
+
+OD.2.37 दण्डं दूरमघे दूतः सभामध्ये ददौ तदा (तेलेमखः सभामध्ये स्थितः । दूतेन तेलेमखस्य हस्ते राजदण्डः अर्पितः ।)
+
+OD.2.38 स दूतो मतिमानासीन्नाम्ना तत्र नृबोधकः (मतिमान् पेयिसेनोरः नाम दूतः तत्र स्थितः ।)
+
+OD.2.39 वृद्धमाभाष्य पूर्वं स वचो दूरमघोऽब्रवीत् (ततः प्रथमम् तेलेमखेन वृद्धः सम्बोधितः । तेलेमखेन वचनम् उक्तम् ।)
 
 
 
-OD.2.35   hôs phato, chaire de phêmêi Odussêos philos huios,
-OD.2.35   So said he, and Odysseus' dear son rejoiced at the omen,
+OD.2.40 वृद्ध नासौ सुदूरस्थः शीघ्रं वेत्स्यसि तं स्वयम् (तेलेमखः - हे वृद्ध सः पुरुषः न दूरे वर्तते । शीघ्रम् एव भवान् स्वयम् तम् ज्ञास्यति ।)
 
-OD.2.36   oud' ar' eti dên hêsto, menoinêsen d' agoreuein,
-OD.2.36   and did not stay seated long. He meant to speak,
+OD.2.41 तेनाहूतो जनः सर्वो दुःखं मां बाधते भृशम् (तेलेमखः - तेन जनाः आहूताः । अत्यन्तम् शोकः माम् प्राप्नोति ।)
 
-OD.2.37   stê de mesêi agorêi: skêptron de hoi embale cheiri
-OD.2.37   and stood in the middle of the assembly. The herald Peisenor,
+OD.2.42 नागच्छतश्च सैन्यस्य वार्ता कापि मया श्रुता (तेलेमखः - आगच्छतः सैन्यस्य का अपि वार्ता मया न श्रुता ।)
 
-OD.2.38   kêrux Peisênôr pepnumena mêdea eidôs.
-OD.2.38   wise in astute counsel, put a scepter in his hand.
+OD.2.43 यदि सा मे श्रुता पूर्वं तामहं प्रब्रुवीय वः (तेलेमखः - यदि सा वार्ता मया पूर्वम् श्रुता भवेत् तर्हि ताम् अहम् युष्मभ्यम् स्पष्टम् कथयेयम् ।)
 
-OD.2.39   prôton epeita geronta kathaptomenos proseeipen:
-OD.2.39   Then he addressed the old man first and said to him:
+OD.2.44 नान्यत्किमपि पौरं हि कार्यं वच्मि न वा ब्रुवे (तेलेमखः - अहम् अन्यत् किम् अपि सार्वजनिकम् कार्यम् न प्रकाशयामि न वदामि ।)
 
+OD.2.45 किन्तु स्वार्थो ममायं हि दुःखं मद्गृहमापतत् (तेलेमखः - किन्तु इदम् मम स्वकीयम् प्रयोजनम् वर्तते । मम गृहे महत् दुःखम् आपतितम् ।)
 
+OD.2.46 द्विविधं तत्पिता साधुर्नष्टो योऽभून्नृपो हि वः (तेलेमखः - तत् दुःखम् द्विविधम् वर्तते । प्रथमम् मम श्रेष्ठः पिता विनष्टः यः पुरा युष्माकम् राजा भूतः ।)
 
-OD.2.40   ô geron, ouch hekas houtos anêr, tacha d' eiseai autos,
-OD.2.40   "Old man, this man is not far off, as you'll soon know yourself.
+OD.2.47 योऽशासदेषु राज्यं च पितेव सदयोऽभवत् (तेलेमखः - ओदुसेयेन एतेषु जनेषु राज्यम् कृतम् । ओदुसेयः पिता इव दयालुः भूतः ।)
 
-OD.2.41   hos laon êgeira: malista de m' algos hikanei.
-OD.2.41   I'm the one who gathered the men, and sorrow comes especially to me.
-
-OD.2.42   oute tin' angeliên stratou ekluon erchomenoio,
-OD.2.42   I neither heard any message of an army on the way
-
-OD.2.43   hên ch' humin sapha eipô, hote proteros ge puthoimên,
-OD.2.43   that I could tell you clearly, that I'd heard before you,
-
-OD.2.44   oute ti dêmion allo piphauskomai oud' agoreuô,
-OD.2.44   nor do I declare or speak about some other public matter,
-
-OD.2.45   all' emon autou chreios, ho moi kakon empesen oikôi
-OD.2.45   but of business of my own, that evil has befallen my house,
-
-OD.2.46   doia: to men pater' esthlon apôlesa, hos pot' en humin
-OD.2.46   in two ways. I've lost my good father, who once upon a time
-
-OD.2.47   toisdessi basileue, patêr d' hôs êpios êen:
-OD.2.47   was king among you here and was kind as a father to you.
-
-OD.2.48   nun d' au kai polu meizon, ho dê tacha oikon hapanta
-OD.2.48   Now an even much greater evil will soon dash my entire house
+OD.2.48 अधुना सुमहद्भूयः सर्वं गृहमुपाद्रवेत् (तेलेमखः - इदानीम् पुनः अतिमहत् द्वितीयम् दुःखम् उपस्थितम् । तत् दुःखम् शीघ्रम् एव मम सम्पूर्णम् गृहम् आक्रमिष्यति ।)
 
 OD.2.49   panchu diarraisei, bioton d' apo pampan olessei.
 OD.2.49   completely to pieces and completely destroy my substance.
