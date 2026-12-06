@@ -96,98 +96,68 @@ OD.2.47 योऽशासदेषु राज्यं च पितेव �
 
 OD.2.48 अधुना सुमहद्भूयः सर्वं गृहमुपाद्रवेत् (तेलेमखः - इदानीम् पुनः अतिमहत् द्वितीयम् दुःखम् उपस्थितम् । तत् दुःखम् शीघ्रम् एव मम सम्पूर्णम् गृहम् आक्रमिष्यति ।)
 
-OD.2.49   panchu diarraisei, bioton d' apo pampan olessei.
-OD.2.49   completely to pieces and completely destroy my substance.
 
-OD.2.50   mêteri moi mnêstêres epechraon ouk ethelousêi,
-OD.2.50   Suitors harass my mother, who doesn't want them,
+OD.2.49 भेत्स्यत्याशु गृहं सर्वं वृत्तिं च नाशयिष्यति (तेलेमखः - एतत् महत् दुःखम् अचिरात् सकलम् गृहम् सर्वथा दारयिष्यति । एतत् दुःखम् मम जीविकाम् पूर्णतया नाशयिष्यति ।)
 
-OD.2.51   tôn andrôn philoi huies, hoi enthade g' eisin aristoi,
-OD.2.51   beloved sons of the men who are the best here,
+OD.2.50 मातरं मम नेच्छन्तीं वराः सर्वेऽभ्यपीडयन् (तेलेमखः - मम अनिच्छन्ती माता वरैः पीडिता ।)
 
-OD.2.52   hoi patros men es oikon aperrigasi neesthai
-OD.2.52   who've shrunk shivering from going to the house of her father
+OD.2.51 येऽत्र श्रेष्ठा नराः सन्ति तेषां पुत्राः प्रिया वराः (तेलेमखः - अत्र ये श्रेष्ठाः पुरुषाः वर्तन्ते तेषाम् प्रियाः पुत्राः एते वराः सन्ति ।)
 
-OD.2.53   Ikariou, hos k' autos eednôsaito thugatra,
-OD.2.53   Icarius, so he could accept bride gifts for his daughter
+OD.2.52 जनन्याः पितृगेहाय यानाद्वराः प्रबिभ्यति (तेलेमखः - एते वराः मम मातुः पितुः गृहम् प्रति गमनात् भृशम् बिभ्यति ।)
 
-OD.2.54   doiê d' hôi k' etheloi kai hoi kecharismenos elthoi:
-OD.2.54   and give her to whom he wished, the one who came and pleased him,
+OD.2.53 पिता सुतां विवाहेऽत्र स्वयं दद्यादिकारियः (तेलेमखः - मम मातुः पिता इकारियः स्वयम् दुहितरम् विवाहे दद्यात् ।)
 
-OD.2.55   hoi d' eis hêmeterou pôleumenoi êmata panta,
-OD.2.55   but they come and go every day to our house,
+OD.2.54 दद्यात्तस्मै यमिच्छेत्तामभिगच्छेत्प्रियश्च यः (तेलेमखः - यम् वरम् इकारियः इच्छेत् यः वरः इकारियाय प्रियः अभिगच्छेत् तस्मै इकारियः दुहितरम् दद्यात् ।)
 
-OD.2.56   bous hiereuontes kai ois kai pionas aigas
-OD.2.56   and slaughter our cattle and fat goats and sheep,
+OD.2.55 अस्माकं सद्म ते नित्यं वरा यान्ति मुहुर्मुहुः (तेलेमखः - एते वराः प्रतिदिनम् अस्माकम् गृहम् पौनःपुन्येन आगच्छन्ति ।)
 
-OD.2.57   eilapinazousin pinousi te aithopa oinon
-OD.2.57   and drink our sparkling wine in revelry with reckless abandon.
+OD.2.56 गाश्च मेषांस्तथा पीनानजान् घ्नन्ति वरा इमे (तेलेमखः - एते वराः गाः मेषान् पीनान् अजान् च घ्नन्ति ।)
 
-OD.2.58   mapsidiôs: ta de polla katanetai. ou gar ep' anêr,
-OD.2.58   These many things are wasted, for there's no man here,
+OD.2.57 भोज्यं भुञ्जत एतेऽत्र दीप्तं मद्यं पिबन्ति च (तेलेमखः - एते वराः महाभोजनम् कुर्वन्ति । एते वराः दीप्तम् मद्यम् पिबन्ति ।)
 
-OD.2.59   hoios Odusseus esken, arên apo oikou amunai.
-OD.2.59   such as Odysseus used to be, to keep this curse from our house.
+OD.2.58 बहु द्रव्यं वृथा क्षीणं नरो न ह्यत्र तिष्ठति (तेलेमखः - वृथा बहु धनम् क्षीयते । अत्र कश्चित् समर्थः पुरुषः न अस्ति ।)
 
-OD.2.60   hêmeis d' ou nu ti toioi amunemen: ê kai epeita
-OD.2.60   We're not, in any way, such as to ward it off. Yes, in that case
+OD.2.59 अपहर्तुं गृहाद्बाधां तादृगासीत्स रोषणः (तेलेमखः - ओदुसेयः गृहात् अनर्थम् वारयितुम् तादृशः समर्थः भूतः ।)
 
-OD.2.61   leugaleoi t' esomestha kai ou dedaêkotes alkên.
-OD.2.61   we'll be pitiful, not even trained in martial prowess.
+OD.2.60 वयं तु तादृशा नैव समर्था रक्षितुं गृहं (तेलेमखः - वयम् रक्षितुम् सर्वथा समर्थाः न स्मः ।)
 
-OD.2.62   ê t' an amunaimên, ei moi dunamis ge pareiê.
-OD.2.62   Yes, I'd ward it off myself, if the power were in me,
+OD.2.61 पश्चाद्दीना भविष्यामो न विद्वांसो बलस्य च (तेलेमखः - अतः परम् अपि वयम् दीनाः भविष्यामः । वयम् बलस्य अनभिज्ञाः भविष्यामः ।)
 
-OD.2.63   ou gar et' anscheta erga teteuchatai, oude ti kalôs
-OD.2.63   for deeds bearable no longer have been done, and more unfairly,
+OD.2.62 अवश्यं प्रतिरक्षेयं यदि शक्तिर्भवेन्मम (तेलेमखः - यदि मम बलम् भवेत् तर्हि अहम् अवश्यम् गृहम् रक्षेयम् ।)
 
-OD.2.64   oikos emos diolôle. nemessêthête kai autoi,
-OD.2.64   my house has been destroyed. You yourselves should be indignant too,
+OD.2.63 नातः परं हि सह्यानि कर्माणि नोचितानि च (तेलेमखः - इतः परम् एतानि कर्माणि सह्यानि न सन्ति । एतानि कर्माणि उचितानि अपि न सन्ति ।)
 
-OD.2.65   allous t' aidesthête periktionas anthrôpous,
-OD.2.65   and be ashamed before the other neighbor men
+OD.2.64 सर्वथा मे गृहं नष्टं यूयं चापि प्रकुप्यत (तेलेमखः - मम गृहम् सर्वथा विनष्टम् । यूयम् स्वयम् अपि रोषम् कुरुत ।)
 
-OD.2.66   hoi perinaietaousi: theôn d' hupodeisate mênin,
-OD.2.66   who live around you and cower in dread of the gods' wrath,
+OD.2.65 समीपस्थनराणां च परेषां कुरुत ह्रियं (तेलेमखः - यूयम् अन्येषाम् प्रतिवासिनाम् नराणाम् पुरतः लज्जाम् कुरुत ।)
 
-OD.2.67   mê ti metastrepsôsin agassamenoi kaka erga.
-OD.2.67   lest they in some way turn in anger to punish evil deeds.
+OD.2.66 परितो ये वसन्त्यत्र देवकोपाद्बिभीत च (तेलेमखः - एते प्रतिवासिनः परितः वसन्ति । यूयम् देवानाम् क्रोधात् बिभीत ।)
 
-OD.2.68   lissomai êmen Zênos Olumpiou êde Themistos,
-OD.2.68   I beg you, by both Olympian Zeus and Themis,
+OD.2.67 दुष्टकर्मसु संक्रुद्धा मा कार्षुस्ते विपर्ययं (तेलेमखः - अन्यथा देवाः दुष्टेषु कर्मसु कुपिताः युष्माकम् सर्वम् परिवर्तयेयुः ।)
 
-OD.2.69   hê t' andrôn agoras êmen luei êde kathizei:
-OD.2.69   who both seats and breaks up men's assemblies,
+OD.2.68 धात्रीदेव्याः सुरेशस्य सन्निधौ प्रार्थयाम्यहम् (तेलेमखः - ओलिम्पवासिनम् द्यौष्पितरम् थेमिदाम् च साक्षिणौ कृत्वा अहम् युष्मान् प्रार्थये ।)
 
-OD.2.70   schesthe, philoi, kai m' oion easate pentheï lugrôi
-OD.2.70   check them, friends, and let me be afflicted by wretched sadness
+OD.2.69 नराणां या सभा नित्यं भिनत्ति च दधाति च (तेलेमखः - थेमिदा नराणाम् सभाः विसर्जयति स्थापयति च ।)
 
-OD.2.71   teiresth', ei mê pou ti patêr emos esthlos Odusseus
-OD.2.71   by myself, unless by chance in some way my good father,
+OD.2.70 निवर्तध्वं सखायो म एकं शुचा जहीत माम् (तेलेमखः - मित्राणि यूयम् विरमत । माम् दारुणेन शोकेन सह एकाकिनम् त्यजत ।)
 
-OD.2.72   dusmeneôn kak' erexen euknêmidas Achaious,
-OD.2.72   Odysseus, in ill will did evil to the well-greaved Achaeans,
+OD.2.71 अघं चेद्रोषणो नाधात् शुचा क्षयमयानि वै (तेलेमखः - यदि मम श्रेष्ठेन पित्रा ओदुसेयेन किञ्चित् अहितम् न कृतम् तर्हि अहम् शोकात् क्षीणः भवितुम् त्यज्यै ।)
 
-OD.2.73   tôn m' apotinumenoi kaka rhezete dusmeneontes,
-OD.2.73   for whom you take revenge on me and in ill will do me evil
+OD.2.72 द्विषन् किं स व्यधात्पापमखेयेषु सुवर्मसु (तेलेमखः - किम् ओदुसेयेन द्वेषेण सुकवचानाम् अखेयानाम् अहितम् कृतम् ।)
 
-OD.2.74   toutous otrunontes. emoi de ke kerdion eiê
-OD.2.74   by urging on those men. It would be better for me
+OD.2.73 प्रतिकाराय सद्वेषास्तत्कुरुथ ममाहितम् (तेलेमखः - तेषाम् कर्मणाम् प्रतिकारम् कुर्वन्तः यूयम् द्वेषेण मम अहितम् कुरुथ ।)
 
-OD.2.75   humeas esthemenai keimêlia te probasin te.
-OD.2.75   that you yourselves eat both my treasures and my herds.
+OD.2.74 प्रेरयथ वरानेतान् त्वन्यच्छ्रेयो हि मे भवेत् (तेलेमखः - यूयम् एतान् वरान् प्रेरयथ । तथापि मम कृते अन्यत् श्रेयः भवेत् ।)
 
-OD.2.76   ei ch' humeis ge phagoite, tach' an pote kai tisis eiê:
-OD.2.76   If you were to eat them, there'd sometime soon be compensation too,
+OD.2.75 धनं च मे पशून् यूयं खादेत यदि तद्वरम् (तेलेमखः - यूयम् एव मम धनम् पशून् च खादेत इति वरम् ।)
 
-OD.2.77   tophra gar an kata astu potiptussoimetha muthôi
-OD.2.77   for we'd accost you throughout the city with words,
+OD.2.76 खादेत यदि यूयं तत् प्रतिदानं भवेत्तदा (तेलेमखः - यदि यूयम् मम धनम् खादेत तर्हि कदाचित् प्रतिदानम् अपि भवेत् ।)
 
-OD.2.78   chrêmat' apaitizontes, heôs k' apo panta dotheiê:
-OD.2.78   demanding our possessions until all were given back,
+OD.2.77 तावद्वयं पुरे गत्वा वाचा याचेम सर्वशः (तेलेमखः - तावत् वयम् नगरे सर्वत्र गत्वा वचनैः याचेम ।)
 
-OD.2.79   nun de moi aprêktous odunas emballete thumôi.
-OD.2.79   but now you cast impossible pains upon me!"
+OD.2.78 पुनर्याचेम तद्वित्तं यावत्सर्वं न दीयते (तेलेमखः - वयम् स्वकीयम् धनम् प्रतियाचेम यावत् सर्वम् न प्रतिदीयेत ।)
+
+OD.2.79 अधुना मम चित्ते तु व्यर्थां क्षिपथ वेदनाम् (तेलेमखः - किन्तु इदानीम् यूयम् मम मनसि निरुपायम् दुःखम् क्षिपथ ।)
 
 
 
