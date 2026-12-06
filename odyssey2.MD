@@ -170,49 +170,35 @@ OD.2.84 अन्तिनोव उवाचैनमेकाकी प्र�
 
 OD.2.85 दुर्वचो भाषमाण त्वं दुर्धरौजः किमब्रवीः (अन्तिनोवः - हे उच्चभाषिन् अदमितमनस्क तेलेमख त्वया कीदृशम् वचनम् उक्तम् ।)
 
-
 OD.2.86 त्वमस्मान्व्रीडयन्दोषमस्मास्वाधातुमिच्छसि (अन्तिनोवः - त्वम् अस्मान् लज्जयसि । त्वम् अस्मासु दोषम् आरोपयितुम् इच्छसि ।)
 
-OD.2.87   soi d' ou ti mnêstêres Achaiôn aitioi eisin,
-OD.2.87   But the Achaean suitors aren't at all at fault regarding you,
+OD.2.87 अखेयानां च ते सन्ति वरका नापराधिनः (अन्तिनोवः - अखेयानाम् वरकाः तव न अपराधिनः सन्ति ।)
 
-OD.2.88   alla philê mêtêr, hê toi peri kerdea oiden.
-OD.2.88   but your beloved mother is, who exceedingly knows wiles.
+OD.2.88 परन्तु ते प्रिया माता यात्यर्थं छलवेदिनी (अन्तिनोवः - परन्तु तव प्रिया माता अपराधिनी अस्ति या अतिशयेन कपटानि जानाति ।)
 
-OD.2.89   êdê gar triton estin etos, tacha d' eisi tetarton,
-OD.2.89   For it's the third year already, and the fourth is coming soon,
+OD.2.89 वर्षं तृतीयमस्त्यद्य शीघ्रं चतुर्थमैष्यति (अन्तिनोवः - अधुना तृतीयम् वर्षम् अस्ति । शीघ्रम् चतुर्थम् वर्षम् आगमिष्यति ।)
 
-OD.2.90   ex hou atembei thumon eni stêthessin Achaiôn.
-OD.2.90   since she's wronged the heart in the Achaeans' chests.
+OD.2.90 सा वञ्चयतेऽखेयानां ततः प्रभृति हृन्मनः (अन्तिनोवः - ततः प्रभृति तव माता अखेयानाम् वक्षःसु मनः वञ्चयते ।)
 
-OD.2.91   pantas men rh' elpei kai hupischetai andri hekastôi
-OD.2.91   She offers hope to all, and makes promises to each man,
+OD.2.91 आशां ददाति सर्वेभ्य एकैकस्मै प्रतिश्रुतिम् (अन्तिनोवः - तव माता सर्वेभ्यः आशाम् ददाति । तव माता एकैकस्मै पुरुषाय प्रतिज्ञाम् करोति ।)
 
-OD.2.92   angelias proïeisa, noos de hoi alla menoinai.
-OD.2.92   sending messages, but her mind is intent on other things.
+OD.2.92 सन्देशान्प्रेषयन्ती सा मनसा त्वन्यदिच्छति (अन्तिनोवः - तव माता सन्देशान् प्रेषयति । परन्तु तव मातुः मनः अन्यत् चिन्तयति ।)
 
-OD.2.93   hê de dolon tond' allon eni phresi mermêrixe:
-OD.2.93   In her mind she devised this other trick.
+OD.2.93 सा स्वकीये मनस्यन्यच्छलमेतद्ध्यकल्पयत् (अन्तिनोवः - तव मात्रा स्वमनसि इदम् अपरम् छलम् कल्पितम् ।)
 
-OD.2.94   stêsamenê megan histon eni megaroisin huphaine,
-OD.2.94   She set up a great web in the palace, delicate and long-threaded,
+OD.2.94 स्थापयित्वा महावेम तदा गेहेष्वथावयत् (अन्तिनोवः - तव मात्रा भवनेषु महत् तन्तुयन्त्रम् स्थापयित्वा वयनम् कृतम् ।)
 
-OD.2.95   lepton kai perimetron: aphar d' hêmin meteeipe:
-OD.2.95   started to weave, then soon said among us:
+OD.2.95 तत्सूक्ष्मं सुविशालं तच्छीघ्रमस्मानुवाच सा (अन्तिनोवः - तव मात्रा सूक्ष्मम् अतिविशालम् वस्त्रम् निर्मितम् । ततः तव मात्रा शीघ्रम् अस्माकम् मध्ये उक्तम् ।)
 
 
 
-OD.2.96   kouroi emoi mnêstêres, epei thane dios Odusseus,
-OD.2.96   ¿¿¿Young men, my suitors, since Odysseus has died,
+OD.2.96 वरका मे युवानो यन्मृतोऽद्य दिव्यरोषणः (अन्तिनोवः - पेनेलोपी - हे युवकाः मम वरकाः इदानीम् दिव्यः ओदुसेयः मृतः ।)
 
-OD.2.97   mimnet' epeigomenoi ton emon gamon, eis ho ke pharos
-OD.2.97   wait, though eager for my wedding, until I can complete
+OD.2.97 मद्विवाहोत्सुका यूयं तद्वस्त्रार्थं तु तिष्ठत (अन्तिनोवः - पेनेलोपी - मम विवाहम् इच्छन्तः यूयम् वस्त्रार्थम् प्रतीक्षध्वम् ।)
 
-OD.2.98   ektelesô, mê moi metamônia nêmat' olêtai,
-OD.2.98   this cloth, lest my weaving be ruined and in vain,
+OD.2.98 यावदेतत्समाप्नोमि तन्तुर्मा मे प्रणश्यतु (अन्तिनोवः - पेनेलोपी - अहम् इदम् वस्त्रम् समापयानि । मम तन्तवः व्यर्थाः मा नश्यन्तु ।)
 
-OD.2.99   Laertêi hêrôi taphêion, eis hote ken min
-OD.2.99   a burial cloth for hero Laertes, for the time when
+OD.2.99 लोकेराय प्रवीराय मृतौ वस्त्रं भविष्यति (अन्तिनोवः - पेनेलोपी - इदम् शववस्त्रम् वीराय लायेर्ताय अस्ति यदा अन्त्यः कालः आगमिष्यति ।)
 
 OD.2.100   moir' oloê kathelêisi tanêlegeos thanatoio,
 OD.2.100   baneful doom, of death that brings long woe, takes him down,
