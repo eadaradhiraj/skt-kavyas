@@ -200,92 +200,63 @@ OD.2.98 यावदेतत्समाप्नोमि तन्तुर�
 
 OD.2.99 लोकेराय प्रवीराय मृतौ वस्त्रं भविष्यति (अन्तिनोवः - पेनेलोपी - इदम् शववस्त्रम् वीराय लायेर्ताय अस्ति यदा अन्त्यः कालः आगमिष्यति ।)
 
-OD.2.100   moir' oloê kathelêisi tanêlegeos thanatoio,
-OD.2.100   baneful doom, of death that brings long woe, takes him down,
+OD.2.100 नियतिर्घोरमृत्योस्तं क्रूरा यदा ग्रहीष्यति (अन्तिनोवः - पेनेलोपी - घोरस्य मरणस्य क्रूरा नियतिः लायेर्तम् ग्रहीष्यति ।)
 
-OD.2.101   mê tis moi kata dêmon Achaiïadôn nemesêsêi.
-OD.2.101   lest any Achaean woman throughout the kingdom resent me,
+OD.2.101 देशे काचिदखेयानां मा मां दोषेण निन्दतु (अन्तिनोवः - पेनेलोपी - जनपदे अखेयस्त्रीणाम् काचित् माम् मा निन्दतु ।)
 
-OD.2.102   ai ken ater speirou keitai polla kteatissas .
-OD.2.102   should he who won many things lie without a shroud.'
+OD.2.102 यदि भूरि धनं प्राप्य वस्त्रं विना शयीत सः (अन्तिनोवः - पेनेलोपी - यदि प्रभूतम् धनम् अर्जयित्वा लायेर्तः शववस्त्रम् विना शयीत तर्हि अखेयस्त्रियः माम् निन्देयुः ।)
 
-OD.2.103   hôs ephath', hêmin d' aut' epepeitheto thumos agênôr.
-OD.2.103   So said she, and our manly spirit yielded in turn.
+OD.2.103 सेत्युवाच मनो नस्तु दर्पितं प्रत्यपद्यत (अन्तिनोवः - तव मात्रा एवम् उक्तम् । अस्माकम् दर्पितम् मनः अपि अनुनीतम् ।)
 
-OD.2.104   entha kai êmatiê men huphainesken megan histon,
-OD.2.104   Then by day she wove her great web,
+OD.2.104 तदा दिवा महावस्त्रं तत्र नित्यमुवाय सा (अन्तिनोवः - ततः तव मात्रा दिवा महत् वस्त्रम् उतम् ।)
 
-OD.2.105   nuktas d' alluesken, epên daïdas paratheito.
-OD.2.105   but at night, when she had torches placed beside it, she unraveled it.
+OD.2.105 दीपान्निधाय पार्श्वे तु रात्रौ सा तद्व्ययोजयत् (अन्तिनोवः - रात्रौ पार्श्वे दीपान् स्थापयित्वा तव मात्रा तत् वस्त्रम् उन्मुक्तम् ।)
 
-OD.2.106   hôs trietes men elêthe dolôi kai epeithen Achaious:
-OD.2.106   Three years she went unnoticed in her trick, and so persuaded
+OD.2.106 एवं छलात्त्रिवर्षं तानखेयान्प्रत्यपादयत् (अन्तिनोवः - एवम् त्रीणि वर्षाणि यावत् तव माता छलेन अलक्षिता स्थिता । तव मात्रा अखेयाः अनुनीताः ।)
 
-OD.2.107   all' hote tetraton êlthen etos kai epêluthon hôrai,
-OD.2.107   the Achaeans, but when a fourth year came, and seasons came round,
+OD.2.107 चतुर्थेऽब्दे समायाते ऋतवश्च समाययुः (अन्तिनोवः - परन्तु ततः चतुर्थम् वर्षम् आगतम् । ऋतवः अपि आगताः ।)
 
-OD.2.108   kai tote dê tis eeipe gunaikôn, hê sapha êidê,
-OD.2.108   right at that time, one of her women who knew it clearly told us,
+OD.2.108 तदा काचित्तु नारीणां या स्पष्टज्ञा जगाद नः (अन्तिनोवः - तदा स्त्रीणाम् मध्ये स्पष्टम् जानत्या कयाचित् स्त्रिया उक्तम् ।)
 
-OD.2.109   kai tên g' alluousan epheuromen aglaon histon.
-OD.2.109   and we discovered her unraveling the splendid web.
+OD.2.109 तामद्राक्ष्म विमुञ्चन्तीं सुशोभनं तदम्बरम् (अन्तिनोवः - अस्माभिः शोभनम् वस्त्रम् उन्मुञ्चन्ती तव माता दृष्टा ।)
 
-OD.2.110   hôs to men exetelesse kai ouk ethelous' hup' anankês:
-OD.2.110   So, she finished it, albeit unwillingly, under compulsion.
+OD.2.110 एवं वस्त्रमनिच्छन्ती बलादेव समापयत् (अन्तिनोवः - एवम् तव मात्रा अनिच्छन्त्या अपि बलात् तत् वस्त्रम् समाप्तम् ।)
 
-OD.2.111   soi d' hôde mnêstêres hupokrinontai, hin' eidêis
-OD.2.111   The suitors answer you this way, so you yourself know it
+OD.2.111 वरकास्ते ब्रुवन्तीति प्रत्युक्तिं येन बुध्यसे (अन्तिनोवः - वरकाः तुभ्यम् एवम् उत्तरम् ददति येन त्वम् जानीयाः ।)
 
-OD.2.112   autos sôi thumôi, eidôsi de pantes Achaioi:
-OD.2.112   in your heart, and all Achaeans know.
+OD.2.112 स्वयं तत्तु स्वके चित्ते सर्वेऽखेया विदन्तु तत् (अन्तिनोवः - त्वम् स्वयम् स्वमनसि तत् जानीयाः । सर्वे अखेयाः अपि तत् जानन्तु ।)
 
-OD.2.113   mêtera sên apopempson, anôchthi de min gameesthai
-OD.2.113   Send away your mother, and order her to marry
+OD.2.113 प्रेषय त्वं तवाम्बां च विवाहाय नियोजय (अन्तिनोवः - त्वम् तव मातरम् गृहात् प्रेषय । तव मातरम् विवाहम् कर्तुम् आज्ञापय ।)
 
-OD.2.114   tôi hoteôi te patêr keletai kai handanei autêi.
-OD.2.114   whomever her father bids her, who also pleases her.
+OD.2.114 तस्या यं तु पिता शास्ति यः प्रियस्तं वृणोतु सा (अन्तिनोवः - यम् पुरुषम् तव मातुः पिता आदिशति यः तव मात्रे रोचते तेन सह तव माता विवाहम् करोतु ।)
 
-OD.2.115   ei d' et' aniêsei ge polun chronon huias Achaiôn,
-OD.2.115   But if she annoys the son of the Achaeans much longer,
+OD.2.115 यदि चिरमखेयानां पुत्रान्सा पीडयिष्यति (अन्तिनोवः - परन्तु यदि तव माता दीर्घम् कालम् अखेयानाम् पुत्रान् पीडयिष्यति तर्हि तत् अनुचितम् स्यात् ।)
 
-OD.2.116   ta phroneous' ana thumon, ha hoi peri dôken Athênê
-OD.2.116   though she knows in her heart what Athena has given her
+OD.2.116 हृदि विचिन्तयन्ती तद्यदथिना ददौ परम् (अन्तिनोवः - अथिनादेव्या तव मात्रे अतिशयेन दत्तम् तत् सर्वम् तव माता स्वमनसि चिन्तयति ।)
 
-OD.2.117   erga t' epistasthai perikallea kai phrenas esthlas
-OD.2.117   exceedingly, skill in making gorgeous works, a good disposition,
+OD.2.117 वेत्ति सा चारुकर्माणि सद्बुद्धिं च दधाति सा (अन्तिनोवः - तव माता सुन्दराणि कर्माणि कर्तुम् जानाति । तव मातुः बुद्धिः अपि श्रेष्ठा अस्ति ।)
 
-OD.2.118   kerdea th', hoi' ou pô tin' akouomen oude palaiôn,
-OD.2.118   and cunning wiles, such as none we've ever heard of, not even
+OD.2.118 अस्माभिर्न पुराणानां कस्याश्चित्तादृक्छलं श्रुतम् (अन्तिनोवः - अस्माभिः प्राचीनकाले अपि कस्याश्चित् स्त्रियाः एतादृशानि कपटानि न श्रुतानि ।)
 
-OD.2.119   taôn hai paros êsan euplokamides Achaiai,
-OD.2.119   of the ancients, who were fair-haired Achaean women of old,
+OD.2.119 ता अखेयाः सुकेश्यो याः पूर्वमासन्न ताविदुः (अन्तिनोवः - याः सुकेशिन्यः अखेयस्त्रियः पूर्वम् अभूवन् ताभिः अपि एतादृशम् कपटम् न ज्ञातम् ।)
 
-OD.2.120   Turô t' Alkmênê te euplokamos te Mukênê:
-OD.2.120   Tyro, Alcmene, and fair-crowned Mycene,
+OD.2.120 सुमालिनी मुकेनी च रक्षामतिस्तुरा तथा (अन्तिनोवः - तुरा अल्कमेना सुमालिनी मुकेनी अपि तासु अभूवन् ।)
 
-OD.2.121   taôn ou tis homoia noêmata Pênelopeiêi
-OD.2.121   none of whom knew thoughts like those of Penelope,
+OD.2.121 तासां न कापि तन्त्वक्ष्याः समां मतिमधारयत् (अन्तिनोवः - तासु न कस्याश्चित् स्त्रियाः पेनेलोप्याः समाना बुद्धिः जाता ।)
 
-OD.2.122   êidê: atar men touto g' enaisimon ouk enoêse.
-OD.2.122   but in this, at least, she has not rightly thought.
+OD.2.122 किन्तु नूनमिदं कार्यं सा न सम्यगचिन्तयत् (अन्तिनोवः - परन्तु इदम् तव मात्रा उचितम् न चिन्तितम् ।)
 
-OD.2.123   tophra gar oun bioton te teon kai ktêmat' edontai,
-OD.2.123   For they'll therefore eat your substance and possessions
+OD.2.123 तावदेते वराः सर्वे वृत्तिं वित्तमत्स्यन्ति ते (अन्तिनोवः - तावत्कालम् वरकाः तव जीविकाम् सम्पत्तिम् च भोक्ष्यन्ते ।)
 
-OD.2.124   ophra ke keinê touton echêi noon, hon tina hoi nun
-OD.2.124   as long as that one holds to this idea, that certain one the gods
+OD.2.124 यावदेतां मतिं नूनमद्यापि हि बिभर्ति सा (अन्तिनोवः - यावत् तव माता इदम् वर्तमानम् मनः धारयति तावत् इदम् भवति ।)
 
-OD.2.125   en stêthessi titheisi theoi. mega men kleos autêi
-OD.2.125   place in her chest now. She makes great fame for herself,
+OD.2.125 हृदि दधति देवास्तां तस्यै खलु महद्यशः (अन्तिनोवः - देवाः तव मातुः वक्षसि तत् मनः स्थापयन्ति । तव मात्रे महती कीर्तिः भवति ।)
 
-OD.2.126   poieit', autar soi ge pothên poleos biotoio.
-OD.2.126   but the loss of much substance for you,
+OD.2.126 कुरुते तत्स्वयं किन्तु भूरिवित्तस्य ते क्षतिः (अन्तिनोवः - तव माता आत्मने कीर्तिम् अर्जयति । परन्तु तुभ्यम् प्रभूतस्य धनस्य खेदः भवति ।)
 
-OD.2.127   hêmeis d' out' epi erga paros g' imen oute pêi allêi,
-OD.2.127   and we won't go back, either to our fields or anywhere else,
+OD.2.127 वयं न प्राक्स्वकार्याणि न यास्यामः परत्र तु (अन्तिनोवः - तावत्पर्यन्तम् वयम् स्वकार्याणि प्रति न गमिष्यामः । वयम् अन्यत्र अपि न गमिष्यामः ।)
 
-OD.2.128   prin g' autên gêmasthai Achaiôn hôi k' ethelêisi.
-OD.2.128   until she gets married to the Achaean she wishes."
+OD.2.128 यावत्सा तमखेयानां यमिच्छेन्न वरिष्यति (अन्तिनोवः - यावत् तव माता अखेयानाम् मध्ये यम् इच्छति तम् न वरिष्यति तावत् वयम् न गमिष्यामः ।)
 
 
 
