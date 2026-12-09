@@ -258,58 +258,39 @@ OD.2.127 वयं न प्राक्स्वकार्याणि न �
 
 OD.2.128 यावत्सा तमखेयानां यमिच्छेन्न वरिष्यति (अन्तिनोवः - यावत् तव माता अखेयानाम् मध्ये यम् इच्छति तम् न वरिष्यति तावत् वयम् न गमिष्यामः ।)
 
+OD.2.129 ततो दूरमघो धीमांस्तं पुनः प्रत्यभाषत (ततः बुद्धिमता तेलेमखेन अन्तिनोवः प्रत्युक्तः ।)
 
+OD.2.130 अन्तिनोव गृहात्त्यक्तुमकामा मे न शक्यते (तेलेमखः - हे अन्तिनोव अनिच्छन्तीम् मम मातरम् गृहात् निष्कासयितुम् सर्वथा न शक्यम् अस्ति ।)
 
-OD.2.129   ton d' au Têlemachos pepnumenos antion êuda:
-OD.2.129   Astute Telemachus said back to him in turn:
+OD.2.131 मां पुपोष प्रसूता सा परदेशेऽस्ति मे पिता (तेलेमखः - मम मात्रा अहम् जनितः । मम मात्रा अहम् पालितः । मम पिता अन्यस्याम् भूमौ वर्तते ।)
 
-OD.2.130   Antino', ou pôs esti domôn aekousan apôsai
-OD.2.130   "Antinous, it's not possible to drive away unwilling from our home
+OD.2.132 पिता जीवेन्मृतो वा स्याद्भूरि दातुं ममाहितम् (तेलेमखः - मम पिता जीवति अथवा मृतः अस्ति । मह्यम् प्रभूतम् प्रतिदातुम् दुःखकरम् अस्ति ।)
 
-OD.2.131   hê m' etech', hê m' ethrepse: patêr d' emos allothi gaiês,
-OD.2.131   she who bore me, who raised me. My father, whether he's alive or dead,
+OD.2.133 मातरं प्रेषयेयं चेत्स्वेच्छयेकारियाय तत् (तेलेमखः - यदि अहम् स्वयम् इच्छया मम मातरम् गृहात् प्रेषयिष्यामि तर्हि मया इकारियाय प्रभूतम् दातव्यम् भविष्यति ।)
 
-OD.2.132   zôei ho g' ê tethnêke: kakon de me poll' apotinein
-OD.2.132   is somewhere else on earth. It would be bad, for me to pay much back
+OD.2.134 दुःखं पितुः सहिष्येऽहमन्यद्देवः प्रदास्यति (तेलेमखः - अहम् मम मातुः पितुः सकाशात् दुःखानि सहिष्ये । देवः अपि अन्यानि दुःखानि दास्यति ।)
 
-OD.2.133   Ikariôi, ai k' autos hekôn apo mêtera pempsô.
-OD.2.133   to Icarius, if I myself of my free will sent my mother back.
+OD.2.135 माता यतोऽतिघोरास्ताः सरण्यूः सा स्मरिष्यति (तेलेमखः - यतः मम माता घोराः एरिन्यूः आह्वास्यति अतः देवः दुःखम् दास्यति ।)
 
-OD.2.134   ek gar tou patros kaka peisomai, alla de daimôn
-OD.2.134   For I'll suffer evils from her father, and a divinity will give me others,
+OD.2.136 माता गृहाद्विगच्छन्ती निन्दा नृभ्यो मयि स्थिता (तेलेमखः - गृहात् निर्गच्छन्ती मम माता एतत् करिष्यति । मनुष्येभ्यः मयि निन्दा अपि भविष्यति ।)
 
-OD.2.135   dôsei, epei mêtêr stugeras arêset' erinus
-OD.2.135   after my mother has prayed to the loathsome Furies
+OD.2.137 सा भविष्यति निन्दातो न वक्ष्यामि वचस्त्विदम् (तेलेमखः - एतादृशी निन्दा भविष्यति । अतः अहम् एतत् वचनम् कदाचित् न वदिष्यामि ।)
 
-OD.2.136   oikou aperchomenê: nemesis de moi ex anthrôpôn
-OD.2.136   when she leaves our house. There'll be righteous anger
+OD.2.138 यदि वै युष्मदीयं तन्मनः स्वयं प्रकुप्यति (तेलेमखः - यदि युष्माकम् स्वयम् मनः न सहते तर्हि यूयम् गच्छत ।)
 
-OD.2.137   essetai: hôs ou touton egô pote muthon enipsô.
-OD.2.137   for me from men. So, I'll never speak this command to her.
+OD.2.139 निर्गच्छत मदावासादन्यान्भोगानवाप्नुत (तेलेमखः - यूयम् मम भवनात् निर्गच्छत । यूयम् अन्यानि भोजनानि आयोजयत ।)
 
-OD.2.138   humeteros d' ei men thumos nemesizetai autôn,
-OD.2.138   If your heart feels indignation at your own conduct,
+OD.2.140 स्वकीयं धनमश्नन्तः पर्यायेण गृहे गृहे (तेलेमखः - यूयम् स्वकीयानि धनानि खादत । यूयम् पर्यायेण गृहेषु भोजनम् कुरुत ।)
 
-OD.2.139   exite moi megarôn, allas d' alegunete daitas
-OD.2.139   leave my palace. Find other meals
+OD.2.141 यदि त्वेतत्प्रशस्तं च गरीयः प्रतिभाति वः (तेलेमखः - परन्तु यदि युष्मभ्यम् इदम् अधिकम् हितकरम् श्रेष्ठम् प्रतिभाति तर्हि यूयम् तथा कुरुत ।)
 
-OD.2.140   huma ktêmat' edontes ameibomenoi kata oikous.
-OD.2.140   and eat your own possessions, as you take turns at your houses.
+OD.2.142 विना दण्डं प्रणश्येच्चेन्नरस्यैकस्य जीविका (तेलेमखः - एकस्य पुरुषस्य जीविका निष्प्रतिकारम् नश्यतु इति युष्माकम् मतम् अस्ति ।)
 
-OD.2.141   ei d' humin dokeei tode lôiteron kai ameinon
-OD.2.141   But if this seems to you more desirable and better,
+OD.2.143 खादताहं स्मरिष्यामि देवान्सर्वान्सनातनान् (तेलेमखः - यूयम् खादत । अहम् नित्यम् स्थितान् देवान् आह्वास्यामि ।)
 
-OD.2.142   emmenai, andros henos bioton nêpoinon olesthai,
-OD.2.142   to destroy one man's substance without compensation,
+OD.2.144 यदि जातु सुरेशोऽपि प्रतिकारं ददीत मे (तेलेमखः - कदाचित् द्यौः पिता प्रतिकारकर्माणि भवन्तु इति वरम् दद्यात् ।)
 
-OD.2.143   keiret': egô de theous epibôsomai aien eontas,
-OD.2.143   then consume it. I'll cry out to the everlasting gods,
-
-OD.2.144   ai ke pothi Zeus dôisi palintita erga genesthai.
-OD.2.144   that Zeus somehow grant that there be deeds of requital,
-
-OD.2.145   nêpoinoi ken epeita domôn entosthen oloisthe.
-OD.2.145   then, without compensation, inside this house you'll perish!"
+OD.2.145 विना दण्डं तदा यूयमन्तर्गृहे विनश्यत (तेलेमखः - तदा यूयम् निष्प्रतिकारम् गृहस्य अन्तः विनश्येत ।)
 
 
 
