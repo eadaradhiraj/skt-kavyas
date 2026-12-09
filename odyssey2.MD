@@ -322,55 +322,37 @@ OD.2.145 विना दण्डं तदा यूयमन्तर्ग�
 
 **OD.2.160** स तेषां तु हितैषी सन् सभायां तानभाषत (हलिथेर्सेन शुभम् चिन्तयता तेषाम् जनानाम् सभायाम् उक्तम् ।)
 
+OD.2.161 शृणुध्वं मामिथाकीया अधुना यद्वदामि तत् (हलिथेर्सः - हे इथाकीयाः यूयम् अधुना अहम् यत् वक्ष्यामि तत् मम वचनम् शृणुत ।)
 
+OD.2.162 वरकेभ्यो विशेषेण तद्वै निवेदयाम्यहम् (हलिथेर्सः - अहम् विशेषेण वरकेभ्यः एतानि वचनानि निवेदयामि ।)
 
-OD.2.161   keklute dê nun meu, Ithakêsioi, hotti ken eipô:
-OD.2.161   "Hear me now, Ithacans, hear what I say!
+OD.2.163 भवन्तु सावधानास्ते महादुःखमुपैति तान् (हलिथेर्सः - वरकाः सावधानाः भवन्तु । वरकेषु महती विपत्तिः आगच्छति ।)
 
-OD.2.162   mnêstêrsin de malista piphauskomenos tade eirô:
-OD.2.162   I speak mostly to the suitors when I declare these things,
+OD.2.164 रोषणो न चिरं दूरं स्वजनेभ्यो भविष्यति (हलिथेर्सः - ओदुसेयः दीर्घम् कालम् स्वबान्धवेभ्यः दूरम् न भविष्यति ।)
 
-OD.2.163   toisin gar mega pêma kulindetai: ou gar Odusseus
-OD.2.163   since great trouble rolls toward them, for Odysseus
+OD.2.165 किन्तु क्वचित्समीपे सन्नेतेषामद्य तिष्ठति (हलिथेर्सः - परन्तु अधुना एव कुत्रचित् समीपे स्थितः ओदुसेयः एतेषाम् वरकाणाम् निकटे वर्तते ।)
 
-OD.2.164   dên apaneuthe philôn hôn essetai, alla pou êdê
-OD.2.164   will not long be far from his loved ones, instead, he's likely near
+OD.2.166 वधं मृत्युं प्रयुङ्क्ते सः परेभ्योऽघं भविष्यति (हलिथेर्सः - ओदुसेयः सर्वेभ्यः वरकेभ्यः वधम् मृत्युम् च सज्जीकरोति । अन्येभ्यः बहुभ्यः जनेभ्यः अपि अनिष्टम् भविष्यति ।)
 
-OD.2.165   engus eôn toisdessi phonon kai kêra phuteuei
-OD.2.165   already, planting death and doom for all of them.
+OD.2.167 इथाकायां वसामो ये तदस्मभ्यं भविष्यति (हलिथेर्सः - ये वयम् सुदर्शनायाम् इथाकायाम् निवसामः तेभ्यः अस्मभ्यम् अपि तत् दुःखम् भविष्यति ।)
 
-OD.2.166   pantessin: polesin de kai alloisin kakon estai,
-OD.2.166   There'll be evil too, for many others of us
+OD.2.168 कथमेतान्निरुन्ध्याम प्रागेव चिन्तयाम तत् (हलिथेर्सः - परन्तु बहु पूर्वम् एव वयम् चिन्तयाम यत् कथम् वरकान् निवारयेम । वरकाः अपि स्वयम् विरमन्तु ।)
 
-OD.2.167   hoi nemomesth' Ithakên eudeielon. alla polu prin
-OD.2.167   who live in clear Ithaca. So, long before then
+OD.2.169 स्वयमेते निवर्तन्तां तेभ्यः सद्यो हिताय तत् (हलिथेर्सः - वरकाः स्वयम् विरमन्तु । यतः शीघ्रम् एव एतत् वरकेभ्यः हितकरम् अस्ति ।)
 
-OD.2.168   phrazômesth', hôs ken katapausomen: êde kai autoi
-OD.2.168   let's consider how we can stop them. But let them rather stop
+OD.2.170 भावि नाहमविद्वान्सन् सम्यग्जानन्वदामि तत् (हलिथेर्सः - अहम् अननुभवी सन् भविष्यवाणीम् न करोमि । अपि तु अहम् सम्यक् जानन् एव कथयामि ।)
 
-OD.2.169   pauesthôn: kai gar sphin aphar tode lôion estin.
-OD.2.169   themselves, for right now that is even better for them.
+OD.2.171 सर्वाणि खलु सिद्धानि वदामि रोषणाय तत् (हलिथेर्सः - अहम् कथयामि यत् ओदुसेयाय सर्वाणि कार्याणि सिद्धानि जातानि ।)
 
-OD.2.170   ou gar apeirêtos manteuomai, all' eu eidôs:
-OD.2.170   For I don't prophesy unproven, but I know it well.
+OD.2.172 यथा तस्मै मया प्रोक्तं यद्वारणं पुरं ययुः (हलिथेर्सः - यदा वीराः इलियनगरम् प्रति प्रस्थिताः तदा मया ओदुसेयाय यथा उक्तम् तथा सर्वम् जातम् ।)
 
-OD.2.171   kai gar ekeinôi phêmi teleutêthênai hapanta,
-OD.2.171   For I say to him that each and every thing has been fulfilled,
+OD.2.173 प्रजग्मुरर्जुनीयास्ते पुरुधी रोषणोऽप्यगात् (हलिथेर्सः - अर्गीयाः तदा प्रस्थिताः । अर्गीयैः सह बहुबुद्धिः ओदुसेयः अपि गतः ।)
 
-OD.2.172   hôs hoi emutheomên, hote Ilion eisanebainon
-OD.2.172   as I told him when the Argives went up into Ilium
+OD.2.174 बहु सोढ्वा मयोक्तं यत्सर्वान्सखीन्विनाश्य सः (हलिथेर्सः - मया उक्तम् यत् ओदुसेयः बहूनि दुःखानि अनुभविष्यति सर्वान् सखीन् च नाशयिष्यति ।)
 
-OD.2.173   Argeioi, meta de sphin ebê polumêtis Odusseus.
-OD.2.173   and resourceful Odysseus went with them.
+OD.2.175 जनैः सर्वैरविज्ञातो विंशेऽब्दे गृहमेष्यति (हलिथेर्सः - विंशे वर्षे सर्वैः जनैः अपरिचितः ओदुसेयः प्रत्यागमिष्यति ।)
 
-OD.2.174   phên kaka polla pathont', olesant' apo pantas hetairous,
-OD.2.174   I said that after he suffered many evils and lost all his comrades
-
-OD.2.175   agnôston pantessin eeikostôi eniautôi
-OD.2.175   he'd come home in the twentieth year,
-
-OD.2.176   oikad' eleusesthai: ta de dê nun panta teleitai.
-OD.2.176   unbeknown to all. All this is now coming to pass."
+OD.2.176 एष्यतीति स्वगेहं च सर्वमद्य प्रसिध्यति (हलिथेर्सः - ओदुसेयः स्वगृहम् आगमिष्यति इति मया उक्तम् । अधुना इमानि सर्वाणि कार्याणि सिद्धानि भवन्ति ।)
 
 
 
