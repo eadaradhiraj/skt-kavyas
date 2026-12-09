@@ -292,52 +292,35 @@ OD.2.144 यदि जातु सुरेशोऽपि प्रतिक�
 
 OD.2.145 विना दण्डं तदा यूयमन्तर्गृहे विनश्यत (तेलेमखः - तदा यूयम् निष्प्रतिकारम् गृहस्य अन्तः विनश्येत ।)
 
+**OD.2.146** इति दूरमघोऽवोचत्सुरेशो द्वौ खगौ ददौ (तेलेमखेन एवम् उक्तम् । तेलेमखाय दूरदर्शिना द्यौःपित्रा द्वौ श्येनौ प्रेषितौ ।)
 
+**OD.2.147** उच्चकैः शैलशृङ्गात्तौ आकाशे व्यसृजत्प्रभुः (उपरि पर्वतस्य शिखरात् द्यौःपित्रा द्वौ श्येनौ उड्डयनाय प्रेषितौ ।)
 
-OD.2.146   hôs phato Têlemachos, tôi d' aietô euruopa Zeus
-OD.2.146   So said Telemachus, and far-seeing Zeus sent two eagles
+**OD.2.148** तौ खगौ वातवेगेन सह तावत्प्रपेततुः (कञ्चित् कालम् द्वौ श्येनौ वायोः प्रवाहेण सह उड्डीनौ ।)
 
-OD.2.147   hupsothen ek koruphês oreos proeêke petesthai.
-OD.2.147   for him from on high, flying from a mountain peak.
+**OD.2.149** परस्परसमीपे तौ पक्षौ वितत्य पेततुः (द्वौ श्येनौ परस्परस्य समीपे पक्षान् प्रसारयन्तौ उड्डीनौ ।)
 
-OD.2.148   tô d' heôs men rh' epetonto meta pnoiêis anemoio
-OD.2.148   The two flew a while with the breezes of the wind,
+**OD.2.150** तदा तु तौ सभां मध्यां बहुघोषां समापतुः (परन्तु ततः द्वाभ्याम् श्येनाभ्याम् कोलाहलपूर्णायाः सभायाः मध्यम् प्राप्तम् ।)
 
-OD.2.149   plêsiô allêloisi titainomenô pterugessin:
-OD.2.149   with outstretched wings, next to each other,
+**OD.2.151** तत्र तौ परितो भ्रान्तौ पक्षावधुनुतां घनौ (तत्र मण्डलाकारेण भ्रमित्वा द्वाभ्याम् श्येनाभ्याम् घनानि पत्राणि कम्पितानि ।)
 
-OD.2.150   all' hote dê messên agorên poluphêmon hikesthên,
-OD.2.150   but when they reached the middle of the loud-voiced assembly,
+**OD.2.152** शिरांसि तौ समैक्षेतां महानाशमशंसताम् (द्वाभ्याम् श्येनाभ्याम् सर्वेषाम् मस्तकानि अवलोकितानि । द्वाभ्याम् श्येनाभ्याम् विनाशः सूचितः ।)
 
-OD.2.151   enth' epidinêthente tinaxasthên ptera pukna,
-OD.2.151   they whirled around, flapping their thick wings,
+**OD.2.153** नखैः कण्ठौ कपोलौ च परितस्तौ व्यलुञ्चताम् (द्वाभ्याम् श्येनाभ्याम् नखैः उभयतः कपोलाः कण्ठौ अपि विदारिताः ।)
 
-OD.2.152   es d' idetên pantôn kephalas, ossonto d' olethron:
-OD.2.152   then came toward the heads of all, and foreboded destruction.
+**OD.2.154** दक्षिणेन पुरं तेषां गृहाण्यतीत्य जग्मतुः (ततः द्वौ श्येनौ दक्षिणतः जनानाम् गृहाणि नगरम् च अतिक्रम्य प्रयातौ ।)
 
-OD.2.153   drupsamenô d' onuchessi pareias amphi te deiras
-OD.2.153   Tearing about with their talons at their cheeks and throats,
+**OD.2.155** नेत्रैः खगावपश्यंस्ते परमं विस्मयं ययुः (यदा जनैः स्वनेत्रैः तौ पक्षिणौ दृष्टौ तदा जनाः विस्मिताः जाताः ।)
 
-OD.2.154   dexiô êixan dia t' oikia kai polin autôn.
-OD.2.154   they shot off to the right, across the homes and city of the men.
+**OD.2.156** व्यचिन्तयन्स्वचित्ते ते किं नु सिद्धं भविष्यति (जनैः स्वमनसि चिन्तितम् किम् सिद्धम् भविष्यति इति ।)
 
-OD.2.155   thambêsan d' ornithas, epei idon ophthalmoisin:
-OD.2.155   They were astounded at the birds when they saw them with their eyes,
+**OD.2.157** तेषां सलिलधर्षस्तु वृद्धो वीरो जगाद तान् (तेषाम् जनानाम् मध्ये वृद्धेन वीरेण हलिथेर्सेन उक्तम् ।)
 
-OD.2.156   hôrmênan d' ana thumon ha per teleesthai emellen.
-OD.2.156   and pondered in their heart just what was going to happen.
+**OD.2.158** मास्तोरजः स एकस्तु स्ववयस्याञ्जिगाय तान् (मास्तोरजेन हलिथेर्सेन एकाकिना सर्वे समवयस्काः अभिभूताः ।)
 
-OD.2.157   toisi de kai meteeipe gerôn hêrôs Halithersês
-OD.2.157   And among them spoke an old man, the hero Halitherses
+**OD.2.159** खगज्ञाने भविष्ये च उक्तौ चातिविशारदः (हलिथेर्सः पक्षिणाम् लक्षणम् ज्ञाने भावीनि वचनानि कथने च कुशलः अभूत् ।)
 
-OD.2.158   Mastoridês: ho gar oios homêlikiên ekekasto
-OD.2.158   Mastorides, for he uniquely surpassed those of his generation
-
-OD.2.159   ornithas gnônai kai enaisima muthêsasthai:
-OD.2.159   in understanding birds and explaining omens.
-
-OD.2.160   ho sphin eu phroneôn agorêsato kai meteeipe:
-OD.2.160   With good intent, he spoke and said to them:
+**OD.2.160** स तेषां तु हितैषी सन् सभायां तानभाषत (हलिथेर्सेन शुभम् चिन्तयता तेषाम् जनानाम् सभायाम् उक्तम् ।)
 
 
 
