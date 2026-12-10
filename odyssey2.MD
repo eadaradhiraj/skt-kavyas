@@ -354,167 +354,109 @@ OD.2.175 जनैः सर्वैरविज्ञातो विंशे
 
 OD.2.176 एष्यतीति स्वगेहं च सर्वमद्य प्रसिध्यति (हलिथेर्सः - ओदुसेयः स्वगृहम् आगमिष्यति इति मया उक्तम् । अधुना इमानि सर्वाणि कार्याणि सिद्धानि भवन्ति ।)
 
+OD.2.177 ततस्त्वुरुमघः प्राह पुनस्तं बहुगोः सुतः (ततः पोलुबपुत्रेण एवुरुमखेण हलिथेर्सः प्रत्युक्तः ।)
 
+OD.2.178 एहि वृद्ध स्वपुत्रेभ्यः भावि शंसस्व साम्प्रतम् (एवुरुमखः - हे वृद्ध अधुना त्वम् स्वकीयेभ्यः पुत्रेभ्यः भविष्यवाणीम् कुरु ।)
 
-OD.2.177   ton d' aut' Eurumachos Polubou païs antion êuda:
-OD.2.177   Eurymachus, the son of Polybus, said back to him in turn:
+OD.2.179 गत्वा गृहं कदाचिन्मा दुःखं ते प्रापुरन्यदा (एवुरुमखः - त्वम् स्वगृहम् गच्छ । भविष्यत्काले तव पुत्राः किञ्चित् दुःखम् मा अनुभवन्तु ।)
 
-OD.2.178   ô geron, ei d' age dê manteueo soisi tekessin
-OD.2.178   "Come on, old man, go home and prophesy to your children,
+OD.2.180 त्वत्तोऽहं तु प्रवीणोऽत्र सुतरां भावि शंसितुम् (एवुरुमखः - एषु विषयेषु अहम् त्वत्तः बहु कुशलतरः भविष्यकथने अस्मि ।)
 
-OD.2.179   oikad' iôn, mê pou ti kakon paschôsin opissô:
-OD.2.179   lest they by chance suffer any evil in the future.
+OD.2.181 अधः सूर्यस्य रश्मीनां चरन्ति बहवः खगाः (एवुरुमखः - बहवः पक्षिणः सूर्यस्य किरणानाम् अधः विचरन्ति ।)
 
-OD.2.180   tauta d' egô seo pollon ameinôn manteuesthai.
-OD.2.180   I'm much better than you in prophesying this.
+OD.2.182 भ्रमन्ति ते न सर्वे तु भवन्ति भाविशंसिनः (एवुरुमखः - सर्वे पक्षिणः भविष्यसूचकाः न सन्ति ।)
 
-OD.2.181   ornithes de te polloi hup' augas êelioio
-OD.2.181   Many birds go to and fro beneath the bright rays of the sun,
+OD.2.183 मृतस्तु रोषणो दूरे तेन सार्धं म्रियस्व च (एवुरुमखः - परन्तु ओदुसेयः दूरे मृतः । त्वम् अपि ओदुसेयेन सह मृतः स्याः ।)
 
-OD.2.182   phoitôs', oude te pantes enaisimoi: autar Odusseus
-OD.2.182   but not all are ominous. Odysseus, though, has perished
+OD.2.184 तथा भूते न शंसंस्त्वमवदिष्यो वचो बहु (एवुरुमखः - त्वया तथा भवितव्यम् । तदा त्वम् भविष्यवाणीम् कुर्वन् एतावत् न अवदिष्यः ।)
 
-OD.2.183   ôleto têl', hôs kai su kataphthisthai sun ekeinôi
-OD.2.183   far away, and how I wish that you had perished with him!
+OD.2.185 तं क्रुद्धं दूरमघं तु न त्वमित्थं प्रचोदयेः (एवुरुमखः - क्रुद्धम् तेलेमखम् एवम् न उत्तेजयेः ।)
 
-OD.2.184   ôpheles. ouk an tossa theopropeôn agoreues,
-OD.2.184   You wouldn't speak so many oracles,
+OD.2.186 दानं काङ्क्षन्स्वगेहाय यदि दद्यात्प्रतीक्षसे (एवुरुमखः - कदाचित् तेलेमखः तव गृहाय दानम् दद्यात् इति त्वम् प्रतीक्षसे ।)
 
-OD.2.185   oude ke Têlemachon kecholômenon hôd' anieiês,
-OD.2.185   nor incite Telemachus this way in his anger,
+OD.2.187 परन्तु ते प्रवक्ष्यामि तच्च सिद्धं भविष्यति (एवुरुमखः - परन्तु अहम् तुभ्यम् स्पष्टम् वक्ष्यामि । एतत् च सिद्धम् भविष्यति ।)
 
-OD.2.186   sôi oikôi dôron potidegmenos, ai ke porêisin.
-OD.2.186   looking to get a gift for your house, if he'll give one.
+OD.2.188 पुरा भूरि विजानंस्त्वं युवानं चेद्विमोहयेः (एवुरुमखः - यदि प्राचीनानि बहूनि जानन् त्वम् तरुणम् पुरुषम् मोहयसि तर्हि तत् न शोभनम् ।)
 
-OD.2.187   all' ek toi ereô, to de kai tetelesmenon estai:
-OD.2.187   But I'll speak out to you, and it'll be fulfilled too.
+OD.2.189 वञ्चयित्वा वचोभिस्तं क्रोधाय त्वं प्रचोदयेः (एवुरुमखः - यदि त्वम् वचनैः वञ्चयित्वा तेलेमखम् क्रोधम् कर्तुम् उत्तेजयेः तर्हि तत् अनिष्टम् स्यात् ।)
 
-OD.2.188   ai ke neôteron andra palaia te polla te eidôs
-OD.2.188   If you, knowing things ancient and many, advise a younger man
+OD.2.190 तस्मै प्रथममेवैतत्तद्दुःखतरमेव हि (एवुरुमखः - प्रथमम् तेलेमखाय एव इदम् अधिकम् दुःखकरम् भविष्यति ।)
 
-OD.2.189   parphamenos epeessin epotrunêis chalepainein,
-OD.2.189   and spur him on with words to be violently angry,
+OD.2.191 तथाप्येतैः स किञ्चित्तु न शक्ष्यति प्रसाधितुम् (एवुरुमखः - परन्तु एतैः कारणैः तेलेमखः किञ्चित् साधयितुम् न शक्ष्यति ।)
 
-OD.2.190   autôi men hoi prôton aniêresteron estai,
-OD.2.190   first, for him himself it will be more distressing,
+OD.2.192 तुभ्यं वृद्ध प्रदास्यामो दण्डं यो हृदि बाधते (एवुरुमखः - हे वृद्ध वयम् त्वयि दण्डम् आरोपयिष्यामः यः तव मनसि पीडाम् दास्यति ।)
 
-OD.2.191   prêxai d' empês ou ti dunêsetai oios ap' allôn:
-OD.2.191   but all the same, he won't be able to do anything because of them,
+OD.2.193 खिद्यसे त्वं प्रयच्छंस्तद्घोरदुःखं भविष्यति (एवुरुमखः - तम् दण्डम् प्रयच्छन् त्वम् खिन्नः भविष्यसि । तुभ्यम् घोरम् दुःखम् अपि भविष्यति ।)
 
-OD.2.192   soi de, geron, thôên epithêsomen, hên k' eni thumôi
-OD.2.192   and on you, old man, we'll set a penalty that you'll be grieved
+OD.2.194 किन्तु वक्ष्याम्यहं स्वयं हितं दूरमघाय तत् (एवुरुमखः - परन्तु अहम् स्वयम् तेलेमखाय उपदेशम् दास्यामि ।)
 
-OD.2.193   tinôn aschallêis: chalepon de toi essetai algos.
-OD.2.193   at heart to pay and hard will be your sorrow.
+OD.2.195 स्वमातरं स शास्त्वद्य पितुर्गेहं निवर्तितुम् (एवुरुमखः - तेलेमखः स्वकीयाम् मातरम् पितुः गृहम् प्रति निवर्तितुम् आज्ञापयतु ।)
 
-OD.2.194   Têlemachôi d' en pasin egôn hupothêsomai autos:
-OD.2.194   I myself, among you all, admonish Telemachus.
+OD.2.196 ते विवाहं करिष्यन्ति विधास्यन्ति सुयौतुकम् (एवुरुमखः - इकारियस्य गृहजनाः विवाहम् सज्जीकरिष्यन्ति यौतुकम् च आयोजयिष्यन्ति ।)
 
-OD.2.195   mêtera hên es patros anôgetô aponeesthai:
-OD.2.195   Let him order his mother go back to her father's.
+OD.2.197 सुभूरि प्रियपुत्र्यास्तु यावद्गन्तुं प्रयुज्यते (एवुरुमखः - प्रियया पुत्र्या सह गन्तुम् यावन्ति उचितानि सन्ति तावन्ति बहूनि यौतुकानि भविष्यन्ति ।)
 
-OD.2.196   hoi de gamon teuxousi kai artuneousin eedna
-OD.2.196   They'll arrange the wedding and assemble many bride gifts,
+OD.2.198 न मन्येऽहमखेयानां विरंस्यन्ति सुताः पुरः (एवुरुमखः - यतः अहम् मन्ये यत् अखेयानाम् पुत्राः ततः पूर्वम् न विरंस्यन्ति ।)
 
-OD.2.197   polla mal', hossa eoike philês epi paidos hepesthai.
-OD.2.197   just as many as should follow a dear daughter.
+OD.2.199 यतः कस्मान्न भीताः स्मः वरणात्कष्टदादपि (एवुरुमखः - अखेयानाम् पुत्राः कष्टकरात् वरणात् न विरंस्यन्ति यतः वयम् सर्वथा कस्मात् अपि न बिभीमः ।)
 
-OD.2.198   ou gar prin pausasthai oiomai huias Achaiôn
-OD.2.198   For I don't think the sons of the Achaeans will cease from
+OD.2.200 नापि दूरमघाद्भीतिः सतोऽतिबहुभाषिणः (एवुरुमखः - अतिशयेन बहुभाषिणः तेलेमखात् अपि वयम् न बिभीमः ।)
 
-OD.2.199   mnêstuos argaleês, epei ou tina deidimen empês,
-OD.2.199   grievous wooing beforehand, since we fear no one, at any rate
+OD.2.201 दैववाणीं न गृह्णीमो यां हे वृद्ध करोषि हि (एवुरुमखः - हे वृद्ध याम् भविष्यवाणीम् त्वम् करोषि तस्याः चिन्ताम् अपि वयम् न कुर्मः ।)
 
-OD.2.200   out' oun Têlemachon mala per polumuthon eonta,
-OD.2.200   not Telemachus, though he's very full of words,
+OD.2.202 वदसि त्वमसिद्धां तां ततोऽधिकं च द्विष्यसे (एवुरुमखः - त्वम् निष्फलाम् वाणीम् वदसि । अतः त्वम् इतः अपि अधिकम् द्विष्यसे ।)
 
-OD.2.201   oute theopropiês empazometh', hên su, geraie,
-OD.2.201   nor do we care about an oracle that you, old man,
+OD.2.203 दुष्टं धनानि भोक्ष्यन्ते कदाचिन्न समं भवेत् (एवुरुमखः - तेलेमखस्य धनानि च अन्यायेन भोक्ष्यन्ते । कदाचित् अपि समानः प्रतिकारः न भविष्यति ।)
 
-OD.2.202   mutheai akraanton, apechthaneai d' eti mallon.
-OD.2.202   may tell of, that won't happen, as you become hated still more.
+OD.2.204 स्याद्यावत्तानखेयान्सा चिरं कालं विलम्बयेत् (एवुरुमखः - यावत् पेनेलोपी अखेयान् विलम्बयति तावत् इदम् भविष्यति ।)
 
-OD.2.203   chrêmata d' aute kakôs bebrôsetai, oude pot' isa
-OD.2.203   His possessions will still be cruelly eaten, and things will never be
+OD.2.205 सा स्वकीयं विवाहं तु वयं नित्यमुपास्महे (एवुरुमखः - पेनेलोपी स्वकीयम् विवाहम् विलम्बयति । वयम् तु सर्वाणि दिनानि प्रतीक्षमाणाः तिष्ठामः ।)
 
-OD.2.204   essetai, ophra ken hê ge diatribêisin Achaious
-OD.2.204   equal as long as she puts off the Achaeans
+OD.2.206 स्पर्धामहे गुणार्थं तु नान्या नारीर्भजामहे (एवुरुमखः - वयम् पेनेलोप्याः सद्गुणानाम् कारणात् स्पर्धामहे । वयम् अन्याः स्त्रियः प्रति न गच्छामः ।)
 
-OD.2.205   hon gamon: hêmeis d' au potidegmenoi êmata panta
-OD.2.205   from her marriage and we in expectation vie every day
+OD.2.207 एकैकस्य तु या वोढुं वधूत्वेन प्रयुज्यते (एवुरुमखः - याभिः स्त्रीभिः सह एकैकस्मै पुरुषाय विवाहम् कर्तुम् उचितम् अस्ति ताः अपि वयम् न गच्छामः ।)
 
-OD.2.206   heineka tês aretês eridainomen, oude met' allas
-OD.2.206   for the sake of her excellence and don't go after others
+OD.2.208 ततो दूरमघो धीमांस्तं भूयः प्रत्यभाषत (ततः बुद्धिमता तेलेमखेन एवुरुमखः प्रत्युक्तः ।)
 
-OD.2.207   erchometh', has epieikes opuiemen estin hekastôi.
-OD.2.207   whom it's suitable for each of us to marry."
+OD.2.209 त्वमद्योरुमघान्ये च श्रेष्ठा वरा निबोधत (तेलेमखः - हे एवुरुमख अन्ये च यावन्तः श्रेष्ठाः वरकाः यूयम् शृणुत ।)
 
+OD.2.210 एतदर्थं न युष्मांस्तु भूयो याचे वदामि वा (तेलेमखः - एतेषु विषयेषु अहम् युष्मान् इतः परम् न प्रार्थये न वदामि च ।)
 
+OD.2.211 एतद्देवा विदुः सर्वे तथाखेया विदन्ति तत् (तेलेमखः - यतः अधुना देवाः सर्वे अखेयाः च एतानि जानन्ति ।)
 
-OD.2.208   ton d' au Têlemachos pepnumenos antion êuda:
-OD.2.208   Astute Telemachus said back to him in turn:
+OD.2.212 मह्यं दत्त द्रुतां नावं सखीनपि च विंशतिम् (तेलेमखः - परन्तु आगच्छत मह्यम् शीघ्रगामिनीम् नौकाम् विंशतिम् सखीन् च दत्त ।)
 
-OD.2.209   Eurumach' êde kai alloi, hosoi mnêstêres agauoi,
-OD.2.209   "Eurymachus, and the rest of you illustrious suitors,
+OD.2.213 ये मे मार्गं ततश्चेतः सम्यक्प्रसाधयन्तु तत् (तेलेमखः - ये सखायः मह्यम् इतः ततः च मार्गम् साधयेयुः ।)
 
-OD.2.210   tauta men ouch humeas eti lissomai oud' agoreuô:
-OD.2.210   I no longer beg you and speak of these things,
+OD.2.214 सैकतं हि प्युलोसं च स्पार्तामहं प्रयामि वै (तेलेमखः - यतः अहम् स्पार्ताम् सैकतम् प्युलोसम् च प्रति गच्छामि ।)
 
-OD.2.211   êdê gar ta g' isasi theoi kai pantes Achaioi.
-OD.2.211   for the gods and all Achaeans know them already.
+OD.2.215 पितुर्मे प्रोषितस्याद्य प्रष्टुं यामि निवर्तनम् (तेलेमखः - अहम् चिरम् गतस्य मम पितुः प्रत्यागमनम् प्रष्टुम् गच्छामि ।)
 
-OD.2.212   all' age moi dote nêa thoên kai eikos' hetairous,
-OD.2.212   But come, give me a swift ship and twenty comrades
+OD.2.216 कश्चिद्यदि नरः शंसेन्मे श्रुतिं वा निशामये (तेलेमखः - यदि कश्चित् मर्त्यः मह्यम् कथयेत् अथवा अहम् वार्ताम् शृणुयाम् तर्हि अहम् ज्ञास्यामि ।)
 
-OD.2.213   hoi ke moi entha kai entha diaprêssôsi keleuthon.
-OD.2.213   to take me on a voyage there and back.
+OD.2.217 श्रुतिस्तु सा सुरेशाद्या नृभ्यो दत्ते श्रवो भृशम् (तेलेमखः - सा वार्ता द्यौष्पितुः सकाशात् आगच्छति या विशेषेण मनुष्येभ्यः समाचारम् आनयति ।)
 
-OD.2.214   eimi gar es Spartên te kai es Pulon êmathoenta
-OD.2.214   For I'm going to Sparta and sandy Pylos,
+OD.2.218 निशामये पितुर्मे चेज्जीवितं सन्निवर्तनम् (तेलेमखः - यदि अहम् मम पितुः जीवनम् प्रत्यागमनम् च शृणुयाम् तर्हि तत् वरम् स्यात् ।)
 
-OD.2.215   noston peusomenos patros dên oichomenoio,
-OD.2.215   to inquire about the return of my father, so long on his way.
+OD.2.219 अहं तु पीड्यमानोऽपि वर्षमेकं सहेय तत् (तेलेमखः - तर्हि अहम् पीड्यमानः अपि इतः एकम् वर्षम् सहेय ।)
 
-OD.2.216   ên tis moi eipêisi brotôn ê ossan akousô
-OD.2.216   Perhaps some mortal may tell me or I'll hear a rumor
+OD.2.220 मृतं त्वेतमजीवन्तं परन्तु चेन्निशामये (तेलेमखः - परन्तु यदि अहम् मम पितरम् मृतम् अजीवन्तम् शृणुयाम् तर्हि अहम् अन्यथा करिष्यामि ।)
 
-OD.2.217   ek Dios, hê te malista pherei kleos anthrôpoisin:
-OD.2.217   from Zeus, which very often carries news to men.
+OD.2.221 ततः प्रियां स्वभूमिं तु निवृत्याहमुपैमि ताम् (तेलेमखः - ततः अहम् स्वकीयाम् प्रियाम् पितृभूमिम् प्रति प्रत्यागमिष्यामि ।)
 
-OD.2.218   ei men ken patros bioton kai noston akousô,
-OD.2.218   If I hear of my father's survival and return,
+OD.2.222 समाधिं तस्य निर्मास्ये प्रेतकृत्यं करोमि च (तेलेमखः - अहम् मम पित्रे समाधिम् निर्मास्यामि अन्त्येष्टिकर्म च करिष्यामि ।)
 
-OD.2.219   ê t' an, truchomenos per, eti tlaiên eniauton:
-OD.2.219   yes, though I'd be impoverished, I'd still hold out a year,
+OD.2.223 दत्त्वा भूरि यथायुक्तमम्बां पत्ये ददामि च (तेलेमखः - यावन्ति उचितानि सन्ति तावन्ति बहूनि दानानि करिष्यामि । मम मातरम् च पुरुषाय दास्यामि ।)
 
-OD.2.220   ei de ke tethnêôtos akousô mêd' et' eontos,
-OD.2.220   but if I hear he's dead and no longer alive,
+OD.2.224 इत्युक्त्वा स न्यषीदच्च तेषु कश्चित्समुत्थितः (एवम् उक्त्वा तेलेमखः उपविष्टः । तेषाम् जनानाम् मध्ये एकः पुरुषः उत्थितः ।)
 
-OD.2.221   nostêsas dê epeita philên es patrida gaian
-OD.2.221   I'd then return to my beloved fatherland,
+OD.2.225 यो मन्ता तु विशुद्धस्य रोषणस्य सखाभवत् (मेन्तोरः उत्थितः यः अनिन्द्यस्य ओदुसेयस्य सखा अभूत् ।)
 
-OD.2.222   sêma te hoi cheuô kai epi kterea ktereïxô
-OD.2.222   pile up a barrow for him on which to pay his last rights,
+OD.2.226 नौभिर्गच्छन्स मन्त्रे च सर्वं गृहं समार्पयत् (नौकाभिः गच्छता ओदुसेयेन मेन्तोराय सर्वम् गृहम् समर्पितम् ।)
 
-OD.2.223   polla mal', hossa eoike, kai aneri mêtera dôsô.
-OD.2.223   as many, very many, as are fitting, and give my mother to a husband."
+OD.2.227 वचो वृद्धस्य कर्तुं च निखिलं परिरक्षितुम् (गृहजनैः वृद्धस्य लायेर्तस्य आज्ञा पालनीया मेन्तोरेण च सर्वम् सुरक्षितम् रक्षणीयम् इति ओदुसेयेन आज्ञप्तम् ।)
 
-
-
-OD.2.224   êtoi ho g' hôs eipôn kat' ar' hezeto, toisi d' anestê
-OD.2.224   So saying, he sat down, and up among them rose
-
-OD.2.225   Mentôr, hos rh' Odusêos amumonos êen hetairos,
-OD.2.225   Mentor, who was a noble comrade of Odysseus,
-
-OD.2.226   kai hoi iôn en nêusin epetrepen oikon hapanta,
-OD.2.226   and to whom, when he went in his ships, he handed his entire house,
-
-OD.2.227   peithesthai te geronti kai empeda panta phulassein:
-OD.2.227   that it obey the old man and that Mentor preserve everything intact.
-
-OD.2.228   ho sphin eu phroneôn agorêsato kai meteeipe:
-OD.2.228   With good intent he spoke and said among them:
+OD.2.228 स तेषां तु हितैषी सन् सभायां तानभाषत (मेन्तोरेण शुभम् चिन्तयता तेषाम् जनानाम् सभायाम् उक्तम् ।)
 
 
 
