@@ -458,46 +458,31 @@ OD.2.227 वचो वृद्धस्य कर्तुं च निखि�
 
 OD.2.228 स तेषां तु हितैषी सन् सभायां तानभाषत (मेन्तोरेण शुभम् चिन्तयता तेषाम् जनानाम् सभायाम् उक्तम् ।)
 
+OD.2.229 ऐथाकाः शृणुतेदानीं वदामि मम यद्वचः (मेन्तोरः - हे ऐथाकाः यूयम् अधुना अहम् यत् वक्ष्यामि तत् मम वचनम् शृणुत ।)
 
+OD.2.230 मा कश्चित्तु दयालुर्भूत्सौम्यश्चापि मृदुः पुनः (मेन्तोरः - इतः परम् कश्चित् अपि जनः दयालुः सौम्यः मृदुः मा भवतु ।)
 
-OD.2.229   keklute dê nun meu, Ithakêsioi, hotti ken eipô:
-OD.2.229   "Hear me now, Ithacans, hear what I say!
+OD.2.231 भूपतिर्दण्डधारी च मा वेदीद्धर्ममात्मनि (मेन्तोरः - राजदण्डधारी राजा तादृशः मा भवतु । राजा स्वमनसि धर्मम् अपि मा जानातु ।)
 
-OD.2.230   mê tis eti prophrôn aganos kai êpios estô
-OD.2.230   Let no sceptered king ever be earnestly
+OD.2.232 किन्तु नित्यं कठोरः स्यादन्यायं च समाचरेत् (मेन्तोरः - अपि तु राजा सर्वदा कठोरः भवतु अधर्मम् च आचरतु ।)
 
-OD.2.231   skêptouchos basileus, mêde phresin aisima eidôs,
-OD.2.231   gentle and kind or know justice in his mind,
+OD.2.233 यतो न कोऽपि लोकेषु दिव्यं स्मरति रोषणम् (मेन्तोरः - यतः कश्चित् अपि दिव्यम् ओदुसेयम् न स्मरति ।)
 
-OD.2.232   all' aiei chalepos t' eiê kai aisula rhezoi:
-OD.2.232   but may he always be hard and do injustice,
+OD.2.234 पितेव स मृदुश्चासीज्जनानां यानपालयत् (मेन्तोरः - ये जनाः ओदुसेयेन शिष्टाः तेषु कश्चित् अपि ओदुसेयम् न स्मरति । ओदुसेयः तेषु पिता इव सौम्यः अभूत् ।)
 
-OD.2.233   hôs ou tis memnêtai Odussêos theioio
-OD.2.233   seeing that none of the people whom he ruled
+OD.2.235 किन्तु नाहं प्रणिन्दामि वरकानतिमानिनः (मेन्तोरः - परन्तु अहम् दर्पिष्ठान् वरकान् सर्वथा न निन्दामि ।)
 
-OD.2.234   laôn hoisin anasse, patêr d' hôs êpios êen.
-OD.2.234   remembers godlike Odysseus, who was kind as a father to them.
+OD.2.236 कुर्वतः क्रूरकर्माणि दुष्टयुक्तिभिरात्मनः (मेन्तोरः - वरकाः मनसः दुष्टैः उपायैः उग्राणि कर्माणि कुर्वन्ति ।)
 
-OD.2.235   all' êtoi mnêstêras agênoras ou ti megairô
-OD.2.235   But in truth I don't at all begrudge the manly suitors
+OD.2.237 पणित्वा स्वस्य देहस्य प्रसह्य भक्षयन्ति तत् (मेन्तोरः - यतः वरकाः स्वकीयानां प्राणानां पणित्वा बलात् सर्वम् खादन्ति ।)
 
-OD.2.236   erdein erga biaia kakorraphiêisi nooio:
-OD.2.236   their doing deeds of violence in the evil scheming of their mind,
+OD.2.238 रोषणस्य गृहं भूयो नैष्यतीति वदन्ति ते (मेन्तोरः - वरकाः ओदुसेयस्य गृहम् नाशयन्ति । ओदुसेयः पुनः न आगमिष्यति इति वरकाः वदन्ति ।)
 
-OD.2.237   sphas gar parthemenoi kephalas katedousi biaiôs
-OD.2.237   for they place at risk their own heads and violently devour
+OD.2.239 किन्त्वद्यैव प्रकुप्यामि परेभ्योऽत्र यथा स्थिताः (मेन्तोरः - परन्तु अधुना अहम् अन्यस्मै जनसमूहाय कुप्यामि यत् यूयम् सर्वे एवम् तिष्ठथ ।)
 
-OD.2.238   oikon Odussêos, ton d' ouketi phasi neesthai.
-OD.2.238   the house of Odysseus, whom they say returns no more.
+OD.2.240 तूष्णीं यूयं समाध्वे तु तान्वचोभिर्न निन्दथ (मेन्तोरः - यूयम् तूष्णीम् उपविशथ । परन्तु यूयम् वचनैः वरकान् किञ्चित् अपि न भर्त्सयध्वे ।)
 
-OD.2.239   nun d' allôi dêmôi nemesizomai, hoion hapantes
-OD.2.239   Now I hold it against the rest of the kingdom, how all of you sit
-
-OD.2.240   hêsth' aneô, atar ou ti kathaptomenoi epeessi
-OD.2.240   in silence and don't with words in any way accost
-
-OD.2.241   paurous mnêstêras katerukete polloi eontes.
-OD.2.241   the few suitors and restrain them, many as you are."
+OD.2.241 यूयमल्पान्वरांस्तान्न बहुसङ्ख्या निरुन्द्ध च (मेन्तोरः - यूयम् बहवः सन्तः अपि अल्पान् वरकान् न निवारयथ ।)
 
 
 

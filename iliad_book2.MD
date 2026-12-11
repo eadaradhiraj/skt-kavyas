@@ -28,105 +28,69 @@ IL.2.14 समताममराः प्राप्ता हेरा सर
 
 IL.2.15 सा वै वरणपुर्यां तु हेरा प्रार्थ्याघमादधात् (द्यौःपिता - हेरया देवाः प्रार्थिताः । इलियदेशीयानाम् उपरि दुःखानि पतितानि ।)
 
+IL.2.16 स्वप्नदेवो गिरं श्रुत्वा सुरेशेनोदितां ययौ (द्यौःपित्रा एवम् उक्तम् । द्यौःपितुः वचनम् श्रुत्वा स्वप्नदेवः प्रस्थितः ।)
 
+IL.2.17 अखेयानां द्रुता नावः स्वप्नदेवो जवाद्ययौ (स्वप्नदेवः शीघ्रम् अखेयानाम् क्षिप्राः नावः प्रति आगतः ।)
 
-IL.2.16   [48hôs [49phato, bê49] d'48] ar' oneiros [50epei [51ton [52muthon akouse:50]51]52]
-IL.2.16   So he spoke, and Dream listened to his word and descended.
+IL.2.18 अभ्यगादतिमन्तारं स्वप्नदेवः समासदत् (स्वप्नदेवः आत्रेयजम् अगमेम्ननम् प्रति गतः । स्वप्नदेवेन अगमेम्ननः प्राप्तः ।)
 
-IL.2.17   [53[54karpalimôs d' hikane54] [55[56thoas [57epi [58nêas56] Achaiôn,53]55]57]58]
-IL.2.17   Lightly he came down beside the swift ships of the Achaians
+IL.2.19 कुट्यां सुप्तेऽतिमन्तरि दिव्या निद्रा तमावृणोत् (अगमेम्ननः शिबिरे सुप्तः । अगमेम्ननम् परितः अमृता निद्रा प्रसृता ।)
 
-IL.2.18   bê [59d' ar' [60ep' [61[62Atreïdên59] Agamemnona:60]62] ton61] d' ekichanen
-IL.2.18   and came to Agamemnon the son of Atreus. He found him
+IL.2.20 स्वप्नदेवः शिरस्युच्चैर्नेलेयजनिभः स्थितः (नेलेयजस्य सदृशः स्वप्नदेवः अगमेम्ननस्य शिरसः उपरि स्थितः ।)
 
-IL.2.19   heudont' en klisiêi, peri d' ambrosios kechuth' hupnos.
-IL.2.19   sleeping within his shelter in a cloud of immortal slumber.
+IL.2.21 अतिमन्ता सुवृद्धेषु नेस्तोरं सममानयत् (सर्वेषु वृद्धेषु नेस्तोरः अगमेम्ननेन परमम् मानितः ।)
 
-IL.2.20   [63stê d' ar' [64huper kephalês63]64] Nêlêïôi [65huii eoikôs65]
-IL.2.20   Dream stood then beside his head in the likeness of Nestor,
+IL.2.22 नेस्तोररूपधृद्दिव्यः स्वप्नदेवो जगाद तम् (नेस्तोरस्य रूपम् धृत्वा दिव्येन स्वप्नदेवेन अगमेम्ननः सम्बोधितः ।)
 
-IL.2.21   Nestori, ton rha malista gerontôn ti' Agamemnôn:
-IL.2.21   Neleus' son, whom Agamemnon honoured beyond all
+IL.2.23 अत्रासस्य सुत शेषे प्राज्ञस्याश्वदमस्य किम् (स्वप्नदेवः - धीमतः अश्वदमनस्य आत्रेयस्य पुत्र त्वम् स्वपिषि ।)
 
-IL.2.22   [66tôi min eeisamenos prosephônee66] theios oneiros:
-IL.2.22   elders beside. In Nestor's likeness the divine Dream spoke to him:
+IL.2.24 न मन्त्रिणो निशां सर्वां नरस्य स्वप्न इष्यते (स्वप्नदेवः - मन्त्रिणा सर्वाम् रात्रिम् न स्वप्तव्यम् ।)
 
-IL.2.23   [67heudeis [68Atreos [69[70huie68] daïphronos70] hippodamoio:69]
-IL.2.23   'Son of wise Atreus breaker of horses, are you sleeping?
+IL.2.25 मन्त्रिणः सन्ति कार्याणि प्रजास्तस्मै समर्पिताः (स्वप्नदेवः - मन्त्रिणे प्रजाः समर्पिताः सन्ति । मन्त्रिणः एतावन्ति कार्याणि वर्तन्ते ।)
 
-IL.2.24   ou chrê pannuchion heudein boulêphoron andra
-IL.2.24   He should not sleep night long who is a man burdened with counsels
+IL.2.26 दूतस्तेऽस्मि सुरेशस्य मम वाक्यं द्रुतं शृणु (स्वप्नदेवः - अधुना मम वचनम् शीघ्रम् शृणु । अहम् तुभ्यम् द्यौःपितुः दूतः अस्मि ।)
 
-IL.2.25   hôi laoi t' epitetraphatai kai [71tossa memêle:71]
-IL.2.25   and responsibility for a people and cares so numerous.
+IL.2.27 त्वत्तो दूरे सुरेशोऽपि कृपया त्वामवेक्षते (स्वप्नदेवः - त्वत्तः दूरे स्थितः अपि द्यौःपिता तव विषये भृशम् चिन्तयति । द्यौःपिता तव दयते ।)
 
-IL.2.26   nun d' [72emethen xunes ôka: [73[74[75Dios de toi angelos75] eimi,72]74]
-IL.2.26   Listen quickly to what I say, since I am a messenger
+IL.2.28 सज्जीकर्तुं रणेऽखेयान् सुरेशस्त्वामचोदयत् (स्वप्नदेवः - द्यौःपित्रा त्वम् दीर्घकेशान् अखेयान् सन्नद्धान् कर्तुम् आज्ञापितः ।)
 
-IL.2.27   hos seu aneuthen eôn mega kêdetai êd' eleairei.73]
-IL.2.27   of Zeus, who far away cares much for you and is pitiful.
+IL.2.29 अतिमन्ता ससैन्योऽद्य पृथुमार्गं जयेः पुरम् (स्वप्नदेवः - सर्वबलेन त्वम् अधुना विशालमार्गम् पुरम् जेतुम् शक्नुयाः ।)
 
-IL.2.28   [76thôrêxai s' [77ekeleue [78[79karê77] komoôntas79] Achaious78]
-IL.2.28   Zeus bids you arm the flowing-haired Achaians for battle
+IL.2.30 न वै वरणपुर्यां तु देवाः सन्ति सदा द्विधा (स्वप्नदेवः - इलियदेशीयानाम् विषये ओलिम्पनिवासिनः अधुना द्विधा न सन्ति ।)
 
-IL.2.29   pansudiêi: nun gar ken [80helois [81polin80] euruaguian81]
-IL.2.29   in all haste; since now you might take the wide-wayed city
+IL.2.31 समताममराः प्राप्ता हेरा सर्वाननीनमत् (स्वप्नदेवः - अमराः एकमतयः सन्ति । हेरया सर्वे अमराः नमिताः ।)
 
-IL.2.30   Trôôn: ou gar et' amphis [82Olumpia dômat' echontes82]
-IL.2.30   of the Trojans. For no longer are the gods who live on Olympos
+IL.2.32 तथा वरणपुर्यां सा हेरा प्रार्थ्याघमादधात् (स्वप्नदेवः - हेरया देवाः प्रार्थिताः । इलियदेशीयानाम् उपरि दुःखानि पतितानि ।)
 
-IL.2.31   [83athanatoi phrazontai:83] epegnampsen gar hapantas
-IL.2.31   arguing the matter, since Hera forced them all over
+IL.2.33 सुरेशाद्धृदये धत्स्व मा भूद्विस्मरणं तव (स्वप्नदेवः - एतत् द्यौःपितुः वचनम् अस्ति । त्वम् स्वमनसि धारय । तव विस्मरणम् मा भवतु ।)
 
-IL.2.32   Hêrê lissomenê, [84Trôessi [85de kêde'84] ephêptai76]85]
-IL.2.32   by her supplication, and evils are in store for the Trojans
+IL.2.34 यदा मुञ्चेत् सुखा निद्रा मा त्वां विस्मरणं गमत् (स्वप्नदेवः - यदा मधुरा निद्रा त्वाम् मुञ्चेत् तदा विस्मरणम् त्वाम् मा गृह्णातु ।)
 
-IL.2.33   ek Dios: alla su sêisin [86eche [87[88phresi,67]86] mêde88] se87] lêthê
-IL.2.33   from Zeus. Keep this thought in your heart then, let not forgetfulness
+IL.2.35 स्वप्नदेवस्तथोक्त्वागात् तत्रात्रासजमत्यजत् (एवम् उक्त्वा स्वप्नदेवः अपगतः । स्वप्नदेवेन अगमेम्ननः तत्र त्यक्तः ।)
 
-IL.2.34   haireitô eut' an se meliphrôn [89hupnos anêêi.89]
-IL.2.34   take you, after you are released from the kindly sweet slumber.'
+IL.2.36 अतिमन्ता हृदा दध्यौ यत् कदापि न सेत्स्यति (अगमेम्ननेन स्वमनसि कार्याणि चिन्तितानि । तेषाम् सिद्धिः न जाता ।)
 
+IL.2.37 अतिमन्ता प्रियामस्य स जेष्यामीत्यमंस्त तद् (अगमेम्ननेन तस्मिन् दिने प्रियामस्य नगरम् जेष्यामि इति चिन्तितम् ।)
 
+IL.2.38 नावेद् अज्ञोऽतिमन्ता यत् सुरेशः समचिन्तयत् (द्युपित्रा यानि कार्याणि चिन्तितानि तानि मूर्खेण अगमेम्ननेन न ज्ञातानि ।)
 
-IL.2.35   [90[91hôs ara phônêsas apebêseto,91] ton d' elip' autou90]
-IL.2.35   So he spoke and went away, and left Agamemnon
+IL.2.39 दुःखं च रोदनं भूयः सुरेशः सन्निधास्यति (द्युपित्रा इतः परम् दुःखानि क्रन्दनानि च दानाय निश्चितम् ।)
 
-IL.2.36   [92ta phroneont' ana thumon ha92] rh' ou [93teleesthai emelle:93]
-IL.2.36   there, believing things in his heart that were not to be accomplished.
+IL.2.40 इलियदेशजेषु रुग् दानवेषु रणेऽभवत् (घोरैः युद्धैः इलियदेशवासिनाम् दानवानाम् च दुःखानि जातानि ।)
 
-IL.2.37   phê gar ho g' hairêsein [94Priamou polin94] [95êmati keinôi95]
-IL.2.37   For he thought that on that very day he would take Priam's city;
+IL.2.41 अतिमन्ता प्रबुद्धोऽभूद् दैवी वाणी तमावृणोत् (अगमेम्ननः निद्रायाः प्रबुद्धः । अगमेम्ननम् परितः दिव्या वाणी प्रसृता ।)
 
-IL.2.38   [96[97nêpios, oude ta êidê97] ha96] rha [98Zeus [99mêdeto98] erga:99]
-IL.2.38   fool, who knew nothing of all the things Zeus planned to accomplish,
+IL.2.42 अतिमन्ता निषण्णोऽभूद् व्यधत्त मृदुकञ्चुकम् (अगमेम्ननः उत्थाय उपविष्टः । अगमेम्ननेन मृदु वस्त्रम् परिहितम् ।)
 
-IL.2.39   thêsein gar et' emellen ep' [100algea te stonachas te100]
-IL.2.39   Zeus, who yet was minded to visit tears and sufferings
+IL.2.43 अतिमन्ता नवं चारुं बृहत्पटमधारयत् (सुन्दरम् नूतनम् वस्त्रम् धृत्वा अगमेम्ननेन महान् प्रावारः स्वस्य उपरि क्षिप्तः ।)
 
-IL.2.40   [101Trôsi te kai Danaoisi101] [102dia [103krateras husminas.102]103]
-IL.2.40   on Trojans and Danaans alike in the strong encounters.
+IL.2.44 अतिमन्ता बबन्धाथ पदोश्चाधः सुपादुके (अगमेम्ननेन स्वकीययोः उज्ज्वलयोः पादयोः अधः सुन्दर्यौ पादुके बद्धे ।)
 
-IL.2.41   egreto d' ex hupnou, theiê de min amphechut' omphê:
-IL.2.41   Agamemnon awoke from sleep, the divine voice drifting
+IL.2.45 अतिमन्ता बबन्धासिं स्कन्धयो रौप्यकीलकम् (अगमेम्ननेन स्वस्कन्धयोः रजतकीलकः खड्गः आसञ्जितः ।)
 
-IL.2.42   [104hezeto d' orthôtheis,104] malakon d' endune chitôna
-IL.2.42   around him. He sat upright and put on his tunic,
+IL.2.46 जग्राह चातिमन्ताथ पित्र्यं दण्डं सदाक्षयम् (अगमेम्ननेन सदा अक्षयः पैतृकः राजदण्डः गृहीतः ।)
 
-IL.2.43   [105kalon nêgateon,105] peri de [106mega balleto106] pharos:
-IL.2.43   beautiful, fresh woven, and threw the great mantle over it.
-
-IL.2.44   [107[108[109[110possi d' hupo liparoisin110] [111edêsato kala pedila,109]111]
-IL.2.44   Underneath his shining feet he bound the fair sandals
-
-IL.2.45   [112[113[114amphi d'108] ar'107] [115ômoisin baleto114]115] [116xiphos113] arguroêlon:112]116]
-IL.2.45   and across his shoulders slung the sword with the nails of silver,
-
-IL.2.46   [117heileto de [118skêptron117] patrôïon [119aphthiton aiei119]
-IL.2.46   and took up the sceptre of his fathers, immortal forever.
-
-IL.2.47   sun tôi ebê [120kata [121[122nêas [123Achaiôn122] chalkochitônôn:118]120]121]123]
-IL.2.47   Thus he went beside the ships of the bronze-armoured Achaians.
+IL.2.47 अतिमन्ता सदण्डः सन्नखेयानां ययौ तरीः (अगमेम्ननः तेन राजदण्डेन सह ताम्रवर्मणाम् अखेयानाम् नावः प्रति गतः ।)
 
 
 
