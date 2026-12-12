@@ -486,59 +486,41 @@ OD.2.241 यूयमल्पान्वरांस्तान्न बह�
 
 
 
-OD.2.242   ton d' Euênoridês Leiôkritos antion êuda:
-OD.2.242   Leocritos Eunorides said to him in turn:
+OD.2.242 प्रतिब्रुवन्सुनरजस्तं तु लोकवृतोऽब्रवीत् (ततः एवेनोरजेन लेयोक्रितेन मेन्तोरः प्रत्युक्तः ।)
 
-OD.2.243   Mentor atartêre, phrenas êlee, poion eeipes
-OD.2.243   "Mentor, mischief maker, crazed in mind, what a thing
+OD.2.243 मन्तर्धृष्ट हृतप्रज्ञ मूढचेतः किमब्रवीः (लेयोक्रितः - हे अविवेकिन् मूढचित्त मेन्तोर त्वया कीदृशम् वचनम् उक्तम् ।)
 
-OD.2.244   hêmeas otrunôn katapauemen. argaleon de
-OD.2.244   you've said, urging them to stop us. It's difficult
+OD.2.244 अस्माञ्जनान्निरोद्धुं त्वं चोदयस्येव दुष्करम् (लेयोक्रितः - त्वम् अस्मान् निवारयितुम् जनान् उत्तेजयसि । परन्तु इदम् अतिशयेन कठिनम् कार्यम् अस्ति ।)
 
-OD.2.245   andrasi kai pleonessi machessasthai peri daiti.
-OD.2.245   to battle with more men than you about a feast.
+OD.2.245 नरैरप्यधिकैः सार्धं युद्धं भोज्ये सुदुष्करम् (लेयोक्रितः - भोजनार्थम् अधिकैः पुरुषैः सह युद्धम् कठिनम् अस्ति ।)
 
-OD.2.246   ei per gar k' Oduseus Ithakêsios autos epelthôn
-OD.2.246   For if even Ithacan Odysseus himself came,
+OD.2.246 यद्यप्येवमिहैथाकः स्वयं रोषण आगतः (लेयोक्रितः - यतः यदि ऐथाकः ओदुसेयः स्वयम् अपि अत्र आगच्छेत् तर्हि किम् स्यात् ।)
 
-OD.2.247   dainumenous kata dôma heon mnêstêras agauous
-OD.2.247   eager in his heart to drive from his hall
+OD.2.247 भुञ्जानान्स स्वगेहे तान्वरान्श्रेष्ठान्समीक्षते (लेयोक्रितः - ओदुसेयः स्वकीये गृहे भुञ्जानान् श्रेष्ठान् वरकान् प्राप्नुयात् ।)
 
-OD.2.248   exelasai megaroio menoinêsei' eni thumôi,
-OD.2.248   the illustrious suitors who are dining in his home,
+OD.2.248 गृहादेतान्निरसितुं मनसा कामयेत चेत् (लेयोक्रितः - ओदुसेयः स्वमनसि वरकान् भवनात् निष्कासयितुम् इच्छेत् ।)
 
-OD.2.249   ou ken hoi kecharoito gunê, mala per chateousa,
-OD.2.249   his wife, despite her great longing, would have no joy
+OD.2.249 भार्या तस्य न मोदेत भृशं चापि समुत्सुका (लेयोक्रितः - ओदुसेयस्य पत्नी अतिशयेन इच्छन्ती अपि न मोदेत ।)
 
-OD.2.250   elthont', alla ken autou aeikea potmon epispoi,
-OD.2.250   at his coming, but right where he was he'd meet unseemly fate
+OD.2.250 आगतोऽप्यत्र तत्रैव निन्द्यं मृत्युमवाप्नुयात् (लेयोक्रितः - ओदुसेयः आगतः अपि तत्र एव अशोभनम् मृत्युम् प्राप्नुयात् ।)
 
-OD.2.251   ei pleonessi machoito: su d' ou kata moiran eeipes.
-OD.2.251   if he battled with a greater number. You have not duly spoken.
+OD.2.251 अधिकैः सह युध्येत न त्वया साधु भाषितम् (लेयोक्रितः - यदि ओदुसेयः अधिकैः पुरुषैः सह युध्येत तर्हि ओदुसेयस्य नाशः स्यात् । त्वया उचितम् न उक्तम् ।)
 
-OD.2.252   all' age, laoi men skidnasth' epi erga hekastos,
-OD.2.252   But come, people, scatter, each one to his fields,
+OD.2.252 जना एत स्वकार्यार्थमेकशस्तु विगच्छत (लेयोक्रितः - परन्तु आगच्छत हे जनाः यूयम् एकशः स्वकार्याणि प्रति विगच्छत ।)
 
-OD.2.253   toutôi d' otruneei Mentôr hodon êd' Halithersês,
-OD.2.253   then Mentor and Halitherses will speed this one on his journey,
+OD.2.253 मन्ता सलिलधर्षश्च यात्रां तस्य विधास्यतः (लेयोक्रितः - मेन्तोरः हलिथेर्सः च तेलेमखाय यात्राम् त्वरयिष्यतः ।)
 
-OD.2.254   hoi te hoi ex archês patrôioi eisin hetairoi.
-OD.2.254   who are comrades of his father from the start.
+OD.2.254 आदितो यौ सखायौ स्तः पितुस्तस्यैव सर्वदा (लेयोक्रितः - मेन्तोरः हलिथेर्सः च आरम्भात् एव तेलेमखस्य पितुः सखायौ स्तः ।)
 
-OD.2.255   all' oiô, kai dêtha kathêmenos angeliaôn
-OD.2.255   But I think he'll sit quite a long time, learning things
+OD.2.255 किन्तु मन्ये निषण्णोऽत्र चिरं वार्ताः प्रतीक्षते (लेयोक्रितः - परन्तु तेलेमखः चिरम् उपविष्टः सन्देशानाम् प्रतीक्षाम् करिष्यति इति अहम् मन्ये ।)
 
-OD.2.256   peusetai ein Ithakêi, teleei d' hodon ou pote tautên.
-OD.2.256   from messages in Ithaca, but he'll never make that journey!"
+OD.2.256 श्रोष्यत्यसाविथाकायां यात्रामेतां न साधयेत् (लेयोक्रितः - तेलेमखः इथाकायाम् एव श्रोष्यति । तेलेमखः एताम् यात्राम् कदाचित् न साधयिष्यति ।)
 
-OD.2.257   hôs ar' ephônêsen, lusen d' agorên aipsêrên.
-OD.2.257   So said he, and immediately broke up the assembly.
+OD.2.257 इत्थं लोकवृतोऽवोचत्सभां शीघ्रं व्यसर्जयत् (लेयोक्रितेन एवम् उक्तम् । लेयोक्रितेन शीघ्रम् सभा विसर्जिता ।)
 
-OD.2.258   hoi men ar' eskidnanto hea pros dômath' hekastos,
-OD.2.258   Then while they scattered, each to his own house,
+OD.2.258 ततो लोका विजग्मुस्ते प्रत्येकं स्वगृहाणि च (ततः सर्वे जनाः एकशः स्वकीयानि गृहाणि प्रति विगताः ।)
 
-OD.2.259   mnêstêres d' es dômat' isan theiou Odusêos.
-OD.2.259   the suitors went to the house of godlike Odysseus.
+OD.2.259 दिव्यस्य तु वराः सर्वे रोषणस्य गृहं ययुः (वरकाः दिव्यस्य ओदुसेयस्य गृहाणि प्रति गताः ।)
 
 
 
