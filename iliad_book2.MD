@@ -92,94 +92,61 @@ IL.2.46 जग्राह चातिमन्ताथ पित्र्य�
 
 IL.2.47 अतिमन्ता सदण्डः सन्नखेयानां ययौ तरीः (अगमेम्ननः तेन राजदण्डेन सह ताम्रवर्मणाम् अखेयानाम् नावः प्रति गतः ।)
 
+IL.2.48 अध्यरोहदुषोदेवी देवलोकं समुच्छ्रितम् (एयोसादेवी विशालम् ओलिम्पम् आरूढा ।)
 
+IL.2.49 अमरेभ्यः सुरेशाय प्रभां चोषा न्यवेदयत् (एयोसादेवी द्युपित्रे अन्येभ्यः अमरेभ्यः च प्रकाशम् निवेदयितुम् गता ।)
 
-IL.2.48   êôs men rha thea prosebêseto [124makron [125Olumpon124]
-IL.2.48   Now the goddess Dawn drew close to tall Olympos
+IL.2.50 अथ दूतान् स्फुटालापानतिमन्ता समादिशत् (अगमेम्ननेन सुस्वराः दूताः आज्ञापिताः ।)
 
-IL.2.49   Zêni125] [126phoôs ereousa126] [127kai allois athanatoisin:127]
-IL.2.49   with her message of light to Zeus and the other immortals.
+IL.2.51 अखेयानां सभायां ते समाह्वानाय चोदिताः (दूताः दीर्घकेशानाम् अखेयानाम् सभायाम् आह्वानाय आज्ञापिताः ।)
 
-IL.2.50   autar ho [128[129[130kêrukessi liguphthongoisi keleuse130]
-IL.2.50   But Agamemnon commanded his clear-voiced heralds to summon
+IL.2.52 दूतैः कृतं समाह्वानमखेयाः सहसागताः (दूतैः घोषणा कृता । अखेयाः अतिशीघ्रम् समवेताः ।)
 
-IL.2.51   kêrussein129] agorênde [131[132[133[134karê komoôntas134] Achaious:133]
-IL.2.51   by proclamation to assembly the flowing-haired Achaians,
+IL.2.53 आदौ सभां प्रवृद्धानामतिमन्ता न्यवेशयत् (प्रथमम् अगमेम्ननेन महात्मनाम् वृद्धानाम् सभा आयोजिता ।)
 
-IL.2.52   hoi132] men ekêrusson, toi d' êgeironto mal' ôka:128]131]
-IL.2.52   and the heralds made their cry and the men were assembled swiftly.
+IL.2.54 नेस्तोरस्य सभा नौस्था प्युलोसजस्य भूपतेः (प्युलोसजस्य राज्ञः नेस्तोरस्य नावः समीपे सभा आयोजिता ।)
 
+IL.2.55 अतिमन्ता समाहूय वृद्धान् मन्त्रमकल्पयत् (वृद्धान् आहूय अगमेम्ननेन निपुणा मन्त्रणा कृता ।)
 
+IL.2.56 सुप्तौ शृणुत मित्राणि स्वप्नदेवो हि मामगात् (अगमेम्ननः - मित्राणि शृणुत । निद्रायाम् दिव्यः स्वप्नदेवः मम समीपम् आगतः ।)
 
-IL.2.53   boulên de prôton megathumôn hize gerontôn
-IL.2.53   First he held a council session of the high-hearted princes
+IL.2.57 आगतो निशि दिव्यायां नेस्तोरस्य समः परम् (अगमेम्ननः - दिव्यायाम् रात्रौ स्वप्नदेवः आगतः । स्वप्नदेवः दिव्यस्य नेस्तोरस्य अत्यन्तम् सदृशः दृष्टः ।)
 
-IL.2.54   Nestoreêi para nêï Puloigeneos basilêos:
-IL.2.54   beside the ship of Nestor, the king of the race of Pylos.
+IL.2.58 रूपे वपुषि माने च मधुवाचः समो बभौ (अगमेम्ननः - स्वप्नदेवः रूपेण प्रमाणेन आकृत्या च नेस्तोरस्य अत्यन्तम् सदृशः दृष्टः ।)
 
-IL.2.55   [135tous ho ge sunkalesas pukinên êrtuneto boulên:135]
-IL.2.55   Summoning these he compacted before them his close counsel:
+IL.2.59 स्वप्नदेवः शिरस्युच्चैः स्थितो मामब्रवीद्वचः (अगमेम्ननः - स्वप्नदेवः मम शिरसः उपरि स्थितः । स्वप्नदेवेन माम् प्रति वचनम् उक्तम् ।)
 
-IL.2.56   [136[137klute philoi:137] theios moi enupnion êlthen oneiros136]
-IL.2.56   'Hear me, friends: in my sleep a Dream divine came to me
+IL.2.60 शेषेऽत्रासस्य सूनो त्वं हयन्दमस्य धीमतः (स्वप्नदेवः - धीमतः अश्वदमनस्य अत्रासस्य पुत्र त्वम् स्वपिषि ।)
 
-IL.2.57   ambrosiên dia nukta: malista de [138Nestori diôi138]
-IL.2.57   through the immortal night, and in appearance and stature
+IL.2.61 न मन्त्रिणा निशां सर्वां स्वप्तुं नरेण युज्यते (स्वप्नदेवः - मन्त्रिणा सर्वाम् रात्रिम् न स्वप्तव्यम् ।)
 
-IL.2.58   [139[140[141eidos te megethos141] te140] phuên t' [142anchista139] eôikei:142]
-IL.2.58   and figure it most closely resembled splendid Nestor.
+IL.2.62 मन्त्रिणः सन्ति कार्याणि तस्मै प्रजाः समर्पिताः (स्वप्नदेवः - मन्त्रिणे प्रजाः समर्पिताः सन्ति । मन्त्रिणः एतावन्ति कार्याणि वर्तन्ते ।)
 
-IL.2.59   [143[144[145stê d' ar' [146[147huper kephalês145]147] [148kai146] [149me [150pros [151muthon eeipen:144]148]149]150]151]
-IL.2.59   It came and stood above my head and spoke a word to me:
+IL.2.63 दूतस्तेऽस्मि सुरेशस्य मत्तोऽधुना द्रुतं शृणु (स्वप्नदेवः - अधुना मम वचनम् शीघ्रम् शृणु । अहम् तुभ्यम् द्युपितुः दूतः अस्मि ।)
 
-IL.2.60   [152heudeis143] [153Atreos [154[155huie153] daïphronos155] hippodamoio:154]
-IL.2.60   "Son of wise Atreus breaker of horses, are you sleeping?
+IL.2.64 त्वत्तो दूरे सुरेशोऽपि कृपया त्वामवेक्षते (स्वप्नदेवः - त्वत्तः दूरे स्थितः अपि द्युपिता तव विषये भृशम् चिन्तयति । द्युपिता तव दयते ।)
 
-IL.2.61   ou chrê pannuchion heudein boulêphoron andra,
-IL.2.61   He should not sleep night long who is a man burdened with counsels
+IL.2.65 सज्जीकर्तुं रणेऽखेयान् सुरेशस्त्वामचोदयत् (स्वप्नदेवः - द्युपित्रा त्वम् दीर्घकेशान् अखेयान् सन्नद्धान् कर्तुम् आज्ञापितः ।)
 
-IL.2.62   hôi laoi t' epitetraphatai kai [156tossa memêle:156]
-IL.2.62   and responsibility for a people and cares so numerous.
+IL.2.66 अतिमन्तः ससैन्योऽद्य पृथुमार्गं जयेः पुरम् (स्वप्नदेवः - सर्वबलेन त्वम् अधुना विशालमार्गम् पुरम् जेतुम् शक्नुयाः ।)
 
-IL.2.63   nun d' [157emethen xunes ôka: [158[159[160Dios de toi angelos160] eimi,157]159]
-IL.2.63   Now listen quickly to what I say, since I am a messenger
+IL.2.67 न वारणपुराणां हि देवलोकस्थिता द्विधा (स्वप्नदेवः - इलियदेशवासिनाम् विषये ओलिम्पनिवासिनः अधुना द्विधा न सन्ति ।)
 
-IL.2.64   hos seu aneuthen eôn mega kêdetai êd' eleairei:158]
-IL.2.64   from Zeus, who far away cares much for you and is pitiful.
+IL.2.68 समताममराः प्राप्ता हेरा सर्वाननीनमत् (स्वप्नदेवः - अमराः एकमतयः सन्ति । हेरया सर्वे अमराः नमिताः ।)
 
-IL.2.65   [161thôrêxai se [162keleue [163[164karê162] komoôntas164] Achaious163]
-IL.2.65   Zeus bids you arm the flowing-haired Achaians for battle
+IL.2.69 सा वारणपुरेष्वेव हेरा प्रार्थ्याघमादधात् (स्वप्नदेवः - हेरया देवाः प्रार्थिताः । इलियदेशवासिनाम् उपरि दुःखानि पतितानि ।)
 
-IL.2.66   pansudiêi: nun gar ken [165helois [166polin165] euruaguian166]
-IL.2.66   in all haste; since now you might take the wide-wayed city
+IL.2.70 सुरेशाद्धृदये धत्स्व स्वप्नदेवस्तथोक्तवान् (अगमेम्ननः - एतत् द्युपितुः वचनम् अस्ति । स्वमनसि धारय । एवम् स्वप्नदेवेन उक्तम् ।)
 
-IL.2.67   Trôôn: ou gar et' amphis [167Olumpia dômat' echontes167]
-IL.2.67   of the Trojans. For no longer are the gods who live on Olympos
+IL.2.71 स्वप्नदेवः समुड्डीनः स्वादुनिद्रा मुमोच माम् (अगमेम्ननः - स्वप्नदेवः उड्डीय अपगतः । मधुरया निद्रया अहम् मुक्तः ।)
 
-IL.2.68   [168athanatoi phrazontai:168] epegnampsen gar hapantas
-IL.2.68   arguing the matter, since Hera has forced them all over
+IL.2.72 अखेयतनयानेत सज्जीकुर्याम चेद्वयम् (अगमेम्ननः - आगच्छत । यदि कथञ्चित् वयम् अखेयानाम् पुत्रान् सन्नद्धान् कर्तुम् शक्नुयाम ।)
 
-IL.2.69   Hêrê lissomenê, [169Trôessi [170de kêde'169] ephêptai161]170]
-IL.2.69   by her supplication, and evils are in store for the Trojans
+IL.2.73 आदावहं वचोभिस्तान् परीक्षिष्ये यथोचितम् (अगमेम्ननः - प्रथमम् अहम् वचनैः अखेयान् परीक्षिष्ये । एतत् न्याय्यम् अस्ति ।)
 
-IL.2.70   ek Dios: alla su sêisin [171eche phresin:152]171] hôs ho men eipôn
-IL.2.70   by Zeus' will. Keep this within your heart." So speaking
+IL.2.74 अखेयांस्तान् बृहन्नौभिरादेक्ष्यामि पलायितुम् (अगमेम्ननः - अहम् अखेयान् बहुपीठाभिः नौभिः सह पलायितुम् आज्ञापयिष्यामि ।)
 
-IL.2.71   ôichet' apoptamenos, eme [172[173de [174[175glukus [176hupnos173]175] anêken.172]174]176]
-IL.2.71   the Dream went away on wings, and sweet sleep released me.
-
-IL.2.72   [177all' aget' ai ken pôs thôrêxomen [178huias Achaiôn:177]178]
-IL.2.72   Come then, let us see if we can arm the sons of the Achaians.
-
-IL.2.73   prôta d' egôn epesin peirêsomai, hê themis estin,
-IL.2.73   Yet first, since it is the right way, I will make trial of them
-
-IL.2.74   kai [179pheugein sun [180nêusi179] poluklêïsi180] keleusô:
-IL.2.74   by words, and tell them even to flee in their benched vessels.
-
-IL.2.75   humeis d' allothen allos erêtuein epeessin.
-IL.2.75   Do you take stations here and there, to check them with orders.'
-
+IL.2.75 यूयं च सर्वतोऽखेयान् वचोभिः सन्नियच्छत (अगमेम्ननः - यूयम् सर्वतः वचनैः अखेयान् निवारयत ।)
 
 
 IL.2.76   [181êtoi ho g' [182hôs eipôn [183kat' ar' hezeto,182] toisi d'183] anestê181]
