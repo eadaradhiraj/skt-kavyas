@@ -148,65 +148,46 @@ IL.2.74 अखेयांस्तान् बृहन्नौभिरा�
 
 IL.2.75 यूयं च सर्वतोऽखेयान् वचोभिः सन्नियच्छत (अगमेम्ननः - यूयम् सर्वतः वचनैः अखेयान् निवारयत ।)
 
+IL.2.76 अतिमन्ता निषण्णोऽभून्नेस्तोरस्तु समुत्थितः (एवम् उक्त्वा अगमेम्ननः उपविष्टः । वृद्धेषु नेस्तोरः उत्थितः ।)
 
-IL.2.76   [181êtoi ho g' [182hôs eipôn [183kat' ar' hezeto,182] toisi d'183] anestê181]
-IL.2.76   He spoke thus, and sat down again, and among them rose up
+IL.2.77 सैकतस्य प्युलोसस्य नेस्तोरोऽभवदीश्वरः (नेस्तोरः सिकतामयस्य प्युलोसस्य राजा अभूत् ।)
 
-IL.2.77   Nestôr, hos rha Puloio anax ên êmathoentos,
-IL.2.77   Nestor, he who ruled as a king in sandy Pylos.
+IL.2.78 हितकामी सदसीदं नेस्तोरः समभाषत (वृद्धानाम् हितम् इच्छता नेस्तोरेण सभायाम् भाषितम् ।)
 
-IL.2.78   [184[185[186ho sphin [187eü phroneôn187] [188[189[190agorêsato kai meteeipen:186]190]
-IL.2.78   He in kind intention toward all stood forth and addressed them:
+IL.2.79 हे मित्राण्यार्जुनीयानां नृपाः शृणुत मन्त्रिणः (नेस्तोरः - मित्राणि अर्गीयाणाम् नेतारः मन्त्रिणः च शृणुत ।)
 
-IL.2.79   [191[192[193ô185]189] [194philoi184]188]193] [195[196Argeiôn192]194] [197hêgêtores196] êde medontes191]195]197]
-IL.2.79   'Friends, who are leaders of the Argives and keep their counsel,
+IL.2.80 स्वप्नं कश्चिदखेयानां यद्यन्योऽकथयिष्यत (नेस्तोरः - यदि अन्येन केनचित् अखेयेन एषः स्वप्नः अकथयिष्यत ।)
 
-IL.2.80   ei men tis ton oneiron Achaiôn allos enispe
-IL.2.80   had it been any other Achaian who told of this dream
+IL.2.81 असत्यं तदवक्ष्याम अभविष्याम निःस्पृहाः (नेस्तोरः - वयम् तम् स्वप्नम् असत्यम् अवदिष्याम । वयम् तस्मात् स्वप्नात् अधिकम् विमुखाः अभविष्याम ।)
 
-IL.2.81   [198pseudos ken phaimen kai nosphizoimetha mallon:
-IL.2.81   we should have called it a lie and we might rather have turned from it.
+IL.2.82 आत्मानं यो वरं ब्रूते सोऽतिमन्ता ददर्श तम् (नेस्तोरः - अधुना आत्मानम् अखेयानाम् श्रेष्ठम् वदता अगमेम्ननेन एषः स्वप्नः दृष्टः ।)
 
-IL.2.82   nun d'198] iden [199hos [200meg' [201aristos199]200] Achaiôn201] euchetai einai:
-IL.2.82   Now he who claims to be the best of the Achaians has seen it.
+IL.2.83 एत भो अखेयसुतान् सज्जीकुर्याम चेद्वयम् (नेस्तोरः - आगच्छत । पश्याम यदि कथञ्चित् वयम् अखेयानाम् पुत्रान् सन्नद्धान् कर्तुम् शक्नुयाम ।)
 
-IL.2.83   [202all' aget' ai ken pôs thôrêxomen [203huias [204Achaiôn.202]203]
-IL.2.83   Come then, let us see if we can arm the sons of the Achaians.'
+IL.2.84 एवमुक्त्वा प्रयातुं प्राक् नेस्तोरः सदसो ययौ (एवम् उक्त्वा नेस्तोरः गन्तुम् सभायाः अग्रतः निर्गतः ।)
+
+IL.2.85 समुत्थिता नृपाः सर्वे प्रजापालममानयन् (राजानः अपि उत्थिताः । राजभिः जनानाम् पालकस्य वचनम् मानितम् ।)
+
+IL.2.86 दण्डहस्ता नृपा जग्मुः प्रजाः क्षिप्रं समाद्रवन् (दण्डधारिणः राजानः अनुगताः । प्रजाः अपि त्वरया समागताः ।)
+
+IL.2.87 मधुपानां यथा सङ्घाः सघना निश्चरन्त्यमी (यथा सघनानाम् मधुमक्षिकाणाम् समूहाः गच्छन्ति ।)
+
+IL.2.88 सदा नवं शिलागर्तान्मधुपा निःसरन्त्यमी (मधुमक्षिकाः सुषिरायाः शिलायाः सदा नूतनम् निर्गच्छन्ति ।)
+
+IL.2.89 भृङ्गा वसन्तपुष्पेषु गुच्छशः सम्पतन्त्यमी (मधुमक्षिकाः गुच्छशः **वासन्तेषु** पुष्पेषु डयन्ते ।)
+
+IL.2.90 भृशं केचिड्डयन्तेऽत्र तत्र चान्ये पतन्त्यमी (काश्चन मधुमक्षिकाः अत्र बहुशः डयन्ते । अन्याः मधुमक्षिकाः तत्र डयन्ते ।)
+
+IL.2.91 गणास्तद्वदखेयानां नौकुटीभ्यः प्रतस्थिरे (तथा अखेयानाम् बहवः समूहाः नौभ्यः शिबिरेभ्यः च निर्गताः ।)
+
+IL.2.92 **गभीरस्य तटस्याग्रे त्वखेयाः** पङ्क्तिभिर्ययुः (श्रेणीबद्धाः अखेयाः गभीरस्य तटस्य पुरतः गताः ।)
+
+IL.2.93 सङ्घशस्ते सभां जग्मुर्वाग्देवी च व्यदीप्यत (अखेयाः समूहेन सभाम् गताः । अखेयेषु ओसा प्रज्वलिता ।)
+
+IL.2.94 वाग्देव्यचोदयद्गन्तुमखेयास्तु समागताः (**द्युपितुः** दूत्या ओसया अखेयाः गन्तुम् प्रेरिताः । अखेयाः समवेताः ।)
 
 
 
-IL.2.84   hôs ara phônêsas204] boulês ex êrche neesthai,
-IL.2.84   So he spoke and led the way departing from the council,
-
-IL.2.85   hoi d' epanestêsan peithonto [205te [206poimeni laôn205]206]
-IL.2.85   and the rest rose to their feet, the sceptred kings, obeying
-
-IL.2.86   [207skêptouchoi basilêes:207] epesseuonto de laoi.
-IL.2.86   the shepherd of the people, and the army thronged behind them.
-
-IL.2.87   êüte ethnea eisi melissaôn hadinaôn
-IL.2.87   Like the swarms of clustering bees that issue forever
-
-IL.2.88   petrês ek glaphurês aiei [208neon erchomenaôn,208]
-IL.2.88   in fresh bursts from the hollow in the stone, and hang like
-
-IL.2.89   botrudon de petontai ep' [209anthesin eiarinoisin:209]
-IL.2.89   bunched grapes as they hover beneath the flowers in springtime
-
-IL.2.90   hai men t' entha halis pepotêatai, hai de te entha:
-IL.2.90   fluttering in swarms together this way and that way,
-
-IL.2.91   [210hôs tôn [211ethnea [212polla211] [213neôn212] apo kai klisiaôn210]213]
-IL.2.91   so the many nations of men from the ships and the shelters
-
-IL.2.92   êïonos proparoithe batheiês estichoônto
-IL.2.92   along the front of the deep sea beach marched in order
-
-IL.2.93   iladon eis agorên: meta de sphisin ossa dedêei
-IL.2.93   by companies to the assembly, and Rumour walked blazing among them,
-
-IL.2.94   [214otrunous' [215ienai214] [216Dios215] angelos:216] hoi d' ageronto.
-IL.2.94   Zeus' messenger, to hasten them along. Thus they were assembled
 
 IL.2.95   tetrêchei d' agorê, hupo de [217stenachizeto gaia217]
 IL.2.95   and the place of their assembly was shaken, and the earth groaned

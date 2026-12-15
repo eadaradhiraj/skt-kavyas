@@ -542,128 +542,86 @@ OD.2.268 मेन्तोरस्य समा रूपे जाता व�
 
 OD.2.269 तमाभाष्य सपक्षाणि वचांस्येवं जगाद सा (अथिनादेव्या स्वरम् उत्थाप्य तेलेमखम् प्रति पक्षयुक्तानि वचनानि उक्तानि ।)
 
+OD.2.270 दूरमघ न पश्चात्त्वं भीरुर्वाज्ञो भविष्यसि (अथिना - हे तेलेमख भविष्यत्काले त्वम् न कातरः न अविवेकी भविष्यसि ।)
+
+OD.2.271 पितुश्चेत्ते सुतेजस्तु निषिक्तं त्वयि विद्यते (अथिना - यदि तव पितुः उत्तमम् तेजः त्वयि निहितम् अस्ति तर्हि त्वम् श्रेष्ठः भविष्यसि ।)
+
+OD.2.272 यादृशः स समर्थोऽभूत्साधयितुं वचः कृतम् (अथिना - ओदुसेयः कर्म वचनम् च साधयितुम् समर्थः अभूत् ।)
+
+OD.2.273 तदा यात्रा न ते व्यर्था न निष्फला भविष्यति (अथिना - तदा तुभ्यम् इयम् यात्रा न व्यर्था न असिद्धा भविष्यति ।)
+
+OD.2.274 यदि तस्य न तन्त्वक्ष्या जन्मना त्वं सुतोऽसि च (अथिना - परन्तु यदि त्वम् ओदुसेयस्य पेनेलोप्याः च पुत्रः न असि तर्हि त्वम् न साधयिष्यसि ।)
+
+OD.2.275 तदा नाहं तु मन्ये यद्वाञ्छितं साधयिष्यसि (अथिना - तदा त्वम् यत् इच्छसि तत् साधयिष्यसि इति अहम् न आशासे ।)
+
+OD.2.276 स्वल्पाः पुत्राः समानास्तु पितुः स्वस्य भवन्ति हि (अथिना - यतः अल्पाः एव पुत्राः पितुः सदृशाः भवन्ति ।)
+
+OD.2.277 भूयांसस्तु कनीयांसः स्वल्पाः सन्ति पितुर्वराः (अथिना - बहवः पुत्राः पितुः अपेक्षया हीनाः भवन्ति । अल्पाः एव पितुः अपेक्षया श्रेयांसः भवन्ति ।)
+
+OD.2.278 किन्तु यस्मान्न पश्चात्त्वं भीरुर्वाज्ञो भविष्यसि (अथिना - परन्तु भविष्यत्काले त्वम् न कातरः न अविवेकी भविष्यसि ।)
+
+OD.2.279 रोषणस्य न बुद्धिस्त्वां निःशेषेण मुमोच सा (अथिना - ओदुसेयस्य प्रज्ञा त्वत्तः सर्वथा न गता ।)
+
+OD.2.280 तदा तेऽस्ति समाशा सा कार्यं साधयितुं हि तत् (अथिना - तदा तव एतानि कार्याणि साधयितुम् आशा अस्ति ।)
+
+OD.2.281 तस्मादद्य वराणां तु मन्त्रं चापि मनस्त्यज (अथिना - अतः अधुना त्वम् वरकाणाम् मन्त्रणाम् मनः च त्यज ।)
+
+OD.2.282 मूढा यतो न धर्मिष्ठा न च सन्ति विवेकिनः (अथिना - अविवेकिनः वरकाः न बुद्धिमन्तः न धर्मिष्ठाः सन्ति ।)
+
+OD.2.283 मृत्युं कृष्णं विनाशं च नैव किञ्चिद्विदन्ति ते (अथिना - वरकाः मृत्युम् कृष्णम् विनाशम् च किञ्चित् अपि न जानन्ति ।)
+
+OD.2.284 यस्तेषां तु समीपेऽस्ति दिने नाशं प्रयान्ति ते (अथिना - सः विनाशः वरकाणाम् समीपे अस्ति येन एकस्मिन् एव दिने सर्वे वरकाः नश्येयुः ।)
+
+OD.2.285 यात्रा तु वाञ्छिता या ते न सुदूरे भविष्यति (अथिना - याम् यात्राम् त्वम् इच्छसि सा यात्रा इतः परम् चिरम् दूरे न भविष्यति ।)
+
+OD.2.286 तादृशः खल्वहं नूनं पितुस्तव सखास्मि ते (अथिना - यतः अहम् तुभ्यम् तव पितुः तादृशः सखा अस्मि ।)
+
+OD.2.287 द्रुतां नावं विधास्ये ते स्वयं सार्धं त्वयैमि च (अथिना - अहम् तुभ्यम् शीघ्रगामिनीम् नौकाम् सज्जीकरिष्यामि स्वयम् त्वया सह गमिष्यामि च ।)
+
+OD.2.288 किन्तु त्वं स्वगृहं गत्वा वरैः सार्धं समेहि च (अथिना - परन्तु त्वम् गृहम् प्रति गत्वा वरकैः सह मिल ।)
+
+OD.2.289 सज्जीकुरु च पाथेयं पात्रे सर्वं निधेहि तत् (अथिना - त्वम् पाथेयम् सज्जीकुरु । सर्वम् च पात्रेषु स्थापय ।)
+
+OD.2.290 सक्तूंश्चैव सुरां कुम्भे नृणां सारं निधेहि तु (अथिना - त्वम् कलशेषु मद्यम् नराणाम् सारभूतम् यवचूर्णम् च निधेहि ।)
+
+OD.2.290 सक्तूंश्चैव सुरां कुम्भे नृणां सारं निधेहि तत् (अथिना - त्वम् कलशेषु मद्यम् नराणाम् सारभूतम् यवचूर्णम् च निधेहि ।)
+
+OD.2.291 दृढेषु चर्मकोशेषु सखीन्देशे समाहरे (अथिना - त्वम् तत् दृढेषु चर्मपात्रेषु निधेहि । अहम् तु देशे सखीन् मेलयिष्यामि ।)
+
+OD.2.292 शीघ्रमेव सकामांश्च सन्ति नावश्चिनोमि तान् (अथिना - अहम् शीघ्रम् स्वयम् इच्छतः सखीन् मेलयिष्यामि । नौकाः अपि सन्ति ।)
+
+OD.2.293 बह्व्यो नाव इथाकायां पुराणाः सन्ति वै नवाः (अथिना - समुद्रवेष्टितायाम् इथाकायाम् नवीनाः पुराणाः बह्व्यः नौकाः सन्ति ।)
+
+OD.2.294 तासां ते च वरिष्यामि या काचित्तूत्तमा भवेत् (अथिना - तासु नौकासु या श्रेष्ठा अस्ति ताम् अहम् तुभ्यम् वरिष्यामि ।)
+
+OD.2.295 आशु तां सज्जयित्वा तु क्षेप्स्यामः पृथुसागरे (अथिना - शीघ्रम् ताम् नौकाम् सज्जीकृत्य वयम् विशाले समुद्रे क्षेप्स्यामः ।)
+
+OD.2.296 प्राहाथिना सुरेशस्य सुता न स चिरं स्थितः (द्युपितुः पुत्र्या अथिनादेव्या एवम् उक्तम् । तेलेमखः च चिरम् न स्थितः ।)
+
+OD.2.297 स्थितो दूरमघस्तत्र गिरं देव्या निशाम्य सः (यदा तेलेमखेन देव्याः वाणी श्रुता तदा तेलेमखः तत्र न स्थितः ।)
+
+OD.2.298 दुःखितात्मा स्वगेहं तु तदा कान्तं जगाम सः (दुःखितेन मनसा तेलेमखः स्वकीयम् गृहम् प्रति गतः ।)
+
+OD.2.299 ददर्श स स्वगेहे तान्वरकानतिमानिनः (तेलेमखेन भवनेषु दर्पिष्ठाः वरकाः प्राप्ताः ।)
+
+OD.2.300 विशस्याजान्वराहांश्च सुपुष्टान्दहतोऽजिरे (वरकैः अङ्गने अजाः विशसिताः पुष्टाः वराहाः च दग्धाः ।)
+
+OD.2.301 हसन्प्रतिमतिः साक्षात् स दूरमघमागमत् (अन्तिनोवः हसन् साक्षात् तेलेमखस्य अभिमुखम् आगतः ।)
+
+OD.2.302 तस्य हस्तं गृहीत्वा तु नाम्ना वाचं जगाद तम् (अन्तिनोवेन तेलेमखस्य हस्तः गृहीतः । अन्तिनोवेन नाम्ना सम्बोध्य वचनम् उक्तम् ।)
+
+OD.2.303 दूरमघ महद्वादिन्दुर्धरौजो न तेऽपरम् (अन्तिनोवः - हे उच्चभाषिन् अदमितमनस्क तेलेमख तव मनसि अन्यत् किञ्चित् चिन्त्यम् मा भवतु ।)
 
 
-OD.2.270   Têlemach', oud' opithen kakos esseai oud' anoêmôn,
-OD.2.270   "Telemachus, you'll be neither a coward nor a dolt hereafter,
+OD.2.304 अन्यत् कर्म वचो वापि पापं मा चिन्ति ते हृदि (अन्तिनोवः - तव हृदये अन्यत् किम् अपि पापम् कर्म वचनम् वा मा चिन्त्यताम् ।)
 
-OD.2.271   ei dê toi sou patros enestaktai menos êu,
-OD.2.271   if your father's spirit is well instilled in you,
+OD.2.305 परं खाद मदर्थं त्वं तथा पिब यथा पुरा (अन्तिनोवः - परम् मम कृते पूर्ववत् खाद पिब च ।)
 
-OD.2.272   hoios ekeinos eên telesai ergon te epos te:
-OD.2.272   such a man was he in fulfilling word and deed,
+OD.2.306 एतत् सर्वमखेयास्ते साधयिष्यन्ति निश्चितम् (अन्तिनोवः - अखेयाः तुभ्यम् एतानि सर्वाणि अवश्यम् सम्पादयिष्यन्ति ।)
 
-OD.2.273   ou toi epeith' haliê hodos essetai oud' atelestos.
-OD.2.273   then your journey will be neither in vain nor without result.
+OD.2.307 नावं च नाविकानग्र्यान् दास्यन्ति त्वरया व्रजेः (अन्तिनोवः - अखेयाः तुभ्यम् नावम् वृतान् नाविकान् च दास्यन्ति यथा त्वम् शीघ्रतरम् गच्छेः ।)
 
-OD.2.274   ei d' ou keinou g' essi gonos kai Pênelopeiês,
-OD.2.274   But if you're not the offspring of him and of Penelope,
-
-OD.2.275   ou se g' epeita eolpa teleutêsein, ha menoinais.
-OD.2.275   then I don't suppose you'll accomplish what you mean to.
-
-OD.2.276   pauroi gar toi paides homoioi patri pelontai,
-OD.2.276   For few sons are truly like their father.
-
-OD.2.277   hoi pleones kakious, pauroi de te patros areious.
-OD.2.277   A few are better than their father; the majority are worse.
-
-OD.2.278   all' epei oud' opithen kakos esseai oud' anoêmôn,
-OD.2.278   But since you'll be neither a coward nor a dolt hereafter,
-
-OD.2.279   oude se panchu ge mêtis Odussêos proleloipen,
-OD.2.279   and the shrewdness of Odysseus has not completely failed you,
-
-OD.2.280   elpôrê toi epeita teleutêsai tade erga.
-OD.2.280   then there's hope you'll accomplish these deeds.
-
-OD.2.281   tô nun mnêstêrôn men ea boulên te noon te
-OD.2.281   "So, let the plan and purpose of the senseless suitors be,
-
-OD.2.282   aphradeôn, epei ou ti noêmones oude dikaioi:
-OD.2.282   since they're not at all thoughtful or just
-
-OD.2.283   oude ti isasin thanaton kai kêra melainan,
-OD.2.283   and know nothing of the death and black doom
-
-OD.2.284   hos dê sphin schedon estin, ep' êmati pantas olesthai.
-OD.2.284   that's near them, that they'll all perish in a day.
-
-OD.2.285   soi d' hodos ouketi dêron apessetai hên su menoinais:
-OD.2.285   You won't much longer be without the journey that you're bent on,
-
-OD.2.286   toios gar toi hetairos egô patrôios eimi,
-OD.2.286   for I'm surely such a comrade of your father
-
-OD.2.287   hos toi nêa thoên steleô kai ham' hepsomai autos.
-OD.2.287   that I'll equip a swift ship for you and come along myself.
-
-OD.2.288   alla su men pros dômat' iôn mnêstêrsin homilei,
-OD.2.288   But, you, go home and mingle with the suitors,
-
-OD.2.289   hoplisson t' êïa kai angesin arson hapanta,
-OD.2.289   prepare provisions, and store them all in containers,
-
-OD.2.290   oinon en amphiphoreusi, kai alphita, muelon andrôn,
-OD.2.290   wine in two-handled jugs and men's marrow, barley,
-
-OD.2.291   dermasin en pukinoisin: egô d' ana dêmon hetairous
-OD.2.291   in thick leather bags. I'll go through the kingdom and quickly
-
-OD.2.292   aips' ethelontêras sullexomai. eisi de nêes
-OD.2.292   gather comrades, volunteers. There are many ships
-
-OD.2.293   pollai en amphialôi Ithakêi, neai êde palaiai:
-OD.2.293   in sea-girt Ithaca, new ones and old.
-
-OD.2.294   taôn men toi egôn epiopsomai hê tis aristê,
-OD.2.294   I'll look at them for you, for the one that's best,
-
-OD.2.295   ôka d' ephoplissantes enêsomen eurei pontôi.
-OD.2.295   then we'll quickly stow things and launch her on the wide sea."
-
-
-
-OD.2.296   hôs phat' Athênaiê kourê Dios: oud' ar' eti dên
-OD.2.296   So said the daughter of Zeus, Athena, and Telemachus
-
-OD.2.297   Têlemachos paremimnen, epei theou ekluen audên.
-OD.2.297   delayed no longer when he heard the goddess's voice.
-
-OD.2.298   bê d' imenai pros dôma, philon tetiêmenos êtor,
-OD.2.298   He made his way to his house, his dear heart sorrowing,
-
-OD.2.299   heure d' ara mnêstêras eni megaroisin heoisin,
-OD.2.299   and found the manly suitors in his palace
-
-OD.2.300   aigas aniemenous sialous th' heuontas en aulêi.
-OD.2.300   flaying goats and singeing hogs in the courtyard.
-
-OD.2.301   Antinoos d' ithus gelasas kie Têlemachoio,
-OD.2.301   With a laugh, Antinous went straight for Telemachus,
-
-OD.2.302   en t' ara hoi phu cheiri, epos t' ephat' ek t' onomaze:
-OD.2.302   put his hand in his, called out his name, and said:
-
-
-
-OD.2.303   Têlemach' hupsagorê, menos aschete, mê ti toi allo
-OD.2.303   "Telemachus, you blowhard, unrestrained in fury, don't let any
-
-OD.2.304   en stêthessi kakon meletô ergon te epos te,
-OD.2.304   other evil, either word or deed, concern you in your chest,
-
-OD.2.305   alla mal' esthiemen kai pinemen, hôs to paros per.
-OD.2.305   but eat and drink with me, as we used to before.
-
-OD.2.306   tauta de toi mala panta teleutêsousin Achaioi,
-OD.2.306   The Achaeans will very fully make these things happen for you,
-
-OD.2.307   nêa kai exaitous eretas, hina thasson hikêai
-OD.2.307   a ship and chosen oarsmen, so you can the more quickly
-
-OD.2.308   es Pulon êgatheên met' agauou patros akouên.
-OD.2.308   go to sacred Pylos after news of your illustrious father."
+OD.2.308 गच्छेः पुण्यं प्युलोसं त्वं सत्पितुस्ते प्रवृत्तये (अन्तिनोवः - त्वम् तव यशस्विनः पितुः वार्ताम् श्रोतुम् पुण्यम् प्युलोसम् गच्छेः ।)
 
 
 
