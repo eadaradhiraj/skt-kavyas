@@ -428,7 +428,7 @@ OD.2.212 मह्यं दत्त द्रुतां नावं सख�
 
 OD.2.213 ये मे मार्गं ततश्चेतः सम्यक्प्रसाधयन्तु तत् (तेलेमखः - ये सखायः मह्यम् इतः ततः च मार्गम् साधयेयुः ।)
 
-OD.2.214 सैकतं हि प्युलोसं च स्पार्तामहं प्रयामि वै (तेलेमखः - यतः अहम् स्पार्ताम् सैकतम् प्युलोसम् च प्रति गच्छामि ।)
+OD.2.214 सैकतं हि प्युलोसं च स्फारं पुरं प्रयामि वै (तेलेमखः - यतः अहम् स्पार्ताम् सैकतम् प्युलोसम् च प्रति गच्छामि ।)
 
 OD.2.215 पितुर्मे प्रोषितस्याद्य प्रष्टुं यामि निवर्तनम् (तेलेमखः - अहम् चिरम् गतस्य मम पितुः प्रत्यागमनम् प्रष्टुम् गच्छामि ।)
 
@@ -623,75 +623,49 @@ OD.2.307 नावं च नाविकानग्र्यान् दा�
 
 OD.2.308 गच्छेः पुण्यं प्युलोसं त्वं सत्पितुस्ते प्रवृत्तये (अन्तिनोवः - त्वम् तव यशस्विनः पितुः वार्ताम् श्रोतुम् पुण्यम् प्युलोसम् गच्छेः ।)
 
+OD.2.309 पुनर्दूरमखो धीमान् वचनं प्रत्युवाच तम् (ततः धीमता तेलेमखेन अन्तिनोवम् प्रति वचनम् प्रत्युक्तम् ।)
 
+OD.2.310 मम पक्षे न शक्यं तद् सार्धं युष्माभिरुद्धतैः (तेलेमखः - हे अन्तिनोव मया उद्धतैः युष्माभिः सह स्थातुम् कथम् अपि न शक्यम् ।)
 
-OD.2.309   ton d' au Têlemachos pepnumenos antion êuda:
-OD.2.309   Astute Telemachus said back to him in turn:
+OD.2.311 तूष्णीं भोक्तुं न शक्यं मे सुखेन परिमोदितुम् (तेलेमखः - मया तूष्णीम् भोक्तुम् सुखेन मोदितुम् च न शक्यम् ।)
 
-OD.2.310   Antino', ou pôs estin huperphialoisi meth' humin
-OD.2.310   "Antinous, it's no way possible to dine in silence
+OD.2.312 किं नालं यत् प्रभूतं प्रागखादत शुभं धनम् (तेलेमखः - किम् न पर्याप्तम् यत् पूर्वम् युष्माभिः बहूनि शुभानि वस्तूनि नाशितानि ।)
 
-OD.2.311   dainusthai t' akeonta kai euphrainesthai hekêlon.
-OD.2.311   and make merry at my ease among you haughty ones.
+OD.2.313 वराः शिशुर्यदा चासमखादत धनानि मे (तेलेमखः - हे वराः यदा अहम् तदा अपि अज्ञः बालः अभूवम् तदा युष्माभिः मम धनानि भक्षितानि ।)
 
-OD.2.312   ê ouch halis hôs to paroithen ekeirete polla kai esthla
-OD.2.312   Suitors, isn't it enough that in the past you wasted my possessions,
+OD.2.314 अधुना यन्महानस्मि शृण्वन् बुध्ये वचोऽन्यतः (तेलेमखः - अधुना यदा अहम् प्रौढः अस्मि तदा अन्येषाम् वचनम् शृण्वन् जानामि ।)
 
-OD.2.313   ktêmat' ema, mnêstêres, egô d' eti nêpios êa;
-OD.2.313   good and many, when I was still a child?
+OD.2.315 अहं बुध्ये च नूनं मे हृदि तेजः प्रवर्धते (तेलेमखः - अहम् अवगच्छामि । मम अन्तः उत्साहः वर्धते ।)
 
-OD.2.314   nun d' hote dê megas eimi kai allôn muthon akouôn
-OD.2.314   Now, when I'm big, and learn by listening to the words
+OD.2.316 यतिष्येऽहं तथा यद्वः प्रेषयेयं परं क्षयम् (तेलेमखः - अहम् प्रयत्नम् करिष्यामि यथा युष्मभ्यम् अशुभम् विनाशम् प्रेषयेयम् ।)
 
-OD.2.315   punthanomai, kai dê moi aexetai endothi thumos,
-OD.2.315   of others, and my temper grows inside me,
+OD.2.317 गत्वाहं वा प्युलोसं तत् करिष्यामि पुरेऽत्र वा (तेलेमखः - प्युलोसम् गत्वा वा अत्र एव अस्मिन् देशे वा अहम् तत् करिष्यामि ।)
 
-OD.2.316   peirêsô, hôs k' ummi kakas epi kêras iêlô,
-OD.2.316   I'll try to loose the evil spirit of death upon you,
+OD.2.318 यामि यात्रां मयोक्तां तु न सा व्यर्था भविष्यति (तेलेमखः - अहम् गमिष्यामि एव । याम् यात्राम् अहम् वदामि सा निष्फला न भविष्यति ।)
 
-OD.2.317   êe Pulond' elthôn, ê autou tôid' eni dêmôi.
-OD.2.317   either by going to Pylos or in this kingdom here.
+OD.2.319 यास्यामि परनौयायी न हि मे नौर्न नाविकाः (तेलेमखः - अहम् अन्यस्य नौकायाम् यायी भूत्वा गमिष्यामि यतः अहम् न नौकायाः न च नाविकानाम् स्वामी अस्मि ।)
 
-OD.2.318   eimi men, oud' haliê hodos essetai hên agoreuô,
-OD.2.318   I'm going, and the trip I speak of won't be without result,
+OD.2.320 एवं भवाम्यहं नूनं वरं यत् प्रत्यभाद्धि वः (तेलेमखः - तथा अहम् भवामि यतः युष्मभ्यम् एतत् श्रेयः प्रतिभातम् ।)
 
-OD.2.319   emporos: ou gar nêos epêbolos oud' eretaôn
-OD.2.319   as a passenger, for I don't have at my disposal oarsmen
+OD.2.321 एवमुक्त्वा स्वमाकर्षत् करात् प्रतिमतेः करम् (एवम् तेलेमखेन उक्तम् । तेलेमखेन अन्तिनोवस्य हस्तात् निजः हस्तः आकृष्टः ।)
 
-OD.2.320   ginomai: hôs nu pou ummin eeisato kerdion einai.
-OD.2.320   or a ship, as no doubt seemed better to you."
+OD.2.322 मुमोच हेलया हस्तं भोज्यं चक्रुर्वरा गृहे (तेलेमखेन अनायासेन हस्तः मुक्तः । वरैः भवने भोजनम् सज्जितम् ।)
 
+OD.2.323 ते वरास्तमनिन्दंश्च स्ववचोभिरुपाहसन् (वरैः वचनैः तेलेमखस्य उपहासः निन्दा च कृते ।)
 
+OD.2.324 एवं यूनां तदा कश्चिदुद्धतानां वचोऽब्रवीत् (उद्धतानाम् यूनाम् एकेन एवम् उक्तम् ।)
 
-OD.2.321   ê rha, kai ek cheiros cheira spasat' Antinooio
-OD.2.321   He spoke and drew his hand easily from the hand of Antinous,
+OD.2.325 सत्यं दूरमघो मृत्युमस्मभ्यं तु समीहते (युवा - सत्यम् तेलेमखः अस्माकम् वधम् चिन्तयति ।)
 
-OD.2.322   rheia: mnêstêres de domon kata daita penonto.
-OD.2.322   as throughout the house the suitors worked at getting dinner ready.
+OD.2.326 स सैकतात् प्युलोसाद् वा कांश्चिन्नेष्यति रक्षकान् (युवा - अथवा तेलेमखः सिकतामयात् प्युलोसात् कान् अपि रक्षकान् आनेष्यति ।)
 
-OD.2.323   hoi d' epelôbeuon kai ekertomeon epeessin.
-OD.2.323   They taunted and mocked him with their words,
+OD.2.327 तान् नेता स्फारपुर्या वा यतोऽतीव समुत्सुकः (युवा - अथवा तेलेमखः स्पार्तायाः अपि रक्षकान् आनेष्यति यतः अत्यन्तम् उत्सुकः अस्ति ।)
 
-OD.2.324   hôde de tis eipeske neôn huperênoreontôn:
-OD.2.324   and one of the wantonly arrogant young men kept saying so:
+OD.2.328 गन्तुं वापि सुवीक्षां तां स वाञ्छत्युर्वरां भुवम् (युवा - अथवा तेलेमखः उर्वरम् देशम् एफुराम् अपि गन्तुम् इच्छति ।)
 
-OD.2.325   ê mala Têlemachos phonon hêmin mermêrizei.
-OD.2.325   "Very surely, Telemachus plans murder for us.
+OD.2.329 गन्तुमिच्छति यत्तस्याः विषं प्राणहरं नयेत् (युवा - तेलेमखः तत्र गन्तुम् इच्छति यथा ततः घातकम् विषम् आनयेत् ।)
 
-OD.2.326   ê tinas ek Pulou axei amuntoras êmathoentos
-OD.2.326   Either he'll bring some supporters from sandy Pylos
-
-OD.2.327   ê ho ge kai Spartêthen, epei nu per hietai ainôs:
-OD.2.327   or even from Sparta, since he's so grimly eager for it,
-
-OD.2.328   êe kai eis Ephurên ethelei, pieiran arouran,
-OD.2.328   or he wants to go to Ephyre, the rich farmland,
-
-OD.2.329   elthein, ophr' enthen thumophthora pharmak' eneikêi,
-OD.2.329   so he can bring life-destroying drugs from there,
-
-OD.2.330   en de balêi krêtêri kai hêmeas pantas olessêi.
-OD.2.330   to throw them in the mixing bowl and destroy us all!"
+OD.2.330 क्षिपेच्च तत् सुरापात्रे सर्वानस्मान् विनाशयेत् (युवा - तेलेमखः मद्यपात्रे विषम् क्षिपेत् अस्मान् सर्वान् च नाशयेत् ।)
 
 
 
