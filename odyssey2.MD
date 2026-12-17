@@ -667,133 +667,85 @@ OD.2.329 गन्तुमिच्छति यत्तस्याः वि
 
 OD.2.330 क्षिपेच्च तत् सुरापात्रे सर्वानस्मान् विनाशयेत् (युवा - तेलेमखः मद्यपात्रे विषम् क्षिपेत् अस्मान् सर्वान् च नाशयेत् ।)
 
+OD.2.331 अपरस्तु पुनर्यूनामुद्धतानां वचोऽब्रवीत् (उद्धतानाम् यूनाम् अन्येन पुनः उक्तम् ।)
 
+OD.2.332 को वेद यदि गच्छन् स विनश्येत् सुषिरे प्लवे (युवा - कः जानाति यदि तेलेमखः अपि गम्भीरायाम् नौकायाम् गच्छन् नश्येत् ।)
 
-OD.2.331   allos d' aut' eipeske neôn huperênoreontôn:
-OD.2.331   Another of the wantonly arrogant young men kept saying back:
+OD.2.333 मित्रेभ्यो दूरतो नश्येत् पर्यटन् रोषणो यथा (युवा - तेलेमखः ओदुसेयः इव भ्रमन् मित्रेभ्यः दूरे नश्येत् ।)
 
-OD.2.332   tis d' oid', ei ke kai autos iôn koilês epi nêos
-OD.2.332   "Who knows? If he himself goes on a hollow ship far from his loved ones,
+OD.2.334 एवं भूयस्तरं नूनं वर्धयेन्नः परिश्रमम् (युवा - तेलेमखः एवम् अस्माकम् अधिकतरम् श्रमम् वर्धयेत् ।)
 
-OD.2.333   têle philôn apolêtai alômenos hôs per Odusseus;
-OD.2.333   he too may wander and perish, just like Odysseus.
+OD.2.335 भजेम हि धनं सर्वं दद्याम च गृहं पुनः (युवा - यतः वयम् तेलेमखस्य सर्वाणि धनानि विभजेम गृहम् च दद्याम ।)
 
-OD.2.334   houtô ken kai mallon ophelleien ponon ammin:
-OD.2.334   That way he'd make our hard work even harder,
+OD.2.336 भुक्त्यै दद्याम तन्मात्रे तस्मै तां च य उद्वहेत् (युवा - तेलेमखस्य मात्रे यः कश्चित् ताम् परिणयेत् तस्मै च वयम् गृहम् धारणाय दद्याम ।)
 
-OD.2.335   ktêmata gar ken panta dasaimetha, oikia d' aute
-OD.2.335   for we'd have to divide his possessions and give his house back
+OD.2.337 एवमूचुः स तूच्चं तं पितुः कक्षमवातरत् (वरैः एवम् उक्तम् । तेलेमखः निजस्य पितुः उन्नतम् कक्षम् अवतीर्णः ।)
 
-OD.2.336   toutou mêteri doimen echein êd' hos tis opuioi.
-OD.2.336   to his mother, and whoever marries her, to have."
+OD.2.338 विशालं तं चितं यत्र स्वर्णं ताम्रमतिष्ठताम् (सः कक्षः विशालः अभूत् यत्र सञ्चिते सुवर्णम् ताम्रम् च स्थिते ।)
 
+OD.2.339 कोशेषु वस्त्रमास्तां च तैलं सुगन्धि भूरि च (तत्र पेटिकासु वस्त्रम् प्रभूतम् सुगन्धि तैलम् च स्थिते ।)
 
+OD.2.340 तत्र जीर्णस्य मद्यस्य मधुरस्य घटाः स्थिताः (तत्र पुराणस्य मधुरस्य मद्यस्य घटाः स्थिताः ।)
 
-OD.2.337   hôs phan, ho d' hupsorophon thalamon katebêsato patros
-OD.2.337   So said they, and Telemachus went down to the high-roofed chamber
+OD.2.341 शुद्धं दिव्यं ततोऽतिष्ठन् पेयमन्तर्घटा दधुः (घटाः अन्तः शुद्धम् दिव्यम् पेयम् धारयन्तः स्थिताः ।)
 
-OD.2.338   eurun, hothi nêtos chrusos kai chalkos ekeito
-OD.2.338   of his father, the wide one where gold and bronze lay piled,
+OD.2.342 भित्तौ क्रमेण तस्थुस्ते क्वचिच्चेद् रोषणो व्रजेत् (घटाः भित्तेः समीपे क्रमेण स्थापिताः यदि कदाचित् ओदुसेयः प्रत्यागच्छेत् ।)
 
-OD.2.339   esthês t' en chêloisin halis t' euôdes elaion:
-OD.2.339   and clothing in chests, and fragrant olive oil in abundance.
+OD.2.343 भूरि दुःखं च सोढ्वा स प्रत्यागच्छेन्निजं गृहम् (ओदुसेयः बहूनि दुःखानि अपि सोढ्वा निजम् गृहम् प्रत्यागच्छेत् ।)
 
-OD.2.340   en de pithoi oinoio palaiou hêdupotoio
-OD.2.340   Jars of vintage wine, sweet to drink, stood in there,
+OD.2.344 दृढं तत्र कपाटास्तु सुश्लिष्टाः पिहिताः स्थिताः (तत्र दृढम् युक्तानि द्वाराणि पिहितानि स्थितानि ।)
 
-OD.2.341   hestasan, akrêton theion poton entos echontes,
-OD.2.341   holding the unmixed divine drink inside,
+OD.2.345 द्विदलास्तत्र नारी च रक्षिकासीदहर्निशम् (ते कपाटाः द्विदलाः स्थिताः । तत्र अन्तः एका रक्षिका स्त्री रात्रौ दिवा च स्थिता ।)
 
-OD.2.342   hexeiês poti toichon arêrotes, ei pot' Odusseus
-OD.2.342   fastened in rows against the wall, in case Odysseus should ever
+OD.2.346 सा तस्थौ या मनोबुद्ध्या प्राज्ञा सर्वमपालयत् (सा स्त्री तत्र स्थिता यया मनसः महत्या प्रज्ञया सर्वम् रक्षितम् ।)
 
-OD.2.343   oikade nostêseie kai algea polla mogêsas.
-OD.2.343   return home even after suffering many sorrows.
+OD.2.347 अनुनयनजस्यासीदीक्षणजा ह्युरुश्रवाः (सा स्त्री पैसेनोरजस्य ओपस्य पुत्री एवुरुक्लेया अभूत् ।)
 
-OD.2.344   klêistai d' epesan sanides pukinôs araruiai,
-OD.2.344   There was a double door that could be fastened tightly to close it,
+OD.2.348 तदा दूरमखः कक्षे तामाहूय वचोऽब्रवीत् (तदा तेलेमखेन एवुरुक्लेया कक्षे आहूय उक्ता ।)
 
-OD.2.345   diklides: en de gunê tamiê nuktas te kai êmar
-OD.2.345   a doubly-folding one, and a housekeeper woman stayed in it
+OD.2.349 एहि धात्रि सुरां नूनमासिञ्च त्वं घटेषु ताम् (तेलेमखः - हे धात्रि अधुना मम कृते घटेषु मद्यम् आसिञ्च ।)
 
-OD.2.346   esch', hê pant' ephulasse noou poluïdreiêisin,
-OD.2.346   night and day, who guarded everything with the wisdom of her mind,
+OD.2.350 सिञ्च स्वाद्वीं वरिष्ठा या त्वया गुप्ता ततः पराम् (तेलेमखः - तत् मधुरम् मद्यम् आसिञ्च यत् त्वया रक्षितात् मद्यात् अनन्तरम् स्वादुतमम् अस्ति ।)
 
-OD.2.347   Euruklei', Ôpos thugatêr Peisênoridao.
-OD.2.347   Eurycleia, the daughter of Ops Peisenorides.
+OD.2.351 तं पासि दुर्भगं स्मृत्वा स चेत् कुत इहाव्रजेत् (तेलेमखः - मन्दभाग्यम् ओदुसेयम् चिन्तयन्ती त्वम् मद्यम् रक्षसि यदि कुतश्चित् आगच्छेत् ।)
 
-OD.2.348   tên tote Têlemachos prosephê thalamonde kalessas:
-OD.2.348   Telemachus then called toward the chamber and said to her:
+OD.2.352 मृत्युनाशौ विहायैयाद् रोषणः स सुरेशजः (तेलेमखः - मृत्युम् विनाशम् च परिहृत्य द्युपितृजः ओदुसेयः आगच्छेत् ।)
 
+OD.2.353 भर द्वादश सर्वांश्च पिधानैर्युङ्क्ष्व तान् घटान् (तेलेमखः - द्वादश घटान् पूरय तान् सर्वान् पिधानैः च योजय ।)
 
+OD.2.354 सुस्यूतासु च भस्त्रासु यवचूर्णं निधेहि मे (तेलेमखः - सुस्यूतेषु दृतिषु मम कृते यवचूर्णम् च निक्षिप ।)
 
-OD.2.349   mai', age dê moi oinon en amphiphoreusin aphusson
-OD.2.349   "Madam, come, draw wine for me into two-handled jars,
+OD.2.355 पिष्टस्य यवचूर्णस्य मात्राः सन्तु च विंशतिः (तेलेमखः - पिष्टस्य यवचूर्णस्य विंशतिः मात्राः सन्तु ।)
 
-OD.2.350   hêdun, hotis meta ton larôtatos hon su phulasseis
-OD.2.350   sweet wine, the best tasting after that which you guard
+OD.2.356 स्वयं विद्धि त्वमेका तत् सर्वं साकं विधीयताम् (तेलेमखः - त्वम् एकाकिनी एव एतत् जानीहि । एतानि सर्वाणि वस्तूनि एकत्र सज्जितानि भवन्तु ।)
 
-OD.2.351   keinon oiomenê ton kammoron, ei pothen elthoi
-OD.2.351   with that ill-fated one in mind, in hope he'll come from somewhere,
+OD.2.357 प्रदोषेऽहं ग्रहीष्ये तान् यदा कालो भविष्यति (तेलेमखः - यतः सायङ्काले अहम् एतानि वस्तूनि ग्रहीष्यामि ।)
 
-OD.2.352   diogenês Oduseus thanaton kai kêras aluxas.
-OD.2.352   Zeus-born Odysseus, escaping death's spirits and death.
+OD.2.358 माता हर्म्यमथारोहेन्निद्रां चापि विचिन्तयेत् (तेलेमखः - यदा मम माता उपरितनम् कक्षम् आरोहेत् शयनम् च चिन्तयेत् तदा अहम् एतानि ग्रहीष्यामि ।)
 
-OD.2.353   dôdeka d' emplêson kai pômasin arson hapantas.
-OD.2.353   Fill twelve, and fit each and every one with covers,
+OD.2.359 स्फारां पुरीं गमिष्यामि प्युलोसं सैकतं तथा (तेलेमखः - यतः अहम् स्पार्ताम् सिकतामयम् प्युलोसम् च गमिष्यामि ।)
 
-OD.2.354   en de moi alphita cheuon eürrapheessi doroisin:
-OD.2.354   then pour barley for me into well-stitched leather bags,
+OD.2.360 बोद्धुं यामि निवृत्तिं तां पितुः किञ्चिच्छृणोमि चेत् (तेलेमखः - अहम् प्रियस्य पितुः प्रत्यागमनम् ज्ञातुम् गमिष्यामि यदि कुत्रचित् शृणुयाम् ।)
 
-OD.2.355   eikosi d' estô metra mulêphatou alphitou aktês.
-OD.2.355   and let there be twenty measures of mill-ground barley meal.
+OD.2.361 एवमुक्ते प्रिया तस्य धात्र्यक्रन्ददुरुश्रवाः (तेलेमखेन एवम् उक्तम् । प्रिया धात्री एवुरुक्लेया उच्चैः आक्रन्दिता ।)
 
-OD.2.356   autê d' oiê isthi: ta d' hathroa panta tetuchthô:
-OD.2.356   But only you must know. Let all this be brought together,
+OD.2.362 ततश्च विलपन्ती तं सा सपक्षं वचोऽब्रवीत् (शोचन्त्या एवुरुक्लेयया तेलेमखम् प्रति सपक्षाणि वचनानि उक्तानि ।)
 
-OD.2.357   hesperios gar egôn hairêsomai, hoppote ken dê
-OD.2.357   for I'll pick it up this evening when my mother
+OD.2.363 प्रिय वत्स किमर्थं ते मनस्यासीदियं मतिः (एवुरुक्लेया - हे प्रिय वत्स तव मनसि एषः विचारः किमर्थम् जातः ।)
 
-OD.2.358   mêtêr eis huperôi' anabêi koitou te medêtai.
-OD.2.358   goes to her upper chamber and has her mind on bed.
+OD.2.364 धरामिमां विशालां त्वं क्व गन्तुमभिवाञ्छसि (एवुरुक्लेया - त्वम् विशालाम् भूमिम् प्रति कुत्र गन्तुम् इच्छसि ।)
 
-OD.2.359   eimi gar es Spartên te kai es Pulon êmathoenta
-OD.2.359   For I'm going to Sparta and sandy Pylos, to inquire
+OD.2.365 एकः सुतः प्रियोऽसि त्वं देशाद् दूरे ननाश सः (एवुरुक्लेया - त्वम् एकः प्रियः पुत्रः असि । ओदुसेयः स्वदेशात् दूरे नष्टः ।)
 
-OD.2.360   noston peusomenos patros philou, ên pou akousô.
-OD.2.360   about the return of my dear father, in hope I'll hear of it somewhere."
+OD.2.366 ननाश परदेशे तु स च क्रुद्धः सुरेशजः (एवुरुक्लेया - द्युपितृजः ओदुसेयः अपरिचिते देशे नष्टः ।)
 
+OD.2.367 त्वयि याते तु ते सद्यश्चिन्तयिष्यन्ति पापकम् (एवुरुक्लेया - त्वयि गच्छति सति वराः सद्यः पश्चात् तव विरोधे पापानि चिन्तयिष्यन्ति ।)
 
+OD.2.368 यथा छलाद् विनश्येस्त्वं विभजेयुर्धनं स्वयम् (एवुरुक्लेया - यथा त्वम् छलेन नश्येः वराः स्वयम् एतानि सर्वाणि धनानि च विभजेयुः ।)
 
-OD.2.361   hôs phato, kôkusen de philê trophos Eurukleia,
-OD.2.361   So said he, and dear nurse Eurycleia shrieked
+OD.2.369 परं तिष्ठ स्ववित्तस्थः प्रयाणं ते न युज्यते (एवुरुक्लेया - परम् स्वकीयेषु धनेषु उपविश्य अत्र एव तिष्ठ । तव गमनम् कथम् अपि न उचितम् ।)
 
-OD.2.362   kai rh' olophuromenê epea pteroenta prosêuda:
-OD.2.362   and spoke winged words to him in lamentation:
-
-OD.2.363   tipte de toi, phile teknon, eni phresi touto noêma
-OD.2.363   "Dear child, why has this thought come into your mind?
-
-OD.2.364   epleto; pêi d' etheleis ienai pollên epi gaian
-OD.2.364   Where on the wide earth do you want to go,
-
-OD.2.365   mounos eôn agapêtos; ho d' ôleto têlothi patrês
-OD.2.365   alone and beloved as you are? He perished far from his fatherland,
-
-OD.2.366   diogenês Oduseus allognôtôi eni dêmôi.
-OD.2.366   Zeus-born Odysseus, in a foreign kingdom.
-
-OD.2.367   hoi de toi autik' ionti kaka phrassontai opissô,
-OD.2.367   They'll devise evils for you, as soon as you go, for later,
-
-OD.2.368   hôs ke dolôi phthiêis, tade d' autoi panta dasôntai.
-OD.2.368   so you'll be killed by guile and they'll divide all of this themselves.
-
-OD.2.369   alla men' auth' epi soisi kathêmenos: oude ti se chrê
-OD.2.369   Sit right here upon your own things instead. There's no need at all
-
-OD.2.370   ponton ep' atrugeton kaka paschein oud' alalêsthai.
-OD.2.370   that you wander the barren sea and suffer evils!"
+OD.2.370 भ्रमितुं निष्फले सिन्धौ दुःखं सोढुं न चार्हसि (एवुरुक्लेया - त्वम् निष्फले समुद्रे दुःखानि सोढुम् भ्रमितुम् च न अर्हसि ।)
 
 
 
