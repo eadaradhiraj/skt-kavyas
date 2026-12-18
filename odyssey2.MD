@@ -747,46 +747,32 @@ OD.2.369 परं तिष्ठ स्ववित्तस्थः प्�
 
 OD.2.370 भ्रमितुं निष्फले सिन्धौ दुःखं सोढुं न चार्हसि (एवुरुक्लेया - त्वम् निष्फले समुद्रे दुःखानि सोढुम् भ्रमितुम् च न अर्हसि ।)
 
+OD.2.371 पुनर्दूरमघो धीमान् वचनं प्रत्युवाच ताम् (ततः धीमता तेलेमखेन एवुरुक्लेया प्रत्युक्ता ।)
 
+OD.2.372 धैर्यं कुरु यतो धात्रि विना देवं न सा मतिः (तेलेमखः - हे धात्रि धैर्यम् धारय यतः एषः सङ्कल्पः देवम् विना न अस्ति ।)
 
-OD.2.371   tên d' au Têlemachos pepnumenos antion êuda:
-OD.2.371   Astute Telemachus said back to her in turn:
+OD.2.373 परं शप प्रियायै त्वं मात्रे नैतत् प्रवक्ष्यसि (तेलेमखः - परम् शपथम् कुरु यत् त्वम् मम प्रियायै मात्रे एतानि न कथयिष्यसि ।)
 
-OD.2.372   tharsei, mai', epei ou toi aneu theou hêde ge boulê.
-OD.2.372   "Take heart, madam, since this plan of mine is not without a god's
+OD.2.374 यावदेकादशी न स्याद् द्वादशी वा न तद्वदेः (तेलेमखः - यावत् एकादशः वा द्वादशः वा दिवसः न भवेत् तावत् एतानि मा कथय ।)
 
-OD.2.373   all' omoson mê mêtri philêi tade muthêsasthai,
-OD.2.373   approval. But swear to not tell these things to my dear mother
+OD.2.375 यावन्न सा स्मरेन्मम गतं वा शृणुयात् ततः (तेलेमखः - अथवा यावत् माता स्वयम् मम न स्मरेत् मम प्रस्थानम् च न शृणुयात् तावत् एतानि मा कथय ।)
 
-OD.2.374   prin g' hot' an hendekatê te duôdekatê te genêtai,
-OD.2.374   at least until the eleventh or the twelfth day comes
+OD.2.376 माता सा रुदती कान्तां स्वत्वचं न विदूषयेत् (तेलेमखः - रुदती माता निजाम् सुन्दरीम् त्वचम् मा दूषयेत् ।)
 
-OD.2.375   ê autên pothesai kai aphormêthentos akousai,
-OD.2.375   or she misses me and hears that I've departed,
+OD.2.377 इत्युक्ते तु ततो वृद्धा सुराणां शपथं व्यधात् (तेलेमखेन एवम् उक्तम् । वृद्धया एवुरुक्लेयया देवानाम् महान् शपथः कृतः ।)
 
-OD.2.376   hôs an mê klaiousa kata chroa kalon iaptêi.
-OD.2.376   so she won't mar her fair flesh with weeping."
+OD.2.378 अथ शप्त्वा तु सा वृद्धा शपथं तं समापयत् (ततः एवुरुक्लेयया सः शपथः कृत्वा समापितः ।)
 
-OD.2.377   hôs ar' ephê, grêus de theôn megan horkon apômnu.
-OD.2.377   So said he, and the old woman swore a great oath on the gods.
+OD.2.379 ततः सद्यः सुरां तस्मै सा घटेषु सिषेच ताम् (ततः सद्यः एवुरुक्लेयया तेलेमखस्य कृते घटेषु मद्यम् आसिक्तम् ।)
 
-OD.2.378   autar epei rh' omosen te teleutêsen te ton horkon,
-OD.2.378   Then after she'd sworn and completed the oath,
+OD.2.380 तस्मै सुस्यूतभस्त्रासु यवचूर्णं समक्षिपत् (एवुरुक्लेयया सुस्यूतासु दृतिषु तेलेमखस्य कृते यवचूर्णम् च निक्षिप्तम् ।)
 
-OD.2.379   autik' epeita hoi oinon en amphiphoreusin aphussen,
-OD.2.379   she then at once drew wine for him into jars with two handles
+OD.2.381 गृहं दूरमघो गत्वा वरैः सार्धं समागमत् (तेलेमखः गृहम् गत्वा वरैः सह मिलितः ।)
 
-OD.2.380   en de hoi alphita cheuen eürrapheessi doroisi.
-OD.2.380   and poured barley groats for him into well-stitched leather bags.
+OD.2.382 अथिना तत्र पिङ्गाक्षी पुनश्चान्यदचिन्तयत् (ततः पुनः पिङ्गाक्ष्या अथिनादेव्या अन्यः उपायः चिन्तितः ।)
 
-OD.2.381   Têlemachos d' es dômat' iôn mnêstêrsin homilei.
-OD.2.381   Telemachus now went into the house and joined the suitors.
+OD.2.383 पुरे सर्वत्र सा देवी तुल्यदूरमघा ययौ (अथिनादेवी तेलेमखस्य सदृशी भूत्वा नगरे सर्वत्र गता ।)
 
-OD.2.382   enth' aut' all' enoêse thea, glaukôpis Athênê.
-OD.2.382   Then bright-eyed goddess Athena thought of something else.
-
-OD.2.383   Têlemachôi eikuia kata ptolin ôicheto pantêi,
-OD.2.383   Disguised as Telemachus, she went throughout the city, everywhere,
 
 OD.2.384   kai rha hekastôi phôti paristamenê phato muthon,
 OD.2.384   and to each man she stood beside she spoke a word,
