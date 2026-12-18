@@ -186,59 +186,40 @@ IL.2.93 सङ्घशस्ते सभां जग्मुर्वाग�
 
 IL.2.94 वाग्देव्यचोदयद्गन्तुमखेयास्तु समागताः (**द्युपितुः** दूत्या ओसया अखेयाः गन्तुम् प्रेरिताः । अखेयाः समवेताः ।)
 
+IL.2.95 सभा क्षुब्धा बभूवाथ पृथ्व्यधस्तात् समस्तनत् (सभा क्षुब्धा जाता । अधः भूम्या आर्तशब्दः कृतः ।)
 
+IL.2.96 रवो जने निषण्णेऽभून्नव दूता न्यवारयन् (जनेषु उपविष्टेषु कोलाहलः जातः । नवभिः दूतैः जनाः निवारिताः ।)
 
+IL.2.97 नादैर्दूता न्ययच्छंस्तान् रवाच्चेद्विरमेज्जनः (क्रोशद्भिः दूतैः जनाः निवारिताः येन जनाः कोलाहलात् विरमेयुः ।)
 
-IL.2.95   tetrêchei d' agorê, hupo de [217stenachizeto gaia217]
-IL.2.95   and the place of their assembly was shaken, and the earth groaned
+IL.2.98 राज्ञां सुरेशपुष्टानां विरम्य शृणुयाज्जनः (जनाः कोलाहलात् विरमेयुः । जनाः द्युपित्रा पोषितानाम् राज्ञाम् वचनम् शृणुयुः ।)
 
-IL.2.96   laôn hizontôn, homados d' ên: ennea de spheas
-IL.2.96   as the people took their positions and there was tumult. Nine heralds
+IL.2.99 यत्नादुपाविशँल्लोकाः स्वपीठेषु च संयताः (प्रयत्नेन जनाः उपविष्टाः । जनाः स्वकीयेषु आसनेषु नियताः ।)
 
-IL.2.97   kêrukes booôntes erêtuon, ei pot' aütês
-IL.2.97   shouting set about putting them in order, to make them cease their
+IL.2.100 अतिमन्ता समुत्तस्थौ विनिवृत्ता रवाज्जनाः (जनाः कोलाहलात् विरताः । राजा अगमेम्ननः उत्थितः ।)
 
-IL.2.98   schoiat', akouseian [218de [219diotrepheôn basilêôn.218]219]
-IL.2.98   clamour and listen to the kings beloved of Zeus. The people
+IL.2.101 अतिमन्ता सदण्डोऽस्थाद्यं हफैस्तो विनिर्ममे (अगमेम्ननः राजदण्डम् धृत्वा स्थितः । अयम् राजदण्डः हफैस्तेन परिश्रमेण निर्मितः ।)
 
-IL.2.99   spoudêi d' hezeto [220laos, [221erêtuthen220] de kath' hedras221]
-IL.2.99   took their seats in sober fashion and were marshalled in their places
+IL.2.102 क्रोनजाय हफैस्तस्तं द्युपित्रे प्रभवे ददौ (हफैस्तेन क्रोनजाय राज्ञे द्युपित्रे राजदण्डः दत्तः ।)
 
-IL.2.100   pausamenoi klangês: ana [222de [223kreiôn Agamemnôn222]223]
-IL.2.100   and gave over their clamouring. Powerful Agamemnon
+IL.2.103 अथ तं द्युपिता प्रादात् सुप्रणेत्रेऽर्गघातिने (ततः द्युपित्रा दूताय अर्गहन्त्रे हेर्मेयाय राजदण्डः दत्तः ।)
 
-IL.2.101   [224estê [225skêptron echôn224]225] to men [226Hêphaistos [227kame teuchôn.226]227]
-IL.2.101   stood up holding the sceptre Hephaistos had wrought him carefully.
+IL.2.104 पलिताक्षाय हेर्मेयो नृपोऽदादश्वचोदिने (राज्ञा हेर्मेयेण अश्वचालकाय पेलोपाय राजदण्डः दत्तः ।)
 
-IL.2.102   Hêphaistos men [228dôke [229[230Diï228] Kroniôni230] anakti,229]
-IL.2.102   Hephaistos gave it to Zeus the king, the son of Kronos,
+IL.2.105 अत्रासाय प्रजापाय पलिताक्षः पुनर्ददौ (ततः पेलोपेन जनानाम् पालकाय आत्रेयाय राजदण्डः दत्तः ।)
 
-IL.2.103   autar ara Zeus dôke [231diaktorôi argeïphontêi:231]
-IL.2.103   and Zeus in turn gave it to the courier Argeïphontes,
+IL.2.106 अथ धूमकृते प्रादादत्रासो मृत्युसन्निधौ (म्रियमाणेन आत्रेयेण बहुमेषाय थुयेस्ताय राजदण्डः त्यक्तः ।)
 
-IL.2.104   Hermeias de [232anax dôken232] Pelopi plêxippôi,
-IL.2.104   and lord Hermes gave it to Pelops, driver of horses,
+IL.2.107 धूमकृच्चातिमन्त्रे तं धारणाय पुनर्ददौ (ततः थुयेस्तेन अगमेम्ननाय धारणाय राजदण्डः त्यक्तः ।)
 
-IL.2.105   autar ho aute Pelops dôk' Atreï [233poimeni laôn,233]
-IL.2.105   and Pelops again gave it to Atreus, the shepherd of the people.
+IL.2.108 समस्तार्जुनदेशस्य बहूनां द्वीपशासने (अगमेम्ननः बहूनाम् द्वीपानाम् सर्वस्य अर्गदेशस्य च शासनाय नियुक्तः ।)
 
-IL.2.106   Atreus de thnêskôn elipen poluarni Thuestêi,
-IL.2.106   Atreus dying left it to Thyestes of the rich flocks,
+IL.2.109 अतिमन्ता वचोऽवोचदार्जुनेषु तदाश्रितः (राजदण्डम् अवलम्ब्य अगमेम्ननेन आर्गेषु वचनानि उक्तानि ।)
 
-IL.2.107   autar ho aute Thuest' Agamemnoni leipe phorênai,
-IL.2.107   and Thyestes left it in turn to Agamemnon to carry
+IL.2.110 सखायोऽरेसभृत्या भो वीराः शृणुत दानवाः (अगमेम्ननः - मित्राणि वीराः दानवाः अरेसस्य सेवकाः शृणुत ।)
 
-IL.2.108   pollêisin nêsoisi kai Argeï [234panti anassein.234]
-IL.2.108   and to be lord of many islands and over all Argos.
+IL.2.111 द्युपिता तु गुरौ मोहे क्रोनजोऽथ बबन्ध माम् (अगमेम्ननः - क्रोनजेन द्युपित्रा अहम् गुरौ मोहे भृशम् बद्धः ।)
 
-IL.2.109   [235tôi ho g' ereisamenos [236[237epe'235] Argeioisi237] metêuda:
-IL.2.109   Leaning upon this sceptre he spoke and addressed the Argives:
-
-IL.2.110   [238[239ô philoi236]239] [240hêrôes [241Danaoi240] [242therapontes Arêos238]241]242]
-IL.2.110   'Fighting men and friends, o Danaans, henchmen of Ares:
-
-IL.2.111   [243Zeus me mega Kronidês atêi enedêse bareiêi,
-IL.2.111   Zeus son of Kronos has caught me fast in bitter futility.
 
 IL.2.112   schetlios, hos prin men [244moi [245hupescheto kai kateneusen244]245]
 IL.2.112   He is hard; who before this time promised me and consented
